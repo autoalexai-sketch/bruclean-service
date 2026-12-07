@@ -1,0 +1,408 @@
+[
+  {
+    "id": "kostka-kolo",
+    "slug": "mycie-podjazdu-z-dekoracyjnym-kolem",
+    "title": "Mycie podjazdu z kostki z dekoracyjnym kołem",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Podjazd z kostki brukowej",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie nawierzchni podjazdu z dekoracyjnym kołem.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-kolo-przed.webp",
+      "alt": "Podjazd z kostki z dekoracyjnym kołem przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-kolo-po.webp",
+      "alt": "Podjazd z kostki z dekoracyjnym kołem po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Zdjęcia pokazują tę samą nawierzchnię przed myciem i po nim. Na obu kadrach widać charakterystyczny okrągły wzór.",
+    "summary": null
+  },
+  {
+    "id": "kostka-podjazd",
+    "slug": "mycie-podjazdu-przy-domu",
+    "title": "Mycie podjazdu z kostki przy domu",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Podjazd przy domu",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-podjazd-przed.webp",
+      "alt": "Podjazd z kostki przy domu przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-podjazd-po.webp",
+      "alt": "Podjazd z kostki przy domu po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "taras-plyty",
+    "slug": "czyszczenie-tarasu-z-plyt",
+    "title": "Czyszczenie tarasu z płyt betonowych",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Taras z płyt betonowych",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/taras-plyty-przed.webp",
+      "alt": "Nawierzchnia tarasu z płyt przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/taras-plyty-po.webp",
+      "alt": "Nawierzchnia tarasu z płyt po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "elewacja-dom",
+    "slug": "mycie-elewacji-domu",
+    "title": "Mycie elewacji domu jednorodzinnego",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Dom jednorodzinny",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-dom-przed.webp",
+      "alt": "Elewacja domu jednorodzinnego przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-dom-po.webp",
+      "alt": "Elewacja domu jednorodzinnego po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "elewacja-budynek",
+    "slug": "mycie-elewacji-budynku-uslugowego",
+    "title": "Mycie elewacji budynku usługowego",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Budynek usługowy",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie elewacji przedstawionej na zdjęciach.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-budynek-przed.webp",
+      "alt": "Elewacja budynku usługowego przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-budynek-po.webp",
+      "alt": "Elewacja budynku usługowego po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Porównanie pokazuje tę samą elewację z oknami przed myciem i po nim. Na pierwszym zdjęciu widoczne są ciemniejsze ślady na powierzchni.",
+    "summary": null
+  },
+  {
+    "id": "rynny",
+    "slug": "czyszczenie-rynien-pod-siatka",
+    "title": "Czyszczenie rynien pod siatką ochronną",
+    "service": "/uslugi/czyszczenie-rynien.html",
+    "category": "dachy-i-rynny",
+    "objectType": "Rynna z siatką ochronną",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Czyszczenie rynny z siatką ochronną.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/rynny-przed.webp",
+      "alt": "Rynna z siatką ochronną przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/rynny-po.webp",
+      "alt": "Rynna z siatką ochronną po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Na ujęciu przed pracami widać liście i gałązki przy siatce. Drugie ujęcie pokazuje fragment rynny po czyszczeniu.",
+    "summary": null
+  },
+  {
+    "id": "kostka-granit-firma",
+    "slug": "mycie-sciezki-z-kostki-granitowej",
+    "title": "Mycie ścieżki z kostki granitowej przy firmie",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Ścieżka przy budynku firmy",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-granit-firma-przed.webp",
+      "alt": "Ścieżka z kostki przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-granit-firma-po.webp",
+      "alt": "Ścieżka z kostki po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "kostka-sciezka-dom",
+    "slug": "mycie-sciezki-i-podestu",
+    "title": "Mycie ścieżki i podestu przy domu",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Ścieżka i podest przy domu",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-sciezka-dom-przed.webp",
+      "alt": "Ścieżka i podest przy domu przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-sciezka-dom-po.webp",
+      "alt": "Ścieżka i podest przy domu po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "chodnik-ogrodzenie",
+    "slug": "mycie-chodnika-wzdluz-ogrodzenia",
+    "title": "Mycie chodnika wzdłuż ogrodzenia",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Chodnik przy ogrodzeniu",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/chodnik-ogrodzenie-przed.webp",
+      "alt": "Chodnik wzdłuż ogrodzenia przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/chodnik-ogrodzenie-po.webp",
+      "alt": "Chodnik wzdłuż ogrodzenia po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "elewacja-wielorodzinny",
+    "slug": "mycie-elewacji-budynku-wielorodzinnego",
+    "title": "Mycie elewacji budynku wielorodzinnego",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Budynek wielorodzinny",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": null,
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-wielorodzinny-przed.webp",
+      "alt": "Elewacja budynku wielorodzinnego przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-wielorodzinny-po.webp",
+      "alt": "Elewacja budynku wielorodzinnego po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "candidate",
+    "draftText": null,
+    "summary": null
+  },
+  {
+    "id": "elewacja-wspolnota",
+    "slug": "mycie-elewacji-bloku-wspolnoty",
+    "title": "Mycie elewacji bloku wspólnoty mieszkaniowej",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Budynek wielorodzinny",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie elewacji budynku widocznego na zdjęciach.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-wspolnota-przed.webp",
+      "alt": "Elewacja bloku z widocznymi oknami przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-wspolnota-po.webp",
+      "alt": "Elewacja bloku z widocznymi oknami po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Zdjęcia pokazują fragment elewacji z oknami przed myciem i po nim. Na pierwszym ujęciu pod oknami widać ciemniejsze ślady.",
+    "summary": null
+  },
+  {
+    "id": "okna-na-wysokosci",
+    "slug": "mycie-okien-na-wysokosci",
+    "title": "Mycie okien na wysokości",
+    "service": "/uslugi/mycie-okien.html",
+    "category": "prace-wysokosciowe",
+    "objectType": null,
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie okien na wysokości opisane w artykule BruClean Service.",
+    "method": null,
+    "result": null,
+    "beforeImage": null,
+    "afterImage": null,
+    "processImages": [
+      {
+        "path": "/images/realizacje/okna-1.webp",
+        "alt": "Osoba wykonująca prace przy oknach na wysokości",
+        "caption": "W trakcie prac · zdjęcie z artykułu"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "blog/mycie-okien-na-wysokosci-krakow.html",
+        "note": "Artykuł opisuje zlecenie i pokazuje zdjęcie procesu. Powiązanie zdjęcia z konkretnym obiektem wymaga potwierdzenia."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Artykuł BruClean Service opisuje mycie okien na wysokości. Zdjęcie towarzyszące artykułowi pokazuje pracę przy oknach.",
+    "summary": null
+  }
+]

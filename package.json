@@ -7,7 +7,11 @@
     "build:css": "node tooling/build-css.mjs",
     "check:css": "node tooling/build-css.mjs --check",
     "check:site": "node tooling/check-site.mjs",
-    "check": "npm run check:site && npm run check:css"
+    "check": "npm run check:site && npm run check:realizacje && npm run check:css",
+    "build:realizacje": "node tooling/build-realizacje.mjs",
+    "preview:realizacje": "node tooling/build-realizacje.mjs --review",
+    "check:realizacje": "node tooling/check-realizacje.mjs",
+    "serve:realizacje": "node tooling/serve-realizacje.mjs"
   },
   "devDependencies": {
     "@xmldom/xmldom": "0.9.12",
