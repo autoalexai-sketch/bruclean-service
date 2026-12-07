@@ -130,7 +130,7 @@
     }
     </script>
 <!-- Meta Pixel Code (noscript fallback; script now loaded via deferred loader above) -->
-<noscript><img height="1" width="1" style="display:none"
+<noscript><img height="1" width="1" style="display:none" alt=""
 src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
@@ -442,6 +442,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
       const base64 = await resizeImage(file);
       pendingImages.push(base64);
       const imgPreview = document.createElement("img");
+      imgPreview.alt = "Podgląd załączonego zdjęcia";
       imgPreview.src = "data:image/jpeg;base64," + base64;
       previewEl.appendChild(imgPreview);
     }

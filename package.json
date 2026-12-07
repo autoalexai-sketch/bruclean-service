@@ -1,0 +1,19 @@
+{
+  "name": "bruclean-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "node tooling/build-css.mjs",
+    "check:css": "node tooling/build-css.mjs --check",
+    "check:site": "node tooling/check-site.mjs",
+    "check": "npm run check:site && npm run check:css"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "parse5": "7.3.0",
+    "postcss": "8.5.34",
+    "tailwind-home": "npm:tailwindcss@3.4.17",
+    "tailwind-pages": "npm:tailwindcss@3.4.19"
+  }
+}

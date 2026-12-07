@@ -1,26 +1,56 @@
 # BruClean Service — strona internetowa
 
-Statyczna strona wizytówkowa firmy BruClean Service (Kraków) — mycie elewacji, dachów, kostki brukowej, prace wysokościowe.
-
-Live: [brucleanservice.pl](https://brucleanservice.pl)
+Statyczna strona firmy BruClean Service z Krakowa. Serwis jest dostępny pod
+adresem [brucleanservice.pl](https://brucleanservice.pl).
 
 ## Struktura
 
+| Ścieżka | Zawartość |
+| --- | --- |
+| `index.html`, `o-firmie.html`, `jak-pracujemy.html` | Strona główna, informacje o firmie i opis procesu |
+| `uslugi/` | 11 stron usług |
+| `blog/` | 16 artykułów i indeks bloga |
+| `lokalizacje/` | 6 stron lokalizacyjnych |
+| `css/`, `images/`, `videos/` | Style, zdjęcia oraz materiały wideo |
+| `google*.html` | 2 pliki weryfikacji Google |
+
+Łącznie repozytorium zawiera 37 stron HTML z treścią i 2 pliki weryfikacyjne.
+`sitemap.xml` wymienia publiczne adresy stron, `robots.txt` zawiera dyrektywy
+dla robotów i odnośnik do mapy witryny, a `llms.txt` opisuje serwis i jego treść.
+
+## Hosting i integracje
+
+GitHub Pages publikuje pliki statyczne z katalogu głównego gałęzi `main`.
+`CNAME` określa domenę `brucleanservice.pl`. Kod przeglądarkowy wysyła zapytania
+z formularza i wiadomości z czatu do endpointów `/lead` i `/chat` w Cloudflare
+Workers. Kod wdrożeniowy Workera jest zarządzany poza tym repozytorium.
+
+## Style i kontrola zmian
+
+Strona główna ładuje lokalny `css/home.css` (Tailwind CSS 3.4.17), a pozostałe
+strony ładowane przez użytkowników korzystają z lokalnego `css/tailwind.min.css`
+(Tailwind CSS 3.4.19). Ikony korzystają z `css/fontawesome-subset.css`. Style
+specyficzne dla stron są również zapisane w ich HTML.
+
+Zainstaluj Node.js zgodnie z `.nvmrc` i uruchom:
+
+```sh
+npm ci
+npm run check
+npm run build:css
 ```
-index.html          — strona główna
-uslugi/              — 9 podstron usług (mycie dachów, mycie elewacji, mycie kostki brukowej,
-                        malowanie/impregnacja, prace wysokościowe, czyszczenie rynien, montaż płotków śniegowych,
-                        czyszczenie przemysłowe, sprzątanie pomieszczeń)
-images/              — zdjęcia realizacji, opinii i usług
-robots.txt           — dyrektywy dla robotów wyszukiwarek
-sitemap.xml          — mapa strony dla SEO
-CNAME                — własna domena (brucleanservice.pl) dla GitHub Pages
-```
 
-## Tech
+`npm run build:css` zapisuje pliki do porównania w `.build/css/`. Wersje obu
+kompilatorów są przypięte w manifestach npm. `tailwind.config.cjs` zawiera
+kolory marki i klasy przełączane przez JavaScript, a skrypt budowania przekazuje
+odrębne źródła HTML dla każdej kompilacji.
 
-Czysty HTML + [Tailwind CSS](https://tailwindcss.com) (CDN), bez build stepu — strona działa od razu z plików statycznych.
+`npm run check` sprawdza składnię HTML i skryptów osadzonych, zasoby oraz
+odnośniki lokalne, atrybuty `alt`, JSON-LD, adresy canonical, mapę witryny
+i powtarzalność kompilacji CSS. GitHub Actions uruchamia te kontrole przy PR,
+z uprawnieniami tylko do odczytu zawartości.
 
-## Hosting
-
-Strona jest hostowana przez GitHub Pages z tego repozytorium (branch `main`, katalog główny), z podpiętą domeną własną `brucleanservice.pl` przez plik `CNAME`.
+Pliki w `css/` to działające style serwisu. Nowa konfiguracja odtwarza proces
+generowania kandydatów na podstawie obecnych źródeł. Przed podłączeniem wyników
+z `.build/css/` wymagane jest osobne porównanie selektorów i testy wizualne
+oraz funkcjonalne.
