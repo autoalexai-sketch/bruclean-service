@@ -15,6 +15,17 @@ function report(path, message) {
   problems.push(path + ': ' + message);
 }
 
+// Match explicit slogans and timed response promises. Editorial review covers
+// paraphrases; conditional discussions of access and work duration are valid.
+const unsupportedClaim = /(?<![\p{L}\p{N}])(?:(?:odpowied[źz]|odpowiadamy|oddzwaniamy|kontaktujemy się)\s+(?:w\s+(?:ciągu\s+)?|do\s+)(?:2\s*(?:h|godzin\p{L}*)|dwóch\s+godzin)|gwarantowany czas reakcji|gwarancj[aeęąi] jakości|realizacja bez przestojów|zawsze bez rusztowań|100\s*%\s*bezpieczeństwa|pogotowie\s+24\s*\/\s*7)(?![\p{L}\p{N}])/iu;
+
+function checkCommercialClaims(path, source) {
+  const searchable = source.replace(/<\/?(?:strong|em|b|i|span)\b[^>]*>/gi, '')
+    .replace(/&nbsp;|&#160;|&#xA0;/gi, ' ').replace(/\s+/gu, ' ');
+  const match = searchable.match(unsupportedClaim);
+  if (match) report(path, 'unsupported commercial claim: ' + match[0]);
+}
+
 function htmlFiles(directory) {
   return readdirSync(directory, { withFileTypes: true })
     .filter(entry => !entry.name.startsWith('.') && entry.name !== 'node_modules')
@@ -50,6 +61,7 @@ for (const path of htmlFiles('.')) {
     continue;
   }
 
+  checkCommercialClaims(path, source);
   const page = { ids: new Set(), links: [], canonicals: [], titles: 0, descriptions: 0 };
   pages.set(path, page);
   const document = parse(source, {
@@ -163,6 +175,19 @@ try {
   }
 } catch (error) {
   report('sitemap.xml', error.message);
+}
+
+try {
+  const llms = readFileSync('llms.txt', 'utf8');
+  checkCommercialClaims('llms.txt', llms);
+  const links = Array.from(llms.matchAll(/\]\((https:\/\/brucleanservice\.pl\/[^)\s]*)\)/g), match => match[1]);
+  const canonicalUrls = new Set(Array.from(pages.keys(), path => siteUrl(path).href));
+  if (links.length !== canonicalUrls.size || new Set(links).size !== canonicalUrls.size ||
+      links.some(link => !canonicalUrls.has(link))) {
+    report('llms.txt', 'expected one link per canonical page');
+  }
+} catch (error) {
+  report('llms.txt', error.message);
 }
 
 if (problems.length) {

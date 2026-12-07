@@ -41,6 +41,12 @@ Potwierdzenie obejmuje 12 pozycji C01, C02, C04, C06–C14. Źródło: bezpośre
 
 Granice potwierdzenia: certyfikaty IRATA dotyczą alpinistów uczestniczących w pracach; potwierdzono aktualne OC bez deklaracji sumy. Potwierdzono możliwość użycia podnośników i rusztowań, bez informacji o ich własności. Możliwość pracy w czynnym obiekcie nie stanowi gwarancji ciągłości produkcji. Zakres przeglądów nie przesądza o uprawnieniach do ustawowych okresowych kontroli budowlanych. Bez odrębnego potwierdzenia pozostają gwarancje efektu, SLA, dyżur 24/7, ceny i czasy wykonania. C03, C05, C15 i C16 nie otrzymały statusu owner-confirmed.
 
+## Kontrola przed wydaniem Stage 4B
+
+Ponownie przejrzano 57 stron wskazanych przez sitemap.xml oraz llms.txt, w tym widoczną treść, metadane, Open Graph, FAQ, JSON-LD i podpisy w kodzie. W C16 karta „Odpowiedź w 2h” została zastąpiona kontaktem po zgłoszeniu i uzgodnieniem sposobu przygotowania bezpłatnej wyceny. W C03 doprecyzowano dobór dostępu na stronach usług, lokalizacjach, stronie głównej i w artykułach. W C04 opis czyszczenia hali odnosi się do uzgodnionej organizacji pracy czynnego obiektu. Zachowano poradniki opisujące dostęp linowy w odpowiednich warunkach oraz orientacyjny czas trwania prac, odrębny od czasu odpowiedzi na zgłoszenie.
+
+W check:site działa wąska kontrola charakterystycznych formuł obietnic. Ocena parafraz i kontekstu pozostaje częścią przeglądu redakcyjnego. Zakres dwunastu potwierdzeń właściciela pozostaje bez zmian.
+
 ## Decyzja dla istniejących realizacji
 
 Rozpoznawalny typ obiektu można opisać na podstawie kadru. Natura zlecenia, klient, adres, data wykonania, metraż, cena, technologia i ilościowe wyniki wymagają osobnego materiału. Daty publikacji artykułów i aktualizacji sitemap mają inne znaczenie niż data wykonania. Zachowano wszystkie 12 zatwierdzonych realizacji. Korekta stron lokalnych obejmuje wyłącznie przypisanie zdjęć i opis logo; obszar oferty zachowano.
