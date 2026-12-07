@@ -1,0 +1,721 @@
+[
+  {
+    "path": "/",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "navigation",
+    "question": "Która usługa lub ścieżka dla firmy pasuje do mojego obiektu?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/uslugi/prace-wysokosciowe.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "/dla-biznesu/",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/o-firmie.html",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "brand",
+    "question": "Kto wykonuje prace, gdzie działa i jak się skontaktować?",
+    "next": [
+      "/jak-pracujemy.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/jak-pracujemy.html",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "process",
+    "question": "Jak zgłosić obiekt do oceny i uzgodnić zakres prac?",
+    "next": [
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/blog/",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "navigation",
+    "question": "Który poradnik odpowiada na moje pytanie?",
+    "next": [
+      "/blog/mycie-dachow-krakow.html",
+      "/blog/prace-wysokosciowe-koszt.html",
+      "/blog/czyszczenie-rynien-jesienia.html"
+    ]
+  },
+  {
+    "path": "/realizacje/",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "proof-navigation",
+    "question": "Gdzie zobaczyć udokumentowane przykłady według rodzaju prac?",
+    "next": [
+      "/dla-biznesu/"
+    ]
+  },
+  {
+    "path": "/uslugi/mycie-dachow.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Jak zlecić usunięcie nalotu i zabrudzeń z pokrycia?",
+    "next": [
+      "/blog/mycie-dachow-krakow.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ]
+  },
+  {
+    "path": "/uslugi/mycie-elewacji.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Jak zlecić mycie zabrudzonej elewacji?",
+    "next": [
+      "/blog/mycie-elewacji-jak-czesto.html",
+      "/uslugi/naprawa-elewacji.html"
+    ],
+    "evidence": [
+      "/realizacje/mycie-elewacji-domu.html",
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html"
+    ]
+  },
+  {
+    "path": "/uslugi/mycie-kostki-brukowej.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Jak zlecić czyszczenie podjazdu, tarasu lub dojścia?",
+    "next": [
+      "/blog/plamy-z-oleju-na-kostce-brukowej.html"
+    ],
+    "evidence": [
+      "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "/realizacje/mycie-podjazdu-przy-domu.html",
+      "/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "/realizacje/mycie-sciezki-i-podestu.html",
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
+    ]
+  },
+  {
+    "path": "/uslugi/prace-wysokosciowe.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "commercial",
+    "question": "Jak dobierany jest dostęp do trudno dostępnych elementów?",
+    "next": [
+      "/uslugi/mycie-okien.html",
+      "/blog/prace-wysokosciowe-koszt.html"
+    ]
+  },
+  {
+    "path": "/uslugi/czyszczenie-rynien.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak zgłosić niedrożną rynnę lub drobną usterkę?",
+    "next": [
+      "/blog/czyszczenie-rynien-jesienia.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "evidence": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html"
+    ]
+  },
+  {
+    "path": "/uslugi/czyszczenie-przemyslowe.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Jak zamówić czyszczenie hali lub magazynu?",
+    "next": [
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/blog/czyszczenie-hal-przemyslowych.html"
+    ]
+  },
+  {
+    "path": "/uslugi/malowanie-impregnacja.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak uzgodnić ochronę lub odnowienie powierzchni?",
+    "next": [
+      "/blog/malowanie-dachu-cena.html",
+      "/blog/impregnacja-kostki-brukowej.html"
+    ]
+  },
+  {
+    "path": "/uslugi/sprzatanie-pomieszczen.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Jak zamówić sprzątanie wnętrz?",
+    "next": [
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/uslugi/montaz-plotkow-sniegowych.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak zgłosić potrzebę montażu zabezpieczeń śniegowych?",
+    "next": [
+      "/blog/plotki-sniegowe-na-dachu.html",
+      "/uslugi/odsniezanie-dachow.html"
+    ]
+  },
+  {
+    "path": "/uslugi/odsniezanie-dachow.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak zgłosić zalegający śnieg lub sople?",
+    "next": [
+      "/uslugi/montaz-plotkow-sniegowych.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/uslugi/mycie-okien.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "commercial",
+    "question": "Jaki zakres mycia okien można zgłosić i jak opisać dostęp?",
+    "next": [
+      "/uslugi/prace-wysokosciowe.html",
+      "/blog/mycie-okien-na-wysokosci-krakow.html"
+    ],
+    "evidence": [
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ]
+  },
+  {
+    "path": "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Od czego zacząć, gdy źródło śladów wody nie jest jasne?",
+    "next": [
+      "/uslugi/naprawa-uszczelnianie-dachow.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/uslugi/naprawa-uszczelnianie-dachow.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak zgłosić naprawę po wstępnym rozpoznaniu przecieku?",
+    "next": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/uslugi/naprawa-elewacji.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "commercial",
+    "question": "Jak zgłosić miejscową usterkę wykończenia elewacji?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/blog/mycie-elewacji-jak-czesto.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Kiedy stan fasady wskazuje na potrzebę mycia?",
+    "next": [
+      "/uslugi/mycie-elewacji.html"
+    ]
+  },
+  {
+    "path": "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "comparison",
+    "question": "Jak różnią się metody i kiedy rozważyć każdą z nich?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ]
+  },
+  {
+    "path": "/blog/czyszczenie-rynien-jesienia.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "information",
+    "question": "Dlaczego warto ocenić drożność rynien przed zimą?",
+    "next": [
+      "/uslugi/czyszczenie-rynien.html"
+    ]
+  },
+  {
+    "path": "/blog/ile-kosztuje-mycie-elewacji.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "pricing-research",
+    "question": "Od czego zależy koszt mycia fasady?",
+    "next": [
+      "/uslugi/mycie-elewacji.html"
+    ]
+  },
+  {
+    "path": "/blog/mycie-dachu-z-mchu.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Co wpływa na powrót mchu po czyszczeniu?",
+    "next": [
+      "/uslugi/mycie-dachow.html"
+    ]
+  },
+  {
+    "path": "/blog/prace-wysokosciowe-koszt.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "comparison",
+    "question": "Kiedy porównać liny z rusztowaniem i co wpływa na koszt?",
+    "next": [
+      "/uslugi/prace-wysokosciowe.html"
+    ]
+  },
+  {
+    "path": "/blog/mycie-elewacji-krakow.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Czy zlecić mycie fasady i co rozważyć przed decyzją?",
+    "next": [
+      "/uslugi/mycie-elewacji.html"
+    ]
+  },
+  {
+    "path": "/blog/mycie-dachow-krakow.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Kiedy rozważyć profesjonalne mycie dachu, a kiedy diagnostykę?",
+    "next": [
+      "/uslugi/mycie-dachow.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ]
+  },
+  {
+    "path": "/blog/impregnacja-kostki-brukowej.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "information",
+    "question": "Co daje impregnacja i od czego zależy efekt?",
+    "next": [
+      "/uslugi/malowanie-impregnacja.html"
+    ]
+  },
+  {
+    "path": "/blog/czyszczenie-hal-przemyslowych.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Kiedy zlecić czyszczenie hali i co przygotować?",
+    "next": [
+      "/uslugi/czyszczenie-przemyslowe.html",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+    ]
+  },
+  {
+    "path": "/blog/mycie-okien-na-wysokosci-krakow.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "information",
+    "question": "Jak przygotować informacje o wysokich przeszkleniach?",
+    "next": [
+      "/uslugi/mycie-okien.html",
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ]
+  },
+  {
+    "path": "/blog/malowanie-dachu-cena.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "pricing-research",
+    "question": "Co wpływa na wycenę malowania dachu?",
+    "next": [
+      "/uslugi/malowanie-impregnacja.html"
+    ]
+  },
+  {
+    "path": "/blog/plamy-z-oleju-na-kostce-brukowej.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "information",
+    "question": "Jak rodzaj plamy i nawierzchni wpływa na dobór metody?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ]
+  },
+  {
+    "path": "/blog/mycie-dachu-bez-rusztowan.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "comparison",
+    "question": "Kiedy dostęp linowy jest możliwy i kiedy rozważyć rusztowanie?",
+    "next": [
+      "/uslugi/prace-wysokosciowe.html"
+    ]
+  },
+  {
+    "path": "/blog/uslugi-wysokosciowe-krakow.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "information",
+    "question": "Jakie prace można omówić przy trudnym dostępie?",
+    "next": [
+      "/uslugi/prace-wysokosciowe.html"
+    ]
+  },
+  {
+    "path": "/blog/plotki-sniegowe-na-dachu.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "information",
+    "question": "Kiedy rozważyć płotki i czym różnią się od haków?",
+    "next": [
+      "/uslugi/montaz-plotkow-sniegowych.html"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-dachow-skawina.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie dachu w Skawinie?",
+    "next": [
+      "/uslugi/mycie-dachow.html",
+      "/blog/mycie-dachow-krakow.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-elewacji-skawina.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie elewacji w Skawinie?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/blog/mycie-elewacji-jak-czesto.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-kostki-brukowej-skawina.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie kostki brukowej w Skawinie?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-dachow-wieliczka.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie dachu w Wieliczce?",
+    "next": [
+      "/uslugi/mycie-dachow.html",
+      "/blog/mycie-dachow-krakow.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-elewacji-wieliczka.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie elewacji w Wieliczce?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/blog/mycie-elewacji-jak-czesto.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "local-commercial",
+    "question": "Jak zgłosić mycie kostki brukowej w Wieliczce?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie podjazdu z kostki z dekoracyjnym kołem?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-podjazdu-przy-domu.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie podjazdu z kostki przy domu?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/czyszczenie-tarasu-z-plyt.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Czyszczenie tarasu z płyt?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-elewacji-domu.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie elewacji domu?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie elewacji budynku z dużymi oknami?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/czyszczenie-rynien-pod-siatka.html",
+    "cluster": [
+      "Property Maintenance"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Czyszczenie rynien pod siatką ochronną?",
+    "next": [
+      "/uslugi/czyszczenie-rynien.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie ścieżki z kostki przy budynku?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-sciezki-i-podestu.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie ścieżki i podestu przy domu?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie chodnika wzdłuż ogrodzenia?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie elewacji budynku wielorodzinnego?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie elewacji bloku mieszkalnego?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/realizacje/mycie-okien-na-wysokosci.html",
+    "cluster": [
+      "Rope Access"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie okien na wysokości?",
+    "next": [
+      "/uslugi/mycie-okien.html",
+      "/realizacje/"
+    ]
+  },
+  {
+    "path": "/dla-biznesu/",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "b2b-navigation",
+    "question": "Którą ścieżkę zgłoszenia wybrać dla mojego obiektu?",
+    "next": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/jak-pracujemy.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+    "cluster": [
+      "Property Maintenance",
+      "Cleaning"
+    ],
+    "intent": "b2b-commercial",
+    "question": "Jak zgłosić prace przy częściach wspólnych użytkowanych przez mieszkańców?",
+    "next": [
+      "/uslugi/mycie-elewacji.html",
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/dla-biznesu/zarzadcy-nieruchomosci.html",
+    "cluster": [
+      "Property Maintenance",
+      "Cleaning",
+      "Rope Access"
+    ],
+    "intent": "b2b-commercial",
+    "question": "Jak zgłosić kilka obiektów z odrębnymi priorytetami i wycenami?",
+    "next": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "/#kontakt"
+    ]
+  },
+  {
+    "path": "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+    "cluster": [
+      "Cleaning",
+      "Rope Access",
+      "Property Maintenance"
+    ],
+    "intent": "b2b-commercial",
+    "question": "Jak uzgodnić strefę, harmonogram i BHP na czynnym obiekcie?",
+    "next": [
+      "/uslugi/czyszczenie-przemyslowe.html",
+      "/uslugi/mycie-okien.html",
+      "/#kontakt"
+    ]
+  }
+]
