@@ -3,7 +3,6 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { origin, pathOf, registry, renderSite, section } from './realizacje.mjs';
 
 const related = {
-  'blog/mycie-okien-na-wysokosci-krakow.html': ['okna-na-wysokosci'],
   'blog/czyszczenie-rynien-jesienia.html': ['rynny'],
   'blog/mycie-elewacji-krakow.html': ['elewacja-budynek', 'elewacja-dom', 'elewacja-wspolnota', 'elewacja-wielorodzinny'],
   'blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html': ['kostka-kolo', 'kostka-podjazd', 'taras-plyty'],
@@ -33,7 +32,7 @@ function navigation(file, html, entries) {
   }
 
   const links = entries.filter(entry => entry.service === '/' + file || related[file]?.includes(entry.id));
-  next = next.replace(/<section class="max-w-7xl mx-auto px-4 py-10" aria-label="Powiązane realizacje">[\s\S]*?<\/section>\s*/g, '');
+  next = next.replace(/<section class="max-w-7xl mx-auto px-4 py-10" aria-label="Powiązane realizacje">[\s\S]*?<\/section>\n    /g, '');
   if (links.length) {
     const snippet = `<section class="max-w-7xl mx-auto px-4 py-10" aria-label="Powiązane realizacje">
       <h2 class="text-2xl font-bold mb-4">Zobacz realizacje tej usługi</h2>
@@ -55,7 +54,8 @@ export function buildSection(entries = registry, { review = false } = {}) {
     if (changed !== original) pages.set('/' + file.replace(/(^|\/)index\.html$/, '$1'), changed);
   }
   if (!review) {
-    const sitemap = readFileSync('sitemap.xml', 'utf8');
+    const sitemap = readFileSync('sitemap.xml', 'utf8')
+      .replace(/^  <url><loc>https:\/\/brucleanservice\.pl\/realizacje\/[^<]*<\/loc><\/url>\n/gm, '');
     const urls = [section, ...included.map(pathOf)];
     const items = urls.filter(path => !sitemap.includes('<loc>' + origin + path + '</loc>'))
       .map(path => '  <url><loc>' + origin + path + '</loc></url>\n').join('');

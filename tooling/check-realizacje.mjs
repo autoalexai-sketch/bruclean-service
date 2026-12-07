@@ -109,6 +109,10 @@ function inspect(pages, reviewMode) {
 }
 inspect(review, true);
 inspect(release, false);
+for (const [path, html] of release) {
+  const file = '.' + (path.endsWith('/') ? path + 'index.html' : path);
+  assert.equal(readFileSync(file, 'utf8'), html, 'Stale release file: ' + file);
+}
 
 // Exercise release metadata and the publication gate without approving any real case.
 const simulated = registry.map(entry => ({ ...entry, publicationStatus: 'approved',
@@ -119,13 +123,15 @@ inspect(renderSite([sample]), false);
 assert.throws(() => renderSite([{ ...sample, verificationStatus: 'pending' }]));
 assert.throws(() => renderSite([{ ...sample, summary: null }]));
 assert.throws(() => renderSite([{ ...sample, photoPublicationRightsConfirmed: false }]));
-assert.throws(() => renderSite([{ ...sample, photoAssignmentConfirmed: false }]));
+assert.throws(() => renderSite([{ ...sample, ownerPhotoAuthorshipConfirmed: false }]));
+assert.throws(() => renderSite([{ ...sample, photoPrivacyReviewed: false }]));
+assert.throws(() => renderSite([{ ...sample, publicationScope: 'attributed', photoAssignmentConfirmed: false }]));
 
 if (!release.size) assert.equal(buildSection().size, 0, 'An empty release must not modify existing pages');
 const preview = buildSection(undefined, { review: true });
 assert(!preview.has('/sitemap.xml') && !preview.has('/llms.txt'));
-assert.match(preview.get('/'), /id="realizacje"/);
-assert.match(preview.get('/'), /Zobacz wszystkie realizacje/);
+assert.match(preview.get('/') ?? readFileSync('index.html', 'utf8'), /id="realizacje"/);
+assert.match(preview.get('/') ?? readFileSync('index.html', 'utf8'), /Zobacz wszystkie realizacje/);
 const full = buildSection(simulated);
 const gallery = readFileSync('index.html', 'utf8').match(/<section id="realizacje"[^>]*>[\s\S]*?<\/section>/)?.[0];
 assert(gallery && !/Małopolska|Kraków|Skawina|Wieliczka|Myślenice/.test(gallery));
@@ -140,7 +146,7 @@ for (const entry of simulated) {
   const path = pathOf(entry);
   assert(full.get('/llms.txt').includes(origin + path));
   assert(urls.includes(origin + path));
-  assert(full.get(entry.service).includes('href="' + path + '"'));
+  assert((full.get(entry.service) ?? readFileSync('.' + entry.service, 'utf8')).includes('href="' + path + '"'));
   assert.equal(single.get('/sitemap.xml').includes(origin + path + '</loc>'), entry.id === sample.id);
   assert.equal(single.get('/llms.txt').includes(origin + path + ')'), entry.id === sample.id);
 }

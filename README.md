@@ -63,7 +63,9 @@ aby obejrzeć katalog, strony i przygotowane odnośniki. Statyczny podgląd
 można wygenerować przez `npm run preview:realizacje`.
 
 `npm run build:realizacje` przygotowuje pakiet do osobnej publikacji w
-`.build/realizacje-release/`. Każdy publikowany przypadek musi mieć
-zaakceptowane streszczenie, potwierdzenie praw i przypisania zdjęć oraz oba
-statusy publikacyjne. Przy braku zaakceptowanych przypadków polecenie nie
-wydaje żadnych plików. GitHub Pages wyklucza `content/` i `tooling/`.
+`.build/realizacje-release/`. Każdy publikowany przypadek wymaga zaakceptowanego streszczenia, zgody
+na użycie zdjęć, przeglądu prywatności i obu statusów publikacyjnych.
+Przypisanie materiałów do wskazanego klienta lub zlecenia wymaga osobnego
+potwierdzenia. Rozdział przygotowany do wydania zawiera 12 stron realizacji
+i katalog; mapa witryny obejmuje 50 adresów. GitHub Pages wyklucza
+`content/` i `tooling/`.

@@ -56,12 +56,17 @@ export function validateRegistry(entries) {
     assert(entry.summary === null || nonempty(entry.summary));
     assert.equal(entry.verificationStatus === 'verified', entry.publicationStatus === 'approved');
     assert(entry.objectGroup === null || Object.hasOwn(objectGroups, entry.objectGroup));
-    assert(['ownerVisualConfirmation', 'photoPublicationRightsConfirmed', 'photoAssignmentConfirmed']
+    assert(['ownerVisualConfirmation', 'ownerPhotoAuthorshipConfirmed', 'photoPublicationRightsConfirmed',
+      'photoPrivacyReviewed', 'photoAssignmentConfirmed']
       .every(field => typeof entry[field] === 'boolean'));
     assert([entry.beforeText, entry.visibleEffect].every(value => value === null || nonempty(value)));
+    assert(['anonymous', 'attributed'].includes(entry.publicationScope));
     if (entry.publicationStatus === 'approved') {
-      assert(entry.ownerVisualConfirmation && entry.photoPublicationRightsConfirmed &&
-        entry.photoAssignmentConfirmed && nonempty(entry.summary), 'Approved case requires verified photos, rights and summary');
+      assert(entry.publicationScope === 'anonymous' || entry.photoAssignmentConfirmed,
+        'Attributed release requires confirmed assignment');
+      assert(entry.ownerVisualConfirmation && entry.ownerPhotoAuthorshipConfirmed &&
+        entry.photoPublicationRightsConfirmed && entry.photoPrivacyReviewed && nonempty(entry.summary),
+      'Approved case requires owner confirmation, rights, privacy review and summary');
     }
     if (entry.publicationStatus === 'draft') assert(nonempty(entry.draftText), 'Draft case needs preview copy');
   }
@@ -108,7 +113,7 @@ function renderPage(meta, crumbs, body) {
     head: () => metadata(meta),
     breadcrumbs: () => breadcrumbs(crumbs),
     body: () => body,
-  })[key]());
+  })[key]()).replace(/^[ \t]+$/gm, '');
 }
 
 function image(photo) {

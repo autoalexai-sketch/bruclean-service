@@ -1,14 +1,13 @@
 # BruClean Service — aktualizacja Business Agent v1.1
 
-Pakiet do weryfikacji przed aktualizacją agenta. Właściciel potwierdził
-zgodność wizualną zdjęć. Wprowadzaj pozycje dopiero po zatwierdzeniu praw,
-przypisania zdjęć do zlecenia i publikacji strony. Poniższe adresy są
-planowanymi adresami kanonicznymi.
+Poniższy blok jest gotowy do wdrożenia po ostatecznej akceptacji i publikacji
+katalogu. Adresy wskazują przygotowane strony kanoniczne.
 
-Opisuj tylko zakres podany w zatwierdzonej realizacji i to, co widać na
-zdjęciach. Nie dopowiadaj miejscowości, terminu, powierzchni, ceny, metody,
-skuteczności ani danych klienta. Przy myciu okien odwołuj się do zdjęcia
-w trakcie prac. W sprawie ceny kieruj do [formularza wyceny](https://brucleanservice.pl/#kontakt).
+Opisuj wyłącznie zakres i obserwacje ze zdjęć. Nie dopowiadaj miejscowości,
+adresu, terminu, ceny, powierzchni, klienta, metody dostępu ani gwarancji.
+W przypadku mycia okien stosuj podpis **W trakcie prac** i nie przypisuj
+zdjęcia do klienta ani artykułu. Pytania o wycenę kieruj do
+[formularza](https://brucleanservice.pl/#kontakt).
 
 - [Mycie podjazdu z kostki z dekoracyjnym kołem](https://brucleanservice.pl/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html) — Mycie podjazdu z kostki. Na obu zdjęciach widać okrągły wzór ułożony na nawierzchni.
 - [Mycie podjazdu z kostki przy domu](https://brucleanservice.pl/realizacje/mycie-podjazdu-przy-domu.html) — Mycie podjazdu z kostki przy domu. Ujęcia obejmują nawierzchnię obok wejścia i kamiennego obrzeża.
@@ -21,4 +20,4 @@ w trakcie prac. W sprawie ceny kieruj do [formularza wyceny](https://brucleanser
 - [Mycie chodnika wzdłuż ogrodzenia](https://brucleanservice.pl/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html) — Mycie chodnika z kostki biegnącego wzdłuż ogrodzenia.
 - [Mycie elewacji budynku wielorodzinnego](https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html) — Mycie elewacji budynku wielorodzinnego między rzędami balkonów.
 - [Mycie elewacji bloku mieszkalnego](https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html) — Mycie elewacji bloku mieszkalnego. Porównanie obejmuje fragment ściany z kilkoma rzędami okien.
-- [Mycie okien na wysokości](https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html) — Zdjęcie z prac przy oknach na wysokości pokazuje pracownika przy elewacji.
+- [Mycie okien na wysokości](https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html) — Zdjęcie przedstawia mycie okien na wysokości w trakcie prac.

@@ -28,16 +28,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie podjazdu z kostki. Na obu zdjęciach widać okrągły wzór ułożony na nawierzchni.",
-    "summary": null,
+    "summary": "Mycie podjazdu z kostki. Na obu zdjęciach widać okrągły wzór ułożony na nawierzchni.",
     "beforeText": "Ciemniejszy nalot jest widoczny między elementami wzoru i wokół niego.",
     "visibleEffect": "Na drugim zdjęciu wyraźniej widać poszczególne pierścienie i różnicę między kolorami kostki.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "kostka-podjazd",
@@ -68,16 +71,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie podjazdu z kostki przy domu. Ujęcia obejmują nawierzchnię obok wejścia i kamiennego obrzeża.",
-    "summary": null,
+    "summary": "Mycie podjazdu z kostki przy domu. Ujęcia obejmują nawierzchnię obok wejścia i kamiennego obrzeża.",
     "beforeText": "Przy kamiennym obrzeżu i na części nawierzchni widać ciemny nalot.",
     "visibleEffect": "Po myciu na zdjęciu wyraźniej widać układ oraz odcienie kostki przy wejściu.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "taras-plyty",
@@ -108,16 +114,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Czyszczenie tarasu wyłożonego płytami.",
-    "summary": null,
+    "summary": "Czyszczenie tarasu wyłożonego płytami.",
     "beforeText": "Zielony nalot pokrywa fragmenty płyt, szczególnie przy krawędzi tarasu.",
     "visibleEffect": "Drugie ujęcie pokazuje powierzchnię płyt z wyraźniej zaznaczonymi spoinami i mniej widocznym zielonym nalotem.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "elewacja-dom",
@@ -148,16 +157,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie elewacji domu. Na zdjęciach widać fragment ściany z dwoma oknami.",
-    "summary": null,
+    "summary": "Mycie elewacji domu. Na zdjęciach widać fragment ściany z dwoma oknami.",
     "beforeText": "Na pierwszym ujęciu powierzchnia ściany ma miejscami ciemniejsze zabarwienie.",
     "visibleEffect": "Na drugim zdjęciu powierzchnia wokół okien wygląda na jaśniejszą.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "elewacja-budynek",
@@ -188,16 +200,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie elewacji budynku z rzędem dużych okien i charakterystycznym trójkątnym oknem.",
-    "summary": null,
+    "summary": "Mycie elewacji budynku z rzędem dużych okien i charakterystycznym trójkątnym oknem.",
     "beforeText": "Na zdjęciu widać ciemniejsze smugi wokół okien i na sąsiedniej powierzchni.",
     "visibleEffect": "Na ujęciu po myciu ślady wokół okien są mniej widoczne.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "rynny",
@@ -228,16 +243,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Czyszczenie odcinka rynny osłoniętego siatką.",
-    "summary": null,
+    "summary": "Czyszczenie odcinka rynny osłoniętego siatką.",
     "beforeText": "Przy siatce zgromadziły się liście i gałązki.",
     "visibleEffect": "Na drugim ujęciu widać wnętrze rynny i siatkę; przy pokazanym odcinku nie ma skupiska liści widocznego na pierwszym zdjęciu.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "kostka-granit-firma",
@@ -268,16 +286,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie zakrzywionej ścieżki z kostki przy budynku.",
-    "summary": null,
+    "summary": "Mycie zakrzywionej ścieżki z kostki przy budynku.",
     "beforeText": "Między elementami kostki widać zielony nalot.",
     "visibleEffect": "Na drugim zdjęciu widać jaśniejszą kostkę i bardziej czytelny układ rzędów.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "kostka-sciezka-dom",
@@ -308,16 +329,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie ścieżki i podestu z kostki przy schodach.",
-    "summary": null,
+    "summary": "Mycie ścieżki i podestu z kostki przy schodach.",
     "beforeText": "Nawierzchnia przy schodach i przy brzegu trawnika jest miejscami ciemna.",
     "visibleEffect": "Na drugim ujęciu widoczne są cieplejsze odcienie i zarys poszczególnych kostek.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "chodnik-ogrodzenie",
@@ -348,16 +372,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie chodnika z kostki biegnącego wzdłuż ogrodzenia.",
-    "summary": null,
+    "summary": "Mycie chodnika z kostki biegnącego wzdłuż ogrodzenia.",
     "beforeText": "Między kostkami, zwłaszcza wzdłuż krawędzi, widać przebarwienia i miejscami zielony nalot.",
     "visibleEffect": "Na drugim zdjęciu widoczny jest ceglasty odcień kostek oraz ich powtarzalny kształt.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "elewacja-wielorodzinny",
@@ -388,16 +415,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie elewacji budynku wielorodzinnego między rzędami balkonów.",
-    "summary": null,
+    "summary": "Mycie elewacji budynku wielorodzinnego między rzędami balkonów.",
     "beforeText": "Na pierwszym ujęciu pod balkonami widać ślady i nierówny odcień powierzchni.",
     "visibleEffect": "Na drugim zdjęciu powierzchnia wygląda na bardziej jednolitą.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": "multifamily"
+    "objectGroup": "multifamily",
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "elewacja-wspolnota",
@@ -428,16 +458,19 @@
         "note": "Karta w galerii i przypisana para zdjęć."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
     "draftText": "Mycie elewacji bloku mieszkalnego. Porównanie obejmuje fragment ściany z kilkoma rzędami okien.",
-    "summary": null,
+    "summary": "Mycie elewacji bloku mieszkalnego. Porównanie obejmuje fragment ściany z kilkoma rzędami okien.",
     "beforeText": "Pod oknami widać ciemniejsze ślady.",
     "visibleEffect": "Na drugim zdjęciu ślady pod oknami są mniej wyraźne.",
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": "multifamily"
+    "objectGroup": "multifamily",
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   },
   {
     "id": "okna-na-wysokosci",
@@ -448,7 +481,7 @@
     "objectType": null,
     "location": null,
     "completionDate": null,
-    "scopeOfWork": "Mycie okien na wysokości. Fotografia dokumentuje etap pracy.",
+    "scopeOfWork": "Mycie okien widocznych na zdjęciu.",
     "method": null,
     "result": null,
     "beforeImage": null,
@@ -462,19 +495,22 @@
     ],
     "evidence": [
       {
-        "source": "blog/mycie-okien-na-wysokosci-krakow.html",
-        "note": "Artykuł opisuje zlecenie i pokazuje zdjęcie procesu. Powiązanie zdjęcia z konkretnym obiektem wymaga potwierdzenia."
+        "source": "uslugi/mycie-okien.html",
+        "note": "Zdjęcie przedstawia pracę przy oknach. Publikacja anonimowa, bez przypisania do klienta lub artykułu."
       }
     ],
-    "verificationStatus": "pending",
-    "publicationStatus": "draft",
-    "draftText": "Zdjęcie z prac przy oknach na wysokości pokazuje pracownika przy elewacji.",
-    "summary": null,
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
+    "draftText": "Zdjęcie przedstawia mycie okien na wysokości w trakcie prac.",
+    "summary": "Zdjęcie przedstawia mycie okien na wysokości w trakcie prac.",
     "beforeText": null,
     "visibleEffect": null,
     "ownerVisualConfirmation": true,
-    "photoPublicationRightsConfirmed": false,
+    "photoPublicationRightsConfirmed": true,
     "photoAssignmentConfirmed": false,
-    "objectGroup": null
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   }
 ]
