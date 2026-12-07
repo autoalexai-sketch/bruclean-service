@@ -15,6 +15,9 @@
 - [Czyszczenie przemysłowe / hal](https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html): Czyszczenie hal przemysłowych, magazynów, stacji paliw i obiektów komercyjnych, praca bez przestojów, zgodność z BHP klienta.
 - [Malowanie i impregnacja](https://brucleanservice.pl/uslugi/malowanie-impregnacja.html): Malowanie elewacji i obiektów przemysłowych oraz impregnacja hydrofobowa dachów, kostki brukowej i kamienia.
 - [Sprzątanie pomieszczeń](https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html): Sprzątanie biur, mieszkań, domów, klatek schodowych, parkingów podziemnych, magazynów i obiektów po remoncie w Krakowie i Małopolsce.
+- [Diagnostyka i lokalizacja nieszczelności dachów](https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html): Diagnostyka i lokalizacja nieszczelności dachu. Zgłoś miejsce i okoliczności pojawienia się śladów wody, aby ustalić zakres oceny.
+- [Naprawa i uszczelnianie dachów](https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html): Usuwanie nieszczelności dachów po ocenie pokrycia i źródła przecieku. Uzgodnij zakres miejscowej naprawy i poproś o wycenę.
+- [Drobne naprawy i konserwacja elewacji](https://brucleanservice.pl/uslugi/naprawa-elewacji.html): Drobne naprawy i miejscowa konserwacja elewacji. Zgłoś widoczną usterkę, aby ustalić zakres prac i sposób dostępu.
 
 ## Blog
 
@@ -65,3 +68,10 @@
 - [Mycie elewacji budynku wielorodzinnego](https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html): Mycie elewacji budynku wielorodzinnego między rzędami balkonów.
 - [Mycie elewacji bloku mieszkalnego](https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html): Mycie elewacji bloku mieszkalnego. Porównanie obejmuje fragment ściany z kilkoma rzędami okien.
 - [Mycie okien na wysokości](https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html): Zdjęcie przedstawia mycie okien na wysokości w trakcie prac.
+
+## Dla biznesu
+
+- [Dla biznesu](https://brucleanservice.pl/dla-biznesu/): Czyszczenie, prace wysokościowe i diagnostyka nieszczelności dachów dla firm, wspólnot i zarządców. Opisz obiekt i poproś o wycenę.
+- [Wspólnoty mieszkaniowe](https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html): Mycie elewacji i okien, czyszczenie rynien oraz diagnostyka przecieków dachów. Uzgodnij zakres prac w częściach wspólnych.
+- [Zarządcy nieruchomości](https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html): Zgłoś jeden budynek lub kilka obiektów. Uzgodnij priorytety czyszczenia, prac wysokościowych i diagnostyki nieszczelności dachów.
+- [Obiekty komercyjne i przemysłowe](https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html): Czyszczenie hal, magazynów i elewacji, mycie przeszkleń oraz diagnostyka i naprawa nieszczelności dachów. Omów zakres i dostęp.
