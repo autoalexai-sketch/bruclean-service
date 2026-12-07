@@ -152,3 +152,14 @@
 Каталог, 12 страниц, навигация, sitemap на 50 URL и llms.txt включены
 в Draft PR #61. Рабочие CSS и код интеграций сохранены. Слияние,
 публикация и обновление Business Agent не выполнялись.
+
+## Stage 3B — B2B i prace przy nieruchomościach
+
+Dodano cztery strony Dla biznesu, nawigację, odnośniki kontekstowe,
+sitemap i llms.txt. Właściciel potwierdził diagnostykę i lokalizację
+nieszczelności dachów oraz prace związane z usuwaniem przecieków.
+Dobór technologii i zakres naprawy podlegają indywidualnej ocenie.
+
+Materiał do przyjęcia: content/stage-3b-review.md. Polski materiał
+Business Agent v1.2 przygotowano do późniejszego wdrożenia. Nie zmieniano
+formularza, analityki, czatu, Workers ani stylów produkcyjnych.

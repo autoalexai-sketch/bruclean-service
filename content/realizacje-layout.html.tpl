@@ -17,6 +17,8 @@
       <nav aria-label="Menu główne" class="flex flex-wrap gap-4 text-sm font-medium">
         <a href="/#oferta" class="hover:text-brand-orange">Oferta</a>
         <a href="/realizacje/" class="hover:text-brand-orange">Realizacje</a>
+        <a href="/blog/">Blog</a>
+        <a href="/dla-biznesu/">Dla biznesu</a>
         <a href="/#kontakt" class="hover:text-brand-orange">Kontakt</a>
       </nav>
     </div>
@@ -29,6 +31,7 @@
     <div class="max-w-7xl mx-auto px-4 py-10 flex flex-wrap gap-4">
       <a href="/">BruClean Service</a>
       <a href="/realizacje/">Realizacje</a>
+      <a href="/dla-biznesu/">Dla biznesu</a>
       <a href="/#kontakt">Kontakt</a>
     </div>
   </footer>

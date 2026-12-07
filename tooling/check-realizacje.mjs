@@ -137,7 +137,8 @@ const gallery = readFileSync('index.html', 'utf8').match(/<section id="realizacj
 assert(gallery && !/Małopolska|Kraków|Skawina|Wieliczka|Myślenice/.test(gallery));
 assert.equal((gallery.match(/class="ba-item /g) ?? []).length, 11);
 const urls = [...full.get('/sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
-assert.equal(urls.length, 50);
+assert.equal(urls.filter(url => url.includes('/realizacje/')).length, 13);
+assert.equal(urls.length, 54);
 assert.equal(new Set(urls).size, urls.length);
 const single = buildSection([sample, ...registry.slice(1).map(entry => ({
   ...entry, publicationStatus: 'draft', verificationStatus: 'pending', summary: null,

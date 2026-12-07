@@ -184,12 +184,20 @@ function textSection(heading, text) {
     </section>` : '';
 }
 
+const businessCases = {
+  'elewacja-wspolnota': ['wspolnoty-mieszkaniowe', 'Zobacz ofertę dla wspólnot mieszkaniowych'],
+  'rynny': ['wspolnoty-mieszkaniowe', 'Zobacz ofertę dla wspólnot mieszkaniowych'],
+  'okna-na-wysokosci': ['zarzadcy-nieruchomosci', 'Zobacz ofertę dla zarządców nieruchomości'],
+  'elewacja-budynek': ['obiekty-komercyjne-i-przemyslowe', 'Zobacz ofertę dla obiektów komercyjnych i przemysłowych'],
+};
+
 function casePage(entry, review) {
   const { title } = entry;
   const path = pathOf(entry);
   const description = descriptionOf(entry);
   const crumbs = [{ name: 'Strona główna', path: '/' }, { name: 'Realizacje', path: section }, { name: title, path }];
   const cover = coverOf(entry);
+  const business = businessCases[entry.id];
   const graph = [{
     '@type': 'Article', headline: title, description,
     mainEntityOfPage: origin + path,
@@ -229,6 +237,7 @@ function casePage(entry, review) {
       <h2 class="text-2xl font-bold">Powiązana usługa</h2>
       <p><a href="${entry.service}">${services[entry.service]}</a></p>
       <p><a href="${section}">Zobacz inne realizacje</a></p>
+      ${business ? `<p><a href="/dla-biznesu/${business[0]}.html">${business[1]}</a></p>` : ''}
     </section>
     <p><a class="inline-flex bg-brand-dark text-white rounded-xl px-6 py-3 font-bold" href="/#kontakt">Zapytaj o wycenę podobnej realizacji</a></p>
   </article>`;
