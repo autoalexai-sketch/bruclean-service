@@ -28,6 +28,8 @@ jobs:
         run: |
           test ! -e .build/pages/content
           test ! -e .build/pages/tooling
+          test ! -e .build/pages/node_modules
+          test ! -e .build/pages/DEVLOG.html
           cmp css/home.css .build/pages/css/home.css
           cmp css/tailwind.min.css .build/pages/css/tailwind.min.css
           cd .build/pages

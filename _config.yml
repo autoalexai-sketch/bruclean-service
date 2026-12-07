@@ -1,3 +1,5 @@
 exclude:
   - content
   - tooling
+  - node_modules
+  - DEVLOG.md
