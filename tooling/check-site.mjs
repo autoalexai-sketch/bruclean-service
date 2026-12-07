@@ -82,6 +82,10 @@ function checkCompany() {
     report('index.html', 'missing or inconsistent canonical company entities');
     return;
   }
+  // The operating entity represents a service-area business without a walk-in office.
+  if (['address', 'geo', 'hasMap', 'openingHours', 'openingHoursSpecification'].some(key => key in business)) {
+    report('index.html', 'service-area entity must not expose premises or office hours');
+  }
   if (!org.telephone || !org.email || org.telephone !== business.telephone || org.email !== business.email ||
       [org, business, website].some(node => node.url !== origin + '/') ||
       business.contactPoint?.telephone !== org.telephone ||

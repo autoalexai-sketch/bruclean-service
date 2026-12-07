@@ -44,27 +44,24 @@
   },
   "operationalBase": {
     "value": {
-      "@type": "PostalAddress",
-      "streetAddress": "ul. Marii Jaremy 9",
-      "postalCode": "31-318",
-      "addressLocality": "Kraków",
-      "addressRegion": "małopolskie",
-      "addressCountry": "PL"
+      "city": "Kraków",
+      "region": "małopolskie",
+      "country": "PL"
     },
-    "source": "index.html; o-firmie.html",
-    "status": "published",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
     "checkedOn": "2026-12-07"
   },
   "telephone": {
     "value": "+48797584863",
-    "source": "index.html; o-firmie.html; llms.txt",
-    "status": "published",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
     "checkedOn": "2026-12-07"
   },
   "email": {
     "value": "kontakt@brucleanservice.pl",
-    "source": "index.html; o-firmie.html; llms.txt",
-    "status": "published",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
     "checkedOn": "2026-12-07"
   },
   "website": {
@@ -89,8 +86,8 @@
       "scope": "telephone-contact",
       "timeZone": "Europe/Warsaw"
     },
-    "source": "Zadanie Stage 4C; index.html; o-firmie.html",
-    "status": "owner-provided",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
     "checkedOn": "2026-12-07"
   },
   "areaServed": {
@@ -144,10 +141,10 @@
     "value": {
       "kilometers": 100,
       "center": "Kraków",
-      "scope": "published service radius; confirm travel per address"
+      "scope": "standard service area"
     },
-    "source": "Zadanie Stage 4C; index.html; o-firmie.html",
-    "status": "published",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
     "checkedOn": "2026-12-07"
   },
   "logo": {
@@ -171,15 +168,25 @@
     },
     {
       "value": "https://www.youtube.com/@BruClean-Service",
-      "source": "index.html; odczyt zablokowany HTTP 403",
-      "status": "unverified-existing",
-      "checkedOn": "2026-12-07"
+      "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "technicalVerification": {
+        "httpStatus": 403,
+        "checkedOn": "2026-12-07",
+        "contentIndependentlyVerified": false
+      }
     },
     {
       "value": "https://maps.google.com/?cid=10653401279017712004",
-      "source": "index.html; odczyt ograniczony HTTP 429",
-      "status": "unverified-existing",
-      "checkedOn": "2026-12-07"
+      "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "technicalVerification": {
+        "httpStatus": 429,
+        "checkedOn": "2026-12-07",
+        "contentIndependentlyVerified": false
+      }
     }
   ],
   "otherOfficialChannels": [
@@ -293,5 +300,35 @@
       "checkedOn": "2026-12-07",
       "claimId": "C14"
     }
-  ]
+  ],
+  "businessModel": {
+    "value": "service-area business",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "customerFacingOffice": {
+    "value": false,
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "onSiteServices": {
+    "value": true,
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "extendedServiceArea": {
+    "value": "individual agreement",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "serviceAvailability": {
+    "value": "all confirmed services in standard service area, subject to individual assessment",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  }
 }
