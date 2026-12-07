@@ -8,6 +8,13 @@ const origin = 'https://brucleanservice.pl';
 const root = process.cwd();
 const problems = [];
 const pages = new Map();
+const entityIds = {
+  organization: origin + '/#organization',
+  business: origin + '/#business',
+  website: origin + '/#website',
+};
+const companyNodes = new Map();
+const contactLinks = [];
 const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 const verification = /^google[0-9a-f]+\.html$/;
 
@@ -40,6 +47,75 @@ function walk(node, visit) {
   if (node.tagName) visit(node);
   for (const child of node.childNodes ?? []) walk(child, visit);
   if (node.content) walk(node.content, visit);
+}
+
+function checkEntityReferences(path, data) {
+  if (Array.isArray(data)) {
+    for (const item of data) checkEntityReferences(path, item);
+    return;
+  }
+  if (!data || typeof data !== 'object') return;
+
+  if (Object.values(entityIds).includes(data['@id']) && data['@type']) {
+    if (path !== 'index.html' || companyNodes.has(data['@id'])) {
+      report(path, 'duplicate company entity ' + data['@id']);
+    }
+    companyNodes.set(data['@id'], data);
+  }
+  if (data['@type'] === 'Service' && data.provider?.['@id'] !== entityIds.business) {
+    report(path, 'Service.provider must reference ' + entityIds.business);
+  }
+  if (['WebSite', 'BlogPosting', 'Article'].includes(data['@type']) &&
+      data.publisher?.['@id'] !== entityIds.organization) {
+    report(path, 'publisher must reference ' + entityIds.organization);
+  }
+
+  for (const value of Object.values(data)) checkEntityReferences(path, value);
+}
+
+function checkCompany() {
+  const org = companyNodes.get(entityIds.organization);
+  const business = companyNodes.get(entityIds.business);
+  const website = companyNodes.get(entityIds.website);
+  if (org?.['@type'] !== 'Organization' || business?.['@type'] !== 'HomeAndConstructionBusiness' ||
+      website?.['@type'] !== 'WebSite' || business.parentOrganization?.['@id'] !== entityIds.organization) {
+    report('index.html', 'missing or inconsistent canonical company entities');
+    return;
+  }
+  if (!org.telephone || !org.email || org.telephone !== business.telephone || org.email !== business.email ||
+      [org, business, website].some(node => node.url !== origin + '/') ||
+      business.contactPoint?.telephone !== org.telephone ||
+      business.contactPoint?.hoursAvailable?.['@type'] !== 'OpeningHoursSpecification') {
+    report('index.html', 'inconsistent company contact data');
+  }
+  for (const [path, href] of contactLinks) {
+    const expected = href.startsWith('tel:') ? 'tel:' + org.telephone : 'mailto:' + org.email;
+    if (href !== expected) report(path, 'contact link differs from company entity: ' + href);
+  }
+
+  // The registry is present in the checkout and deliberately excluded from Pages.
+  const path = 'content/company-entity.json';
+  if (!existsSync(path)) return;
+  try {
+    const registry = JSON.parse(readFileSync(path, 'utf8'));
+    const expected = {
+      brand: org.name, legalName: org.legalName, telephone: org.telephone, email: org.email,
+      website: org.url, organizationId: org['@id'], businessId: business['@id'], websiteId: website['@id'],
+    };
+    for (const { propertyID, value } of org.identifier ?? []) expected[propertyID.toLowerCase()] = value;
+    for (const [key, value] of Object.entries(expected)) {
+      if (registry[key]?.value !== value) report(path, 'value differs from company entity: ' + key);
+    }
+    const { scope, timeZone, ...hours } = registry.contactHours.value;
+    const publishedHours = business.contactPoint?.hoursAvailable;
+    for (const key of ['opens', 'closes', 'dayOfWeek']) {
+      if (JSON.stringify(hours[key]) !== JSON.stringify(publishedHours?.[key])) {
+        report(path, 'telephone contact hours differ from company entity: ' + key);
+      }
+    }
+  } catch (error) {
+    report(path, error.message);
+  }
 }
 
 function siteUrl(path) {
@@ -81,6 +157,7 @@ for (const path of htmlFiles('.')) {
     const tag = node.tagName;
     if (attrs.id) page.ids.add(attrs.id);
     if (tag === 'a' && attrs.name) page.ids.add(attrs.name);
+    if (tag === 'a' && /^(tel|mailto):/.test(attrs.href ?? '')) contactLinks.push([path, attrs.href]);
     if (tag === 'title' && node.childNodes.some(child => child.value?.trim())) page.titles++;
     if (tag === 'meta' && attrs.name === 'description' && attrs.content?.trim()) page.descriptions++;
     if (tag === 'link' && attrs.rel === 'canonical') page.canonicals.push(attrs.href);
@@ -103,7 +180,7 @@ for (const path of htmlFiles('.')) {
     if (tag === 'script' && !attrs.src) {
       const code = node.childNodes.map(child => child.value ?? '').join('');
       try {
-        if (attrs.type === 'application/ld+json') JSON.parse(code);
+        if (attrs.type === 'application/ld+json') checkEntityReferences(path, JSON.parse(code));
         if (!attrs.type || attrs.type === 'text/javascript') new Script(code, { filename: path });
       } catch (error) {
         report(path, (attrs.type ?? 'JavaScript') + ': ' + error.message);
@@ -128,6 +205,8 @@ for (const path of htmlFiles('.')) {
     report(path, 'chat attachment preview needs alternative text');
   }
 }
+
+checkCompany();
 
 for (const [path, page] of pages) {
   for (const link of new Set(page.links)) {
