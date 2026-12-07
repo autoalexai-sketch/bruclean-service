@@ -54,3 +54,18 @@ Pliki w `css/` to działające style serwisu. Nowa konfiguracja odtwarza proces
 generowania kandydatów na podstawie obecnych źródeł. Przed podłączeniem wyników
 z `.build/css/` wymagane jest osobne porównanie selektorów i testy wizualne
 oraz funkcjonalne.
+
+## Realizacje
+
+Rejestr i treści 12 realizacji są w `content/realizacje.json`. Uruchom
+`npm run serve:realizacje` i otwórz `http://127.0.0.1:8766/realizacje/`,
+aby obejrzeć katalog, strony i przygotowane odnośniki. Statyczny podgląd
+można wygenerować przez `npm run preview:realizacje`.
+
+`npm run build:realizacje` przygotowuje pakiet do osobnej publikacji w
+`.build/realizacje-release/`. Każdy publikowany przypadek wymaga zaakceptowanego streszczenia, zgody
+na użycie zdjęć, przeglądu prywatności i obu statusów publikacyjnych.
+Przypisanie materiałów do wskazanego klienta lub zlecenia wymaga osobnego
+potwierdzenia. Rozdział przygotowany do wydania zawiera 12 stron realizacji
+i katalog; mapa witryny obejmuje 50 adresów. GitHub Pages wyklucza
+`content/` i `tooling/`.
