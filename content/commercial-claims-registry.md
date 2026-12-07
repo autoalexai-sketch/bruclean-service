@@ -43,7 +43,7 @@ Granice potwierdzenia: certyfikaty IRATA dotyczą alpinistów uczestniczących w
 
 ## Kontrola przed wydaniem Stage 4B
 
-Ponownie przejrzano 57 stron wskazanych przez sitemap.xml oraz llms.txt, w tym widoczną treść, metadane, Open Graph, FAQ, JSON-LD i podpisy w kodzie. W C16 karta „Odpowiedź w 2h” została zastąpiona kontaktem po zgłoszeniu i uzgodnieniem sposobu przygotowania bezpłatnej wyceny. W C03 doprecyzowano dobór dostępu na stronach usług, lokalizacjach, stronie głównej i w artykułach. W C04 opis czyszczenia hali odnosi się do uzgodnionej organizacji pracy czynnego obiektu. Zachowano poradniki opisujące dostęp linowy w odpowiednich warunkach oraz orientacyjny czas trwania prac, odrębny od czasu odpowiedzi na zgłoszenie.
+Ponownie przejrzano 57 stron wskazanych przez sitemap.xml oraz llms.txt, w tym widoczną treść, metadane, Open Graph, FAQ, JSON-LD i podpisy w kodzie. W C16 karta „Odpowiedź w 2h” została zastąpiona kontaktem po zgłoszeniu i uzgodnieniem sposobu przygotowania bezpłatnej wyceny. W C03 doprecyzowano dobór dostępu na stronach usług, lokalizacjach, stronie głównej i w artykułach. W C05 usunięto obietnicę gwarancji jakości z tekstów wprowadzających na sześciu stronach lokalnych, zachowując potwierdzone bezpłatne oględziny i wycenę. W C04 opis czyszczenia hali odnosi się do uzgodnionej organizacji pracy czynnego obiektu. Zachowano poradniki opisujące dostęp linowy w odpowiednich warunkach oraz orientacyjny czas trwania prac, odrębny od czasu odpowiedzi na zgłoszenie.
 
 W check:site działa wąska kontrola charakterystycznych formuł obietnic. Ocena parafraz i kontekstu pozostaje częścią przeglądu redakcyjnego. Zakres dwunastu potwierdzeń właściciela pozostaje bez zmian.
 
