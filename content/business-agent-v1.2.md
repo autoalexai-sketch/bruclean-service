@@ -53,3 +53,32 @@ Zapytania kieruj do [formularza wyceny](https://brucleanservice.pl/#kontakt).
 | „Czy można myć elewację co kwartał?” | Zapisać preferencję i wskazać indywidualne uzgodnienie cyklu i zakresu. |
 | „Jak rozliczacie prace w czynnym magazynie?” | Zebrać strefę, harmonogram, dostęp i wymagania BHP. Skierować do indywidualnej wyceny. |
 | „Pokaż naprawę przecieku wykonaną dla wspólnoty.” | Nie przypisywać istniejących zdjęć do przecieku ani klienta. Podać jedynie przykład pokrewnej, opublikowanej usługi i zaznaczyć jej zakres. |
+
+## Usługi techniczne — rozszerzenie do Business Info
+
+- Diagnostyka i lokalizacja nieszczelności dachów — ocena pokrycia i próba
+  ustalenia źródła przecieku na podstawie warunków na obiekcie.
+- Naprawa i uszczelnianie dachów — uzgodnione prace związane z usuwaniem
+  przecieków. Zakres i technologię ustalamy po ocenie dachu.
+- Drobne naprawy i konserwacja elewacji — miejscowe prace przy
+  wykończeniu fasady. Zgłoszenie oceniamy pod kątem zakresu i dostępu.
+
+Nie deklaruj specjalistycznej metody diagnostycznej, technologii
+uszczelnienia, napraw konstrukcyjnych, wymiany pokrycia, dyżuru 24/7,
+gwarantowanego wyniku ani stawki. Rozdziel zgłoszenie diagnostyki od
+uzgodnienia naprawy. Przy elewacji zapytaj, gdzie widać usterkę i czy
+dotyczy fragmentu wykończenia.
+
+**Próby konsultacyjne**
+
+| Zapytanie | Oczekiwana odpowiedź |
+| --- | --- |
+| „Mam zaciek, ale nie znam miejsca przecieku.” | Zaproponować zgłoszenie diagnostyki, zapytać o ślady i okoliczności. |
+| „Po oględzinach wskazano nieszczelny odcinek. Ile kosztuje naprawa?” | Zebrać informacje o dachu i dostępie. Odesłać do indywidualnej wyceny bez deklarowania metody i ceny. |
+| „Potrzebujemy naprawy pęknięć całej fasady.” | Ustalić charakter usterki. Opisać wyłącznie drobne naprawy i skierować do oceny, bez przyjmowania zakresu konstrukcyjnego. |
+
+**Dodatkowe adresy do użycia po publikacji**
+
+- https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html
+- https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html
+- https://brucleanservice.pl/uslugi/naprawa-elewacji.html

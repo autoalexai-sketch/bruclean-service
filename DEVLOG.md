@@ -163,3 +163,13 @@ Dobór technologii i zakres naprawy podlegają indywidualnej ocenie.
 Materiał do przyjęcia: content/stage-3b-review.md. Polski materiał
 Business Agent v1.2 przygotowano do późniejszego wdrożenia. Nie zmieniano
 formularza, analityki, czatu, Workers ani stylów produkcyjnych.
+
+## Stage 3B+ — страницы технических услуг
+
+Добавлены самостоятельные страницы диагностики и локализации
+негерметичности крыш, устранения протечек и мелкого ремонта фасадов.
+Услуги связаны с каталогом Oferta, меню, релевантными услугами и B2B.
+Фотографии мойки не используются как свидетельство ремонта; для
+Open Graph используется логотип. Sitemap содержит 57 контентных URL,
+в том числе 14 страниц услуг. Business Agent v1.2 дополнен сценариями;
+настройки активного агента сохранены.
