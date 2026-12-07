@@ -130,18 +130,6 @@
             "addressRegion": "mazowieckie",
             "addressCountry": "PL"
           },
-          "founder": [
-            {
-              "@type": "Person",
-              "name": "Brunon Józefczyk",
-              "jobTitle": "Członek Zarządu"
-            },
-            {
-              "@type": "Person",
-              "name": "Oleksandr Latyntsev",
-              "jobTitle": "Członek Zarządu"
-            }
-          ],
           "sameAs": [
             "https://www.facebook.com/profile.php?id=61591964332345",
             "https://www.instagram.com/brucleanservice.pl",
@@ -156,29 +144,15 @@
           "parentOrganization": {
             "@id": "https://brucleanservice.pl/#organization"
           },
-          "description": "Profesjonalne mycie kostki brukowej, elewacji i dachów, prace wysokościowe, czyszczenie przemysłowe oraz malowanie obiektów. Baza w Krakowie, obsługa Małopolski w promieniu do 100 km.",
-          "disambiguatingDescription": "BruClean Service Sp. z o.o. (NIP 5273220571, KRS 0001243791) z bazą operacyjną przy ul. Marii Jaremy 9 w Krakowie — nie mylić z innymi firmami o podobnej nazwie.",
+          "description": "Profesjonalne mycie kostki brukowej, elewacji i dachów, prace wysokościowe, czyszczenie przemysłowe oraz malowanie obiektów. BruClean Service jest firmą świadczącą usługi wyjazdowe bezpośrednio u klientów. Baza operacyjna znajduje się w Krakowie i nie prowadzi stacjonarnej obsługi klientów. Obsługujemy klientów w Krakowie i Małopolsce, standardowo w promieniu do około 100 km od Krakowa. Realizacja prac poza standardowym obszarem działania jest możliwa po indywidualnym uzgodnieniu.",
+          "disambiguatingDescription": "BruClean Service Sp. z o.o. (NIP 5273220571, KRS 0001243791) świadczy usługi wyjazdowe z bazy w Krakowie. Siedziba rejestrowa znajduje się w Warszawie.",
           "url": "https://brucleanservice.pl/",
           "image": "https://brucleanservice.pl/images/logo-bruclean-og.png",
           "logo": "https://brucleanservice.pl/images/logo-bruclean-og.png",
           "telephone": "+48797584863",
           "email": "kontakt@brucleanservice.pl",
-          "hasMap": "https://maps.google.com/?cid=10653401279017712004",
           "priceRange": "8–24 zł/m²",
           "currenciesAccepted": "PLN",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "ul. Marii Jaremy 9",
-            "postalCode": "31-318",
-            "addressLocality": "Kraków",
-            "addressRegion": "małopolskie",
-            "addressCountry": "PL"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 50.085706,
-            "longitude": 19.9101098
-          },
           "areaServed": [
             {
               "@type": "City",
@@ -219,29 +193,25 @@
             {
               "@type": "AdministrativeArea",
               "name": "województwo małopolskie"
-            },
-            {
-              "@type": "GeoCircle",
-              "geoMidpoint": {
-                "@type": "GeoCoordinates",
-                "latitude": 50.085706,
-                "longitude": 19.9101098
-              },
-              "geoRadius": "100000"
             }
           ],
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday"
-            ],
-            "opens": "07:00",
-            "closes": "20:00"
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+48797584863",
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "07:00",
+              "closes": "20:00"
+            }
           },
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -251,6 +221,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Mycie i czyszczenie kostki brukowej",
                   "url": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html"
                 }
@@ -259,6 +230,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Mycie i czyszczenie elewacji",
                   "url": "https://brucleanservice.pl/uslugi/mycie-elewacji.html"
                 }
@@ -267,6 +239,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Mycie i czyszczenie dachów",
                   "url": "https://brucleanservice.pl/uslugi/mycie-dachow.html"
                 }
@@ -275,6 +248,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Prace wysokościowe / alpinizm przemysłowy",
                   "url": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html"
                 }
@@ -283,6 +257,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Mycie okien, także na wysokości",
                   "url": "https://brucleanservice.pl/uslugi/mycie-okien.html"
                 }
@@ -291,6 +266,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Czyszczenie, udrażnianie i uszczelnianie rynien oraz rur spustowych",
                   "url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html"
                 }
@@ -299,6 +275,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Czyszczenie hal przemysłowych i magazynów",
                   "url": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html"
                 }
@@ -307,6 +284,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Malowanie elewacji i obiektów przemysłowych",
                   "url": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html"
                 }
@@ -315,6 +293,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Impregnacja dachów, kostki brukowej, elewacji, kamienia",
                   "url": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html"
                 }
@@ -323,6 +302,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Montaż płotków i haków śniegowych na dachach",
                   "url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html"
                 }
@@ -331,6 +311,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Sprzątanie pomieszczeń",
                   "url": "https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html"
                 }
@@ -339,6 +320,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Odśnieżanie dachów i usuwanie sopli",
                   "url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html"
                 }
@@ -347,6 +329,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Piaskowanie"
                 }
               },
@@ -354,6 +337,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "provider": { "@id": "https://brucleanservice.pl/#business" },
                   "name": "Renowacja murów, ogrodzeń, kamienia, cegły i zabytków"
                 }
               }
@@ -401,7 +385,7 @@
                 "name": "Czy działacie tylko w Krakowie, czy też w innych miastach Małopolski?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Nasza baza znajduje się w Krakowie, a mobilne ekipy obsługują klientów w promieniu do 100 km, m.in. w Skawinie, Wieliczce, Bochni, Myślenicach, Wadowicach, Tarnowie, Chrzanowie i Olkuszu."
+                    "text": "Obsługujemy klientów w Krakowie i Małopolsce, standardowo w promieniu do około 100 km od Krakowa. Realizacja prac poza standardowym obszarem działania jest możliwa po indywidualnym uzgodnieniu. Obsługujemy m.in. Skawinę, Wieliczkę, Bochnię, Myślenice, Wadowice, Tarnów, Chrzanów i Olkusz."
                 }
             },
             {
@@ -550,7 +534,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                 </h1>
 
                 <p class="text-lg sm:text-xl text-brand-gray leading-relaxed">
-                    Usuwamy brud, mech, glony i plamy z kostki brukowej, elewacji i dachów. Ciśnienie i temperaturę wody ustawiamy pod konkretną powierzchnię, a po myciu możemy ją zaimpregnować. Pracujemy w Krakowie i w promieniu 100 km.
+                    Usuwamy brud, mech, glony i plamy z kostki brukowej, elewacji i dachów. Ciśnienie i temperaturę wody ustawiamy pod konkretną powierzchnię, a po myciu możemy ją zaimpregnować. Pracujemy u klientów w Krakowie i Małopolsce. Dalsze wyjazdy uzgadniamy indywidualnie.
                 </p>
 
                 <ul class="flex flex-wrap gap-2.5">
@@ -610,10 +594,10 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                 </div>
                 <div class="bg-brand-lightBg border border-gray-200/80 rounded-3xl p-5 sm:p-7 space-y-3">
                     <div class="flex items-start justify-between gap-2">
-                        <p class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-brand-gray">Zasięg</p>
+                        <p class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-brand-gray">Standardowy zasięg</p>
                         <span class="w-9 h-9 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center shrink-0"><i class="fa-solid fa-location-dot"></i></span>
                     </div>
-                    <p class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight whitespace-nowrap">100 km</p>
+                    <p class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight whitespace-nowrap">ok. 100 km</p>
                     <p class="text-xs sm:text-sm text-brand-gray leading-relaxed">Kraków, Wieliczka, Skawina, Bochnia, Myślenice</p>
                 </div>
                 <div class="bg-brand-lightBg border border-gray-200/80 rounded-3xl p-5 sm:p-7 space-y-3">
@@ -887,7 +871,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
             <div id="obszar" class="lg:col-span-5 space-y-6">
                 <div class="space-y-3">
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight">Gdzie pracujemy</h2>
-                    <p class="text-brand-gray leading-relaxed">Baza mieści się w Krakowie przy ul. Marii Jaremy 9. Dojeżdżamy do klientów w całej Małopolsce, w promieniu do 100 km. Oględziny i wycena są bezpłatne.</p>
+                    <p class="text-brand-gray leading-relaxed">BruClean Service jest firmą świadczącą usługi wyjazdowe bezpośrednio u klientów. Baza operacyjna znajduje się w Krakowie i nie prowadzi stacjonarnej obsługi klientów. Obsługujemy klientów w Krakowie i Małopolsce, standardowo w promieniu do około 100 km od Krakowa. Realizacja prac poza standardowym obszarem działania jest możliwa po indywidualnym uzgodnieniu. Oględziny i wycena są bezpłatne.</p>
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                     <div class="bg-white border border-gray-200/80 rounded-2xl px-4 py-3"><p class="font-bold text-brand-dark">Kraków</p><p class="text-xs text-brand-gray">baza</p></div>
@@ -899,7 +883,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                     <div class="bg-white border border-gray-200/80 rounded-2xl px-4 py-3"><p class="font-bold text-brand-dark">Tarnów</p><p class="text-xs text-brand-gray">powiat tarnowski</p></div>
                     <div class="bg-white border border-gray-200/80 rounded-2xl px-4 py-3"><p class="font-bold text-brand-dark">Chrzanów</p><p class="text-xs text-brand-gray">powiat chrzanowski</p></div>
                     <div class="bg-white border border-gray-200/80 rounded-2xl px-4 py-3"><p class="font-bold text-brand-dark">Olkusz</p><p class="text-xs text-brand-gray">powiat olkuski</p></div>
-                    <div class="bg-brand-orange text-white rounded-2xl px-4 py-3 shadow-md shadow-brand-orange/20"><p class="font-bold">Cała Małopolska</p><p class="text-xs text-white/80">do 100 km od Krakowa</p></div>
+                    <div class="bg-brand-orange text-white rounded-2xl px-4 py-3 shadow-md shadow-brand-orange/20"><p class="font-bold">Małopolska</p><p class="text-xs text-white/80">standardowo do ok. 100 km od Krakowa</p></div>
                 </div>
                 <div class="bg-white border border-gray-200/80 rounded-2xl p-4 flex items-center justify-between gap-4">
                     <p class="text-sm text-brand-gray">Nie ma Twojej miejscowości? Zapytaj, często dojeżdżamy dalej.</p>
@@ -1012,14 +996,14 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                         <p class="text-xs text-brand-gray leading-relaxed pt-1">To tylko orientacja. Ostateczną cenę podajemy po oględzinach, bo zależy od zabrudzenia i dostępu do powierzchni. Dodatki wyceniamy osobno.</p>
                     </div>
                     <ul class="space-y-3 text-sm font-semibold text-brand-dark">
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i> Bezpłatne oględziny w promieniu 100 km</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i> Bezpłatne oględziny i wycena</li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i> Bezpłatne oględziny i wycena</li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i> Cena po obejrzeniu powierzchni, bez niespodzianek</li>
                     </ul>
                     <div class="space-y-3 pt-5 border-t border-gray-100">
                         <a href="tel:+48797584863" class="flex items-center justify-center gap-2 border-2 border-gray-200 hover:border-brand-orange rounded-2xl py-3 font-bold text-brand-dark whitespace-nowrap transition-colors"><i class="fa-solid fa-phone text-brand-orange"></i> Zadzwoń: +48 797 584 863</a>
                         <a href="mailto:kontakt@brucleanservice.pl" class="flex items-center justify-center gap-2 text-sm font-semibold text-brand-gray hover:text-brand-orange break-all transition-colors"><i class="fa-solid fa-envelope text-brand-orange"></i> kontakt@brucleanservice.pl</a>
-                        <p class="flex items-center justify-center gap-2 text-xs text-brand-gray"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> Odbieramy telefony w godzinach 7:00 - 20:00 (Pon. - Sob.)</p>
+                        <p class="flex items-center justify-center gap-2 text-xs text-brand-gray"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> Kontakt telefoniczny: poniedziałek–sobota, 7:00–20:00.</p>
                     </div>
                 </aside>
             </form>
@@ -1059,7 +1043,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                         <span class="w-8 h-8 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center shrink-0"><i class="fa-solid fa-chevron-down text-xs faq-chevron transition-transform"></i></span>
                     </summary>
                     <p class="text-brand-gray leading-relaxed mt-4 pt-4 border-t border-gray-100">
-                        Nasza baza znajduje się w Krakowie, a mobilne ekipy obsługują klientów w promieniu do 100 km, m.in. w Skawinie, Wieliczce, Bochni, Myślenicach, Wadowicach, Tarnowie, Chrzanowie i Olkuszu.
+                        Obsługujemy klientów w Krakowie i Małopolsce, standardowo w promieniu do około 100 km od Krakowa. Realizacja prac poza standardowym obszarem działania jest możliwa po indywidualnym uzgodnieniu. Obsługujemy m.in. Skawinę, Wieliczkę, Bochnię, Myślenice, Wadowice, Tarnów, Chrzanów i Olkusz.
                     </p>
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-200/80 shadow-sm px-6 py-5">
@@ -1167,8 +1151,8 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                 <ul class="space-y-3 text-sm text-gray-400">
                     <li><a href="tel:+48797584863" class="flex items-center gap-2 font-bold text-white hover:text-brand-orange"><i class="fa-solid fa-phone text-brand-orange"></i> +48 797 584 863</a></li>
                     <li><a href="mailto:kontakt@brucleanservice.pl" class="flex items-center gap-2 hover:text-white break-all"><i class="fa-solid fa-envelope text-brand-orange"></i> kontakt@brucleanservice.pl</a></li>
-                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-orange"></i> Baza: ul. Marii Jaremy 9, 31-318 Kraków</li>
-                    <li class="flex items-center gap-2"><i class="fa-solid fa-clock text-brand-orange"></i> Pon. – Sob.: 7:00 – 20:00</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-orange"></i> Baza operacyjna: Kraków (bez obsługi stacjonarnej)</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-clock text-brand-orange"></i> Kontakt telefoniczny: poniedziałek–sobota, 7:00–20:00.</li>
                 </ul>
             </div>
         </div>

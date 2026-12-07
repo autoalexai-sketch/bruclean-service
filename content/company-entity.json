@@ -1,0 +1,334 @@
+{
+  "brand": {
+    "value": "BruClean Service",
+    "source": "index.html; o-firmie.html; publiczne nagłówki profili Facebook i Instagram",
+    "status": "corroborated",
+    "checkedOn": "2026-12-07"
+  },
+  "legalName": {
+    "value": "BruClean Service Sp. z o.o.",
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001243791?rejestr=P&format=json",
+    "status": "official-verified",
+    "checkedOn": "2026-12-07"
+  },
+  "krs": {
+    "value": "0001243791",
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001243791?rejestr=P&format=json",
+    "status": "official-verified",
+    "checkedOn": "2026-12-07"
+  },
+  "nip": {
+    "value": "5273220571",
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001243791?rejestr=P&format=json",
+    "status": "official-verified",
+    "checkedOn": "2026-12-07"
+  },
+  "regon": {
+    "value": "544849889",
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001243791?rejestr=P&format=json",
+    "status": "official-verified-krs-prefix",
+    "checkedOn": "2026-12-07"
+  },
+  "registeredAddress": {
+    "value": {
+      "@type": "PostalAddress",
+      "streetAddress": "Al. Jana Pawła II 27",
+      "postalCode": "00-867",
+      "addressLocality": "Warszawa",
+      "addressRegion": "mazowieckie",
+      "addressCountry": "PL"
+    },
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001243791?rejestr=P&format=json",
+    "status": "official-verified",
+    "checkedOn": "2026-12-07"
+  },
+  "operationalBase": {
+    "value": {
+      "city": "Kraków",
+      "region": "małopolskie",
+      "country": "PL"
+    },
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "telephone": {
+    "value": "+48797584863",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "email": {
+    "value": "kontakt@brucleanservice.pl",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "website": {
+    "value": "https://brucleanservice.pl/",
+    "source": "index.html; canonical; sitemap.xml",
+    "status": "published",
+    "checkedOn": "2026-12-07"
+  },
+  "contactHours": {
+    "value": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "07:00",
+      "closes": "20:00",
+      "scope": "telephone-contact",
+      "timeZone": "Europe/Warsaw"
+    },
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "areaServed": {
+    "value": [
+      {
+        "@type": "City",
+        "name": "Kraków"
+      },
+      {
+        "@type": "City",
+        "name": "Skawina"
+      },
+      {
+        "@type": "City",
+        "name": "Wieliczka"
+      },
+      {
+        "@type": "City",
+        "name": "Bochnia"
+      },
+      {
+        "@type": "City",
+        "name": "Myślenice"
+      },
+      {
+        "@type": "City",
+        "name": "Wadowice"
+      },
+      {
+        "@type": "City",
+        "name": "Tarnów"
+      },
+      {
+        "@type": "City",
+        "name": "Chrzanów"
+      },
+      {
+        "@type": "City",
+        "name": "Olkusz"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "województwo małopolskie"
+      }
+    ],
+    "source": "index.html; o-firmie.html; llms.txt",
+    "status": "published",
+    "checkedOn": "2026-12-07"
+  },
+  "serviceRadius": {
+    "value": {
+      "kilometers": 100,
+      "center": "Kraków",
+      "scope": "standard service area"
+    },
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "logo": {
+    "value": "https://brucleanservice.pl/images/logo-bruclean-og.png",
+    "source": "Organization.logo; publiczny plik logo",
+    "status": "published",
+    "checkedOn": "2026-12-07"
+  },
+  "sameAs": [
+    {
+      "value": "https://www.facebook.com/profile.php?id=61591964332345",
+      "source": "index.html; nagłówek publicznego profilu, HTTP 200",
+      "status": "public-brand-match",
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "value": "https://www.instagram.com/brucleanservice.pl",
+      "source": "index.html; nagłówek publicznego profilu, HTTP 200",
+      "status": "public-brand-match",
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "value": "https://www.youtube.com/@BruClean-Service",
+      "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "technicalVerification": {
+        "httpStatus": 403,
+        "checkedOn": "2026-12-07",
+        "contentIndependentlyVerified": false
+      }
+    },
+    {
+      "value": "https://maps.google.com/?cid=10653401279017712004",
+      "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "technicalVerification": {
+        "httpStatus": 429,
+        "checkedOn": "2026-12-07",
+        "contentIndependentlyVerified": false
+      }
+    }
+  ],
+  "otherOfficialChannels": [
+    {
+      "value": "ChatGPT Business Hub",
+      "source": "Zadanie Stage 4C; publiczny adres nieudostępniony",
+      "status": "owner-provided",
+      "checkedOn": "2026-12-07"
+    }
+  ],
+  "organizationId": {
+    "value": "https://brucleanservice.pl/#organization",
+    "source": "index.html Organization",
+    "status": "canonical",
+    "checkedOn": "2026-12-07"
+  },
+  "businessId": {
+    "value": "https://brucleanservice.pl/#business",
+    "source": "index.html HomeAndConstructionBusiness",
+    "status": "canonical",
+    "checkedOn": "2026-12-07"
+  },
+  "websiteId": {
+    "value": "https://brucleanservice.pl/#website",
+    "source": "index.html WebSite",
+    "status": "canonical",
+    "checkedOn": "2026-12-07"
+  },
+  "confirmedCommercialCapabilities": [
+    {
+      "value": "Udział certyfikowanych alpinistów przemysłowych IRATA",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C01"
+    },
+    {
+      "value": "Aktualne OC firmy",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C02"
+    },
+    {
+      "value": "Prace w czynnych obiektach przemysłowych na uzgodnionych warunkach",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C04"
+    },
+    {
+      "value": "Bezpłatne oględziny",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C06"
+    },
+    {
+      "value": "Bezpłatna wycena",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C07"
+    },
+    {
+      "value": "Piaskowanie",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C08"
+    },
+    {
+      "value": "Fugowanie kostki brukowej",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C09"
+    },
+    {
+      "value": "Przeglądy techniczne w uzgodnionym zakresie",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C10"
+    },
+    {
+      "value": "Dokumentacja fotograficzna w uzgodnionym zakresie",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C11"
+    },
+    {
+      "value": "Alpinizm przemysłowy i dostęp linowy",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C12"
+    },
+    {
+      "value": "Prace z wykorzystaniem podnośników",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C13"
+    },
+    {
+      "value": "Prace z wykorzystaniem rusztowań",
+      "source": "Bezpośrednie potwierdzenie właściciela z 2026-12-07; content/commercial-claims-registry.md",
+      "status": "owner-confirmed",
+      "checkedOn": "2026-12-07",
+      "claimId": "C14"
+    }
+  ],
+  "businessModel": {
+    "value": "service-area business",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "customerFacingOffice": {
+    "value": false,
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "onSiteServices": {
+    "value": true,
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "extendedServiceArea": {
+    "value": "individual agreement",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  },
+  "serviceAvailability": {
+    "value": "all confirmed services in standard service area, subject to individual assessment",
+    "source": "Bezpośrednie potwierdzenie właściciela, 2026-12-07",
+    "status": "owner-confirmed",
+    "checkedOn": "2026-12-07"
+  }
+}
