@@ -1,9 +1,10 @@
 import { createServer } from 'node:http';
 import { createReadStream, statSync } from 'node:fs';
 import { extname, resolve, sep } from 'node:path';
-import { renderSite, section } from './realizacje.mjs';
+import { section } from './realizacje.mjs';
+import { buildSection } from './realizacje-integration.mjs';
 
-const pages = renderSite(undefined, { review: true });
+const pages = buildSection(undefined, { review: true });
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg',
@@ -13,7 +14,8 @@ const root = process.cwd();
 const port = Number(process.env.REALIZACJE_PORT ?? '8766');
 
 createServer((request, response) => {
-  const path = new URL(request.url, 'http://127.0.0.1').pathname;
+  const pathname = new URL(request.url, 'http://127.0.0.1').pathname;
+  const path = pathname.endsWith('/index.html') ? pathname.slice(0, -'index.html'.length) : pathname;
   response.setHeader('X-Robots-Tag', 'noindex, nofollow');
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     response.writeHead(405).end();

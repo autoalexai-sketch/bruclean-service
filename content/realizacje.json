@@ -8,7 +8,7 @@
     "objectType": "Podjazd z kostki brukowej",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": "Mycie nawierzchni podjazdu z dekoracyjnym kołem.",
+    "scopeOfWork": "Mycie podjazdu w części pokazanej na zdjęciach.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -30,8 +30,14 @@
     ],
     "verificationStatus": "pending",
     "publicationStatus": "draft",
-    "draftText": "Zdjęcia pokazują tę samą nawierzchnię przed myciem i po nim. Na obu kadrach widać charakterystyczny okrągły wzór.",
-    "summary": null
+    "draftText": "Mycie podjazdu z kostki. Na obu zdjęciach widać okrągły wzór ułożony na nawierzchni.",
+    "summary": null,
+    "beforeText": "Ciemniejszy nalot jest widoczny między elementami wzoru i wokół niego.",
+    "visibleEffect": "Na drugim zdjęciu wyraźniej widać poszczególne pierścienie i różnicę między kolorami kostki.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "kostka-podjazd",
@@ -42,7 +48,7 @@
     "objectType": "Podjazd przy domu",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Mycie nawierzchni podjazdu pokazanej na zdjęciach.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -63,98 +69,36 @@
       }
     ],
     "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
+    "publicationStatus": "draft",
+    "draftText": "Mycie podjazdu z kostki przy domu. Ujęcia obejmują nawierzchnię obok wejścia i kamiennego obrzeża.",
+    "summary": null,
+    "beforeText": "Przy kamiennym obrzeżu i na części nawierzchni widać ciemny nalot.",
+    "visibleEffect": "Po myciu na zdjęciu wyraźniej widać układ oraz odcienie kostki przy wejściu.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "taras-plyty",
     "slug": "czyszczenie-tarasu-z-plyt",
-    "title": "Czyszczenie tarasu z płyt betonowych",
+    "title": "Czyszczenie tarasu z płyt",
     "service": "/uslugi/mycie-kostki-brukowej.html",
     "category": "nawierzchnie",
-    "objectType": "Taras z płyt betonowych",
+    "objectType": "Taras z płyt",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Czyszczenie nawierzchni z płyt na pokazanym odcinku tarasu.",
     "method": null,
     "result": null,
     "beforeImage": {
       "path": "/images/realizacje/ba/taras-plyty-przed.webp",
-      "alt": "Nawierzchnia tarasu z płyt przed czyszczeniem",
+      "alt": "Taras z płyt przed czyszczeniem",
       "caption": "Przed czyszczeniem"
     },
     "afterImage": {
       "path": "/images/realizacje/ba/taras-plyty-po.webp",
-      "alt": "Nawierzchnia tarasu z płyt po czyszczeniu",
-      "caption": "Po czyszczeniu"
-    },
-    "processImages": [],
-    "evidence": [
-      {
-        "source": "index.html#realizacje",
-        "note": "Karta w galerii i przypisana para zdjęć."
-      }
-    ],
-    "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
-  },
-  {
-    "id": "elewacja-dom",
-    "slug": "mycie-elewacji-domu",
-    "title": "Mycie elewacji domu jednorodzinnego",
-    "service": "/uslugi/mycie-elewacji.html",
-    "category": "elewacje",
-    "objectType": "Dom jednorodzinny",
-    "location": null,
-    "completionDate": null,
-    "scopeOfWork": null,
-    "method": null,
-    "result": null,
-    "beforeImage": {
-      "path": "/images/realizacje/ba/elewacja-dom-przed.webp",
-      "alt": "Elewacja domu jednorodzinnego przed czyszczeniem",
-      "caption": "Przed czyszczeniem"
-    },
-    "afterImage": {
-      "path": "/images/realizacje/ba/elewacja-dom-po.webp",
-      "alt": "Elewacja domu jednorodzinnego po czyszczeniu",
-      "caption": "Po czyszczeniu"
-    },
-    "processImages": [],
-    "evidence": [
-      {
-        "source": "index.html#realizacje",
-        "note": "Karta w galerii i przypisana para zdjęć."
-      }
-    ],
-    "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
-  },
-  {
-    "id": "elewacja-budynek",
-    "slug": "mycie-elewacji-budynku-uslugowego",
-    "title": "Mycie elewacji budynku usługowego",
-    "service": "/uslugi/mycie-elewacji.html",
-    "category": "elewacje",
-    "objectType": "Budynek usługowy",
-    "location": null,
-    "completionDate": null,
-    "scopeOfWork": "Mycie elewacji przedstawionej na zdjęciach.",
-    "method": null,
-    "result": null,
-    "beforeImage": {
-      "path": "/images/realizacje/ba/elewacja-budynek-przed.webp",
-      "alt": "Elewacja budynku usługowego przed czyszczeniem",
-      "caption": "Przed czyszczeniem"
-    },
-    "afterImage": {
-      "path": "/images/realizacje/ba/elewacja-budynek-po.webp",
-      "alt": "Elewacja budynku usługowego po czyszczeniu",
+      "alt": "Taras z płyt po czyszczeniu",
       "caption": "Po czyszczeniu"
     },
     "processImages": [],
@@ -166,8 +110,94 @@
     ],
     "verificationStatus": "pending",
     "publicationStatus": "draft",
-    "draftText": "Porównanie pokazuje tę samą elewację z oknami przed myciem i po nim. Na pierwszym zdjęciu widoczne są ciemniejsze ślady na powierzchni.",
-    "summary": null
+    "draftText": "Czyszczenie tarasu wyłożonego płytami.",
+    "summary": null,
+    "beforeText": "Zielony nalot pokrywa fragmenty płyt, szczególnie przy krawędzi tarasu.",
+    "visibleEffect": "Drugie ujęcie pokazuje powierzchnię płyt z wyraźniej zaznaczonymi spoinami i mniej widocznym zielonym nalotem.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
+  },
+  {
+    "id": "elewacja-dom",
+    "slug": "mycie-elewacji-domu",
+    "title": "Mycie elewacji domu",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Dom",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie fragmentu ściany wokół pokazanych okien.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-dom-przed.webp",
+      "alt": "Dom przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-dom-po.webp",
+      "alt": "Dom po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Mycie elewacji domu. Na zdjęciach widać fragment ściany z dwoma oknami.",
+    "summary": null,
+    "beforeText": "Na pierwszym ujęciu powierzchnia ściany ma miejscami ciemniejsze zabarwienie.",
+    "visibleEffect": "Na drugim zdjęciu powierzchnia wokół okien wygląda na jaśniejszą.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
+  },
+  {
+    "id": "elewacja-budynek",
+    "slug": "mycie-elewacji-budynku-z-duzymi-oknami",
+    "title": "Mycie elewacji budynku z dużymi oknami",
+    "service": "/uslugi/mycie-elewacji.html",
+    "category": "elewacje",
+    "objectType": "Budynek z dużymi oknami",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie fragmentu elewacji widocznego w porównaniu.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/elewacja-budynek-przed.webp",
+      "alt": "Budynek z dużymi oknami przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/elewacja-budynek-po.webp",
+      "alt": "Budynek z dużymi oknami po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Karta w galerii i przypisana para zdjęć."
+      }
+    ],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "draftText": "Mycie elewacji budynku z rzędem dużych okien i charakterystycznym trójkątnym oknem.",
+    "summary": null,
+    "beforeText": "Na zdjęciu widać ciemniejsze smugi wokół okien i na sąsiedniej powierzchni.",
+    "visibleEffect": "Na ujęciu po myciu ślady wokół okien są mniej widoczne.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "rynny",
@@ -178,7 +208,7 @@
     "objectType": "Rynna z siatką ochronną",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": "Czyszczenie rynny z siatką ochronną.",
+    "scopeOfWork": "Usunięcie widocznych zanieczyszczeń z przedstawionego odcinka rynny.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -200,29 +230,35 @@
     ],
     "verificationStatus": "pending",
     "publicationStatus": "draft",
-    "draftText": "Na ujęciu przed pracami widać liście i gałązki przy siatce. Drugie ujęcie pokazuje fragment rynny po czyszczeniu.",
-    "summary": null
+    "draftText": "Czyszczenie odcinka rynny osłoniętego siatką.",
+    "summary": null,
+    "beforeText": "Przy siatce zgromadziły się liście i gałązki.",
+    "visibleEffect": "Na drugim ujęciu widać wnętrze rynny i siatkę; przy pokazanym odcinku nie ma skupiska liści widocznego na pierwszym zdjęciu.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "kostka-granit-firma",
-    "slug": "mycie-sciezki-z-kostki-granitowej",
-    "title": "Mycie ścieżki z kostki granitowej przy firmie",
+    "slug": "mycie-sciezki-z-kostki-przy-budynku",
+    "title": "Mycie ścieżki z kostki przy budynku",
     "service": "/uslugi/mycie-kostki-brukowej.html",
     "category": "nawierzchnie",
-    "objectType": "Ścieżka przy budynku firmy",
+    "objectType": "Ścieżka przy budynku",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Mycie widocznej części ścieżki, w tym odcinka przy zakręcie.",
     "method": null,
     "result": null,
     "beforeImage": {
       "path": "/images/realizacje/ba/kostka-granit-firma-przed.webp",
-      "alt": "Ścieżka z kostki przed czyszczeniem",
+      "alt": "Ścieżka przy budynku przed czyszczeniem",
       "caption": "Przed czyszczeniem"
     },
     "afterImage": {
       "path": "/images/realizacje/ba/kostka-granit-firma-po.webp",
-      "alt": "Ścieżka z kostki po czyszczeniu",
+      "alt": "Ścieżka przy budynku po czyszczeniu",
       "caption": "Po czyszczeniu"
     },
     "processImages": [],
@@ -233,9 +269,15 @@
       }
     ],
     "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
+    "publicationStatus": "draft",
+    "draftText": "Mycie zakrzywionej ścieżki z kostki przy budynku.",
+    "summary": null,
+    "beforeText": "Między elementami kostki widać zielony nalot.",
+    "visibleEffect": "Na drugim zdjęciu widać jaśniejszą kostkę i bardziej czytelny układ rzędów.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "kostka-sciezka-dom",
@@ -246,7 +288,7 @@
     "objectType": "Ścieżka i podest przy domu",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Mycie części ścieżki i podestu widocznej na zdjęciach.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -267,9 +309,15 @@
       }
     ],
     "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
+    "publicationStatus": "draft",
+    "draftText": "Mycie ścieżki i podestu z kostki przy schodach.",
+    "summary": null,
+    "beforeText": "Nawierzchnia przy schodach i przy brzegu trawnika jest miejscami ciemna.",
+    "visibleEffect": "Na drugim ujęciu widoczne są cieplejsze odcienie i zarys poszczególnych kostek.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "chodnik-ogrodzenie",
@@ -280,7 +328,7 @@
     "objectType": "Chodnik przy ogrodzeniu",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Mycie fragmentu chodnika przy ogrodzeniu.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -301,9 +349,15 @@
       }
     ],
     "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
+    "publicationStatus": "draft",
+    "draftText": "Mycie chodnika z kostki biegnącego wzdłuż ogrodzenia.",
+    "summary": null,
+    "beforeText": "Między kostkami, zwłaszcza wzdłuż krawędzi, widać przebarwienia i miejscami zielony nalot.",
+    "visibleEffect": "Na drugim zdjęciu widoczny jest ceglasty odcień kostek oraz ich powtarzalny kształt.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   },
   {
     "id": "elewacja-wielorodzinny",
@@ -314,7 +368,7 @@
     "objectType": "Budynek wielorodzinny",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": null,
+    "scopeOfWork": "Mycie fragmentu ściany pokazanego między balkonami.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -335,20 +389,26 @@
       }
     ],
     "verificationStatus": "pending",
-    "publicationStatus": "candidate",
-    "draftText": null,
-    "summary": null
+    "publicationStatus": "draft",
+    "draftText": "Mycie elewacji budynku wielorodzinnego między rzędami balkonów.",
+    "summary": null,
+    "beforeText": "Na pierwszym ujęciu pod balkonami widać ślady i nierówny odcień powierzchni.",
+    "visibleEffect": "Na drugim zdjęciu powierzchnia wygląda na bardziej jednolitą.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": "multifamily"
   },
   {
     "id": "elewacja-wspolnota",
-    "slug": "mycie-elewacji-bloku-wspolnoty",
-    "title": "Mycie elewacji bloku wspólnoty mieszkaniowej",
+    "slug": "mycie-elewacji-bloku-mieszkalnego",
+    "title": "Mycie elewacji bloku mieszkalnego",
     "service": "/uslugi/mycie-elewacji.html",
     "category": "elewacje",
     "objectType": "Budynek wielorodzinny",
     "location": null,
     "completionDate": null,
-    "scopeOfWork": "Mycie elewacji budynku widocznego na zdjęciach.",
+    "scopeOfWork": "Mycie pokazanego fragmentu elewacji.",
     "method": null,
     "result": null,
     "beforeImage": {
@@ -370,8 +430,14 @@
     ],
     "verificationStatus": "pending",
     "publicationStatus": "draft",
-    "draftText": "Zdjęcia pokazują fragment elewacji z oknami przed myciem i po nim. Na pierwszym ujęciu pod oknami widać ciemniejsze ślady.",
-    "summary": null
+    "draftText": "Mycie elewacji bloku mieszkalnego. Porównanie obejmuje fragment ściany z kilkoma rzędami okien.",
+    "summary": null,
+    "beforeText": "Pod oknami widać ciemniejsze ślady.",
+    "visibleEffect": "Na drugim zdjęciu ślady pod oknami są mniej wyraźne.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": "multifamily"
   },
   {
     "id": "okna-na-wysokosci",
@@ -382,7 +448,7 @@
     "objectType": null,
     "location": null,
     "completionDate": null,
-    "scopeOfWork": "Mycie okien na wysokości opisane w artykule BruClean Service.",
+    "scopeOfWork": "Mycie okien na wysokości. Fotografia dokumentuje etap pracy.",
     "method": null,
     "result": null,
     "beforeImage": null,
@@ -391,7 +457,7 @@
       {
         "path": "/images/realizacje/okna-1.webp",
         "alt": "Osoba wykonująca prace przy oknach na wysokości",
-        "caption": "W trakcie prac · zdjęcie z artykułu"
+        "caption": "W trakcie prac"
       }
     ],
     "evidence": [
@@ -402,7 +468,13 @@
     ],
     "verificationStatus": "pending",
     "publicationStatus": "draft",
-    "draftText": "Artykuł BruClean Service opisuje mycie okien na wysokości. Zdjęcie towarzyszące artykułowi pokazuje pracę przy oknach.",
-    "summary": null
+    "draftText": "Zdjęcie z prac przy oknach na wysokości pokazuje pracownika przy elewacji.",
+    "summary": null,
+    "beforeText": null,
+    "visibleEffect": null,
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": false,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null
   }
 ]

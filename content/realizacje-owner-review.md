@@ -1,10 +1,8 @@
 # Stage 2B. Приёмка материалов владельцем
 
-Реестр `realizacje.json` содержит 11 пар «до/после» из слайдера главной
-и один материал о мойке окон на высоте. Пять записей имеют статус `draft`,
-остальные семь — `candidate`. Все ожидают подтверждения. Сведения из подписи
-или статьи сохраняют статус сведений из источника до проверки владельцем.
-В реестре `null` означает, что поле пока нельзя использовать как факт.
+В Stage 2C владелец визуально сверил фотографии и согласовал подготовку
+12 страниц. Все записи имеют draft/pending. Актуальный порядок выпуска и
+полный перечень URL — в [отчёте Stage 2C](realizacje-release-review.md).
 
 ## Вопросы по пяти черновикам
 
@@ -12,8 +10,8 @@
 | --- | --- | --- |
 | Mycie podjazdu z kostki z dekoracyjnym kołem | `images/realizacje/ba/kostka-kolo-{przed,po}.webp` | Снимки относятся к одному заказу и подписаны в правильном порядке? Какой участок обработан? Нужно ли указывать метод из старой карточки и есть ли подтверждение дополнительных работ? |
 | Czyszczenie rynien pod siatką ochronną | `images/realizacje/ba/rynny-{przed,po}.webp` | Что входило в очистку? Сетка уже стояла или её устанавливали по этому заказу? Проверялся ли сток? Совпадает ли объект с коллажем `realizacja-siatka.webp`? |
-| Mycie elewacji budynku usługowego | `images/realizacje/ba/elewacja-budynek-{przed,po}.webp` | Каково назначение здания и какие поверхности мыли? Это тот же объект, что в `images/uslugi/przemyslowe/galeria-1.webp`? |
-| Mycie elewacji bloku wspólnoty mieszkaniowej | `images/realizacje/ba/elewacja-wspolnota-{przed,po}.webp` | Подтвердить тип объекта, связь со wspólnotą, границы работ и метод доступа. На главной указаны Myślenice и доступ по верёвкам без лесов. Оба утверждения требуют сверки. |
+| Mycie elewacji budynku z dużymi oknami | `images/realizacje/ba/elewacja-budynek-{przed,po}.webp` | Каково назначение здания и какие поверхности мыли? Это тот же объект, что в `images/uslugi/przemyslowe/galeria-1.webp`? |
+| Mycie elewacji bloku mieszkalnego | `images/realizacje/ba/elewacja-wspolnota-{przed,po}.webp` | Подтвердить тип объекта, связь со wspólnotą, границы работ и метод доступа. На главной указаны Myślenice и доступ по верёвкам без лесов. Оба утверждения требуют сверки. |
 | Mycie okien na wysokości | `images/realizacje/okna-1.webp` и статья `blog/mycie-okien-na-wysokosci-krakow.html` | Фото относится к тому же заказу, который описан в статье? Можно ли использовать его для кейса или нужна другая фотография? Допустимо ли упоминать город, способ доступа или цитировать отзыв? Пары «до/после» в реестре нет. |
 
 Для каждой карточки также подтвердить право повторного использования снимков и
@@ -25,7 +23,7 @@
 
 Из корня репозитория после `npm ci`:
 
-- `npm run serve:realizacje` показывает каталог и пять страниц по адресу
+- `npm run serve:realizacje` показывает каталог и двенадцать страниц по адресу
   `http://127.0.0.1:8766/realizacje/`. Сервер слушает loopback.
 - `npm run preview:realizacje` сохраняет то же статическое HTML в
   `.build/realizacje-review/realizacje/`.
@@ -38,7 +36,7 @@
 GitHub Pages через `_config.yml`. Исходники генератора в `tooling/` тоже
 исключены. Результаты сборок находятся под игнорируемым `.build/`.
 В публичном корне ветки каталога нет. Просмотр помечен `noindex, nofollow`
-и не содержит публичных canonical, Open Graph или JSON-LD.
+и содержит canonical, Open Graph и JSON-LD для проверки в локальной среде.
 
 ## Архитектура и передача в публикацию
 

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 
-const origin = 'https://brucleanservice.pl';
+export const origin = 'https://brucleanservice.pl';
 export const section = '/realizacje/';
 const categories = {
   nawierzchnie: 'Kostka brukowa i tarasy',
@@ -9,6 +9,7 @@ const categories = {
   'dachy-i-rynny': 'Dachy i rynny',
   'prace-wysokosciowe': 'Prace wysokościowe i mycie okien',
 };
+const objectGroups = { commercial: 'Obiekty komercyjne', multifamily: 'Budynki wielorodzinne' };
 const services = {
   '/uslugi/mycie-kostki-brukowej.html': 'Mycie kostki brukowej',
   '/uslugi/mycie-elewacji.html': 'Mycie elewacji',
@@ -23,7 +24,7 @@ const imagePath = /^\/images\/[a-z0-9/_-]+\.(?:webp|jpg|png)$/;
 const fields = ['objectType', 'location', 'completionDate', 'scopeOfWork', 'method', 'result'];
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const photos = entry => [entry.beforeImage, entry.afterImage, ...entry.processImages].filter(Boolean);
-const pathOf = entry => section + entry.slug + '.html';
+export const pathOf = entry => section + entry.slug + '.html';
 
 export function validateRegistry(entries) {
   const ids = new Set();
@@ -54,7 +55,14 @@ export function validateRegistry(entries) {
     assert(['pending', 'verified'].includes(entry.verificationStatus));
     assert(entry.summary === null || nonempty(entry.summary));
     assert.equal(entry.verificationStatus === 'verified', entry.publicationStatus === 'approved');
-    if (entry.publicationStatus === 'approved') assert(nonempty(entry.summary), 'Approved case needs a reviewed summary');
+    assert(entry.objectGroup === null || Object.hasOwn(objectGroups, entry.objectGroup));
+    assert(['ownerVisualConfirmation', 'photoPublicationRightsConfirmed', 'photoAssignmentConfirmed']
+      .every(field => typeof entry[field] === 'boolean'));
+    assert([entry.beforeText, entry.visibleEffect].every(value => value === null || nonempty(value)));
+    if (entry.publicationStatus === 'approved') {
+      assert(entry.ownerVisualConfirmation && entry.photoPublicationRightsConfirmed &&
+        entry.photoAssignmentConfirmed && nonempty(entry.summary), 'Approved case requires verified photos, rights and summary');
+    }
     if (entry.publicationStatus === 'draft') assert(nonempty(entry.draftText), 'Draft case needs preview copy');
   }
 }
@@ -66,9 +74,9 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({
 function metadata({ title, description, path, cover, graph, review }) {
   const base = `<title>${escape(title)} | BruClean Service</title>
   <meta name="description" content="${escape(description)}">`;
-  if (review) return base + '\n  <meta name="robots" content="noindex, nofollow">';
+  const robots = review ? '\n  <meta name="robots" content="noindex, nofollow">' : '';
   const url = origin + path;
-  return base + `
+  return base + robots + `
   <link rel="canonical" href="${url}">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
@@ -114,6 +122,10 @@ function coverOf(entry) {
   return entry.afterImage ?? entry.processImages[0];
 }
 
+function descriptionOf(entry) {
+  return entry.publicationStatus === 'approved' ? entry.summary : entry.draftText;
+}
+
 function cards(entries) {
   return Object.entries(categories).flatMap(([id, label]) => {
     const group = entries.filter(entry => entry.category === id);
@@ -123,8 +135,10 @@ function cards(entries) {
       <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         ${group.map(entry => `<li class="bg-white rounded-2xl border border-gray-200 p-6 space-y-3">
           ${image(coverOf(entry))}
-          <h3 class="text-xl font-bold"><a class="hover:text-brand-orange" href="${pathOf(entry)}">${escape(entry.title)}</a></h3>
-          <p class="text-brand-gray">${escape(entry.objectType ?? services[entry.service])}</p>
+          <p class="text-sm text-brand-gray">${label}${entry.objectGroup ? ' · ' + objectGroups[entry.objectGroup] : ''}</p>
+          <h3 class="text-xl font-bold">${escape(entry.title)}</h3>
+          <p class="text-brand-gray">${escape(descriptionOf(entry))}</p>
+          <a class="block" href="${pathOf(entry)}" aria-label="Zobacz realizację: ${escape(entry.title)}">Zobacz realizację</a>
         </li>`).join('\n')}
       </ul>
     </section>`;
@@ -133,8 +147,7 @@ function cards(entries) {
 
 function catalog(entries, review) {
   const title = 'Realizacje';
-  const description = review ? 'Przegląd materiałów przygotowanych do weryfikacji.'
-    : 'Zobacz wykonane prace BruClean Service, zdjęcia oraz zakres usług dla poszczególnych obiektów.';
+  const description = 'Zobacz wykonane prace BruClean Service, zdjęcia oraz zakres usług dla poszczególnych obiektów.';
   const crumbs = [{ name: 'Strona główna', path: '/' }, { name: title, path: section }];
   const ordered = Object.keys(categories).flatMap(category => entries.filter(entry => entry.category === category));
   const graph = [{
@@ -149,6 +162,7 @@ function catalog(entries, review) {
   const currentCategories = Object.entries(categories).filter(([id]) => entries.some(entry => entry.category === id));
   const body = `<div class="space-y-4">
     <h1 class="text-3xl sm:text-5xl font-extrabold">Realizacje BruClean Service</h1>
+    ${review ? '<p class="text-sm text-brand-gray">Podgląd do akceptacji.</p>' : ''}
     <p class="text-lg text-brand-gray">${description}</p>
     <nav aria-label="Kategorie realizacji" class="flex flex-wrap gap-4 text-sm">
       ${currentCategories.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('\n')}
@@ -159,10 +173,16 @@ function catalog(entries, review) {
   return renderPage({ title, description, path: section, cover: coverOf(entries[0]), graph, review }, crumbs, body);
 }
 
+function textSection(heading, text) {
+  return text ? `<section class="space-y-3">
+      <h2 class="text-2xl font-bold">${heading}</h2><p>${escape(text)}</p>
+    </section>` : '';
+}
+
 function casePage(entry, review) {
   const { title } = entry;
   const path = pathOf(entry);
-  const description = review && entry.publicationStatus !== 'approved' ? entry.draftText : entry.summary;
+  const description = descriptionOf(entry);
   const crumbs = [{ name: 'Strona główna', path: '/' }, { name: 'Realizacje', path: section }, { name: title, path }];
   const cover = coverOf(entry);
   const graph = [{
@@ -174,7 +194,7 @@ function casePage(entry, review) {
     })),
   }, crumbSchema(crumbs)];
   const facts = [
-    ['Typ obiektu', entry.objectType], ['Zakres prac', entry.scopeOfWork],
+    ['Typ obiektu', entry.objectType],
     ...(!review ? [['Miejscowość', entry.location], ['Termin realizacji', entry.completionDate],
       ['Metoda', entry.method], ['Wynik', entry.result]] : []),
   ].filter(([, value]) => value);
@@ -182,21 +202,28 @@ function casePage(entry, review) {
     <header class="space-y-4">
       ${review ? '<p class="text-sm font-bold text-brand-gray">Wersja robocza do weryfikacji</p>' : ''}
       <h1 class="text-3xl sm:text-5xl font-extrabold">${escape(title)}</h1>
-      <p class="text-lg text-brand-gray">${escape(description)}</p>
     </header>
+    ${textSection('Krótko o realizacji', description)}
+    ${textSection('Stan przed pracami', entry.beforeText)}
     <section class="bg-white border border-gray-200 rounded-2xl p-6 space-y-4">
-      <h2 class="text-2xl font-bold">Informacje o realizacji</h2>
-      <dl class="grid sm:grid-cols-2 gap-4">
-        <div><dt class="font-bold">Usługa</dt><dd><a href="${entry.service}">${services[entry.service]}</a></dd></div>
+      <h2 class="text-2xl font-bold">Zakres prac</h2>
+      <p>${escape(entry.scopeOfWork)}</p>
+      ${facts.length ? `<dl class="grid sm:grid-cols-2 gap-4">
         ${facts.map(([label, value]) => `<div><dt class="font-bold">${label}</dt><dd>${escape(value)}</dd></div>`).join('\n')}
-      </dl>
+      </dl>` : ''}
     </section>
+    ${textSection('Efekt widoczny na zdjęciach', entry.visibleEffect)}
     <section class="space-y-4">
-      <h2 class="text-2xl font-bold">${entry.beforeImage ? 'Zdjęcia przed i po' : 'Zdjęcia z prac'}</h2>
+      <h2 class="text-2xl font-bold">Zdjęcia z realizacji</h2>
       <div class="grid sm:grid-cols-2 gap-6">
         ${photos(entry).map(photo => `<figure class="space-y-2">${image(photo)}
           <figcaption class="text-sm text-brand-gray">${escape(photo.caption)}</figcaption></figure>`).join('\n')}
       </div>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold">Powiązana usługa</h2>
+      <p><a href="${entry.service}">${services[entry.service]}</a></p>
+      <p><a href="${section}">Zobacz inne realizacje</a></p>
     </section>
     <p><a class="inline-flex bg-brand-dark text-white rounded-xl px-6 py-3 font-bold" href="/#kontakt">Zapytaj o wycenę podobnej realizacji</a></p>
   </article>`;

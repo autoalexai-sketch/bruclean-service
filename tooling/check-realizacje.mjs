@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { parse } from 'parse5';
-import { registry, renderSite, section } from './realizacje.mjs';
+import { buildSection } from './realizacje-integration.mjs';
+import { pathOf, registry, renderSite, section } from './realizacje.mjs';
 
 const origin = 'https://brucleanservice.pl';
 const review = renderSite(undefined, { review: true });
@@ -24,6 +25,8 @@ assert.equal(review.size, draftPaths.length + registry.filter(entry => entry.pub
 function inspect(pages, reviewMode) {
   const links = [];
   const anchors = new Map();
+  const titles = new Set();
+  const descriptions = new Set();
   for (const [path, html] of pages) {
     const ids = new Set();
     anchors.set(path, ids);
@@ -41,6 +44,15 @@ function inspect(pages, reviewMode) {
     let photos = 0;
     for (const node of elements) {
       const attrs = Object.fromEntries(node.attrs.map(({ name, value }) => [name, value]));
+      if (node.tagName === 'title') {
+        const title = node.childNodes[0]?.value;
+        assert(title && !titles.has(title));
+        titles.add(title);
+      }
+      if (node.tagName === 'meta' && attrs.name === 'description') {
+        assert(attrs.content && !descriptions.has(attrs.content));
+        descriptions.add(attrs.content);
+      }
       if (node.tagName === 'img') assert(attrs.alt?.trim(), path + ': missing ALT');
       if (node.tagName === 'figcaption') {
         assert(node.childNodes.some(child => child.value?.trim()));
@@ -59,9 +71,10 @@ function inspect(pages, reviewMode) {
     if (path !== section) assert(photos > 0, path + ': missing photo captions');
     if (reviewMode) {
       assert.match(html, /name="robots" content="noindex, nofollow"/);
-      assert.equal(graph.length, 0);
-      assert(!html.includes('rel="canonical"'));
     } else {
+      assert(!html.includes('noindex, nofollow'));
+    }
+    {
       assert(html.includes('rel="canonical" href="' + origin + path + '"'));
       for (const key of ['og:url', 'og:title', 'og:description', 'og:image', 'og:image:alt']) {
         assert(html.includes('property="' + key + '"'));
@@ -98,11 +111,40 @@ inspect(review, true);
 inspect(release, false);
 
 // Exercise release metadata and the publication gate without approving any real case.
-const sample = { ...registry.find(entry => entry.beforeImage), publicationStatus: 'approved',
-  verificationStatus: 'verified', summary: 'Opis próbny.' };
+const simulated = registry.map(entry => ({ ...entry, publicationStatus: 'approved',
+  verificationStatus: 'verified', photoPublicationRightsConfirmed: true, photoAssignmentConfirmed: true,
+  summary: entry.draftText }));
+const sample = simulated[0];
 inspect(renderSite([sample]), false);
 assert.throws(() => renderSite([{ ...sample, verificationStatus: 'pending' }]));
 assert.throws(() => renderSite([{ ...sample, summary: null }]));
+assert.throws(() => renderSite([{ ...sample, photoPublicationRightsConfirmed: false }]));
+assert.throws(() => renderSite([{ ...sample, photoAssignmentConfirmed: false }]));
+
+if (!release.size) assert.equal(buildSection().size, 0, 'An empty release must not modify existing pages');
+const preview = buildSection(undefined, { review: true });
+assert(!preview.has('/sitemap.xml') && !preview.has('/llms.txt'));
+assert.match(preview.get('/'), /id="realizacje"/);
+assert.match(preview.get('/'), /Zobacz wszystkie realizacje/);
+const full = buildSection(simulated);
+const gallery = readFileSync('index.html', 'utf8').match(/<section id="realizacje"[^>]*>[\s\S]*?<\/section>/)?.[0];
+assert(gallery && !/Małopolska|Kraków|Skawina|Wieliczka|Myślenice/.test(gallery));
+assert.equal((gallery.match(/class="ba-item /g) ?? []).length, 11);
+const urls = [...full.get('/sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
+assert.equal(urls.length, 50);
+assert.equal(new Set(urls).size, urls.length);
+const single = buildSection([sample, ...registry.slice(1).map(entry => ({
+  ...entry, publicationStatus: 'draft', verificationStatus: 'pending', summary: null,
+}))]);
+for (const entry of simulated) {
+  const path = pathOf(entry);
+  assert(full.get('/llms.txt').includes(origin + path));
+  assert(urls.includes(origin + path));
+  assert(full.get(entry.service).includes('href="' + path + '"'));
+  assert.equal(single.get('/sitemap.xml').includes(origin + path + '</loc>'), entry.id === sample.id);
+  assert.equal(single.get('/llms.txt').includes(origin + path + ')'), entry.id === sample.id);
+}
+inspect(renderSite(simulated), false);
 
 console.log(registry.length + ' registry entries, ' + review.size + ' review pages, ' +
   release.size + ' release pages: HTML, links, photos, publication gate and JSON-LD validated.');
