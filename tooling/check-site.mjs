@@ -142,7 +142,7 @@ for (const path of htmlFiles('.')) {
   }
 
   checkCommercialClaims(path, source);
-  const page = { ids: new Set(), links: [], canonicals: [], titles: 0, descriptions: 0 };
+  const page = { ids: new Set(), links: [], anchors: [], canonicals: [], titles: 0, descriptions: 0 };
   pages.set(path, page);
   const document = parse(source, {
     scriptingEnabled: false,
@@ -161,6 +161,7 @@ for (const path of htmlFiles('.')) {
     const tag = node.tagName;
     if (attrs.id) page.ids.add(attrs.id);
     if (tag === 'a' && attrs.name) page.ids.add(attrs.name);
+    if (tag === 'a' && attrs.href) page.anchors.push(attrs.href);
     if (tag === 'a' && /^(tel|mailto):/.test(attrs.href ?? '')) contactLinks.push([path, attrs.href]);
     if (tag === 'title' && node.childNodes.some(child => child.value?.trim())) page.titles++;
     if (tag === 'meta' && attrs.name === 'description' && attrs.content?.trim()) page.descriptions++;
@@ -271,6 +272,68 @@ try {
   }
 } catch (error) {
   report('llms.txt', error.message);
+}
+
+// The map and evidence registry are checked at source, outside the Pages artifact.
+if (existsSync('content')) {
+  const mapPath = 'content/semantic-content-map.json';
+  try {
+    const map = JSON.parse(readFileSync(mapPath, 'utf8'));
+    const byPath = new Map(map.map(entry => [entry.path, entry]));
+    const clusters = new Set(['Cleaning', 'Rope Access', 'Property Maintenance']);
+    if (map.length !== pages.size || byPath.size !== pages.size ||
+        [...pages.keys()].some(path => !byPath.has(siteUrl(path).pathname))) {
+      report(mapPath, 'expected one entry per canonical page');
+    }
+
+    const textFields = ['pageType', 'primaryTopic', 'primarySearchIntent', 'targetAudience',
+      'geographicRelevance', 'evidenceBoundaries'];
+    const topicFields = ['secondaryTopics', 'relatedServices', 'relatedArticles',
+      'relatedCaseStudies', 'relatedB2BPages'];
+    for (const entry of map) {
+      const blank = value => typeof value !== 'string' || !value.trim();
+      const incomplete = textFields.some(key => blank(entry[key])) || entry.primarySearchIntent !== entry.intent ||
+        topicFields.some(key => !Array.isArray(entry[key]) || entry[key].some(blank) ||
+          (!entry[key].length && blank(entry.emptyFieldReason?.[key])));
+      const route = entry.primaryConversionPath;
+      if (incomplete || !Array.isArray(route) || route.length < 2 || route[0] !== entry.path ||
+          route.at(-1) !== '/#kontakt') {
+        report(mapPath, 'incomplete semantic coverage or conversion path: ' + entry.path);
+      }
+      const current = new URL(entry.path, origin);
+      const page = pages.get(localTarget(current));
+      if (!page || !entry.question?.trim() || !entry.intent?.trim() || !entry.cluster?.length ||
+          entry.cluster.some(cluster => !clusters.has(cluster))) {
+        report(mapPath, 'invalid page, intent or cluster: ' + entry.path);
+        continue;
+      }
+
+      const anchors = new Set();
+      for (const href of page.anchors) {
+        const url = new URL(href, current);
+        const destination = url.origin === origin && pages.get(localTarget(url));
+        if (destination) anchors.add(destination.canonicals[0] + url.hash);
+      }
+      for (const target of [...entry.next, ...(entry.evidence ?? [])]) {
+        const url = new URL(target, origin);
+        if (!byPath.has(url.pathname) || !anchors.has(url.href)) {
+          report(mapPath, entry.path + ' is missing contextual destination ' + target);
+        }
+      }
+    }
+
+    const evidence = JSON.parse(readFileSync('content/realizacje.json', 'utf8'));
+    for (const entry of evidence) {
+      const casePath = '/realizacje/' + entry.slug + '.html';
+      if (!byPath.has(casePath)) continue;
+      if (!byPath.get(entry.service)?.evidence?.includes(casePath) ||
+          !byPath.get(casePath).next.includes(entry.service)) {
+        report(mapPath, 'missing approved case-to-service relationship: ' + casePath);
+      }
+    }
+  } catch (error) {
+    report(mapPath, error.message);
+  }
 }
 
 if (problems.length) {
