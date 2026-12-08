@@ -1,0 +1,856 @@
+{
+  "baseline": "e7645f1b3e5e6a842bff2a0c664ad396d6868671",
+  "method": "57 canonical pages; static <a href>, canonical normalize index.html, actual anchors checked. Context excludes global header, footer, nav (including breadcrumbs) and #mobile-menu. Edges deduplicated by source and target canonical excluding self; occurrence differences preserve anchor, query and fragment. Anchor-only changes pair the same destination. A different target is a removal and addition.",
+  "before": {
+    "uniqueInternalCanonicalEdges": 795,
+    "uniqueContextualCanonicalEdges": 450,
+    "uniqueStructuralCanonicalEdges": 522,
+    "contextualLinkOccurrences": 493,
+    "structuralLinkOccurrences": 1832,
+    "brokenInternalTargets": 0,
+    "orphansAll": [],
+    "orphansContextualOnly": [
+      "/o-firmie.html"
+    ]
+  },
+  "after": {
+    "uniqueInternalCanonicalEdges": 805,
+    "uniqueContextualCanonicalEdges": 460,
+    "uniqueStructuralCanonicalEdges": 522,
+    "contextualLinkOccurrences": 537,
+    "structuralLinkOccurrences": 1832,
+    "brokenInternalTargets": 0,
+    "orphansAll": [],
+    "orphansContextualOnly": [
+      "/o-firmie.html"
+    ]
+  },
+  "changes": {
+    "added": 44,
+    "removed": 0,
+    "existing-anchor-changed": 0
+  },
+  "contextualLinkMatrix": [
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "anchorText": "elewacja",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "anchorText": "dach",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "anchorText": "kostka brukowa",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "anchorText": "hala i magazyn",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "anchorText": "sposoby dostępu przy pracach wysokościowych",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "anchorText": "zakres mycia okien i przeszkleń",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "anchorText": "czyszczenia i naprawy rynien",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "anchorText": "diagnostyki przecieku dachu",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/",
+      "targetUrl": "https://brucleanservice.pl/uslugi/naprawa-elewacji.html",
+      "anchorText": "drobnych napraw elewacji",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "anchorText": "diagnostyki nieszczelności dachu",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/naprawa-elewacji.html",
+      "anchorText": "zgłoszeniu drobnej naprawy elewacji",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "targetUrl": "https://brucleanservice.pl/blog/plamy-z-oleju-na-kostce-brukowej.html",
+      "anchorText": "poradnik o plamach na kostce",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "anchorText": "mycie okien i przeszkleń",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "anchorText": "diagnostykę dachu",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "targetUrl": "https://brucleanservice.pl/blog/czyszczenie-hal-przemyslowych.html",
+      "anchorText": "kiedy zlecić czyszczenie hali",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "targetUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "anchorText": "obiekty komercyjne i przemysłowe",
+      "linkPurpose": "Przygotowanie zgłoszenia dla wskazanego typu obiektu",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Ścieżka opiera się na typie obiektu i uzgadnianych warunkach dostępu."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html",
+      "targetUrl": "https://brucleanservice.pl/blog/malowanie-dachu-cena.html",
+      "anchorText": "co wpływa na wycenę malowania dachu",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html",
+      "targetUrl": "https://brucleanservice.pl/blog/impregnacja-kostki-brukowej.html",
+      "anchorText": "o impregnacji kostki brukowej",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "anchorText": "jak dobieramy dostęp do prac wysokościowych",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html",
+      "anchorText": "miejscowe uszczelnienie dachu",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "anchorText": "lokalizacji nieszczelności",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/uslugi/naprawa-elewacji.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "anchorText": "mycia elewacji",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/prace-wysokosciowe-koszt.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "anchorText": "zakres prac wysokościowych i warunki wyceny",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "comparison",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/mycie-dachow-krakow.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "anchorText": "diagnostykę nieszczelności dachu",
+      "linkPurpose": "Rozdzielenie czyszczenia, diagnostyki i miejscowej naprawy",
+      "userIntent": "information",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Rejestr twierdzeń: oddzielny zakres diagnostyki i naprawy, bez przypisywania zdjęć mycia do napraw."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/impregnacja-kostki-brukowej.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html",
+      "anchorText": "zakres usługi impregnacji",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "information",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/czyszczenie-hal-przemyslowych.html",
+      "targetUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "anchorText": "jak zgłosić prace w obiekcie przemysłowym",
+      "linkPurpose": "Przygotowanie zgłoszenia dla wskazanego typu obiektu",
+      "userIntent": "information",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Ścieżka opiera się na typie obiektu i uzgadnianych warunkach dostępu."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html",
+      "targetUrl": "https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html",
+      "anchorText": "zdjęcie podczas mycia okien na wysokości",
+      "linkPurpose": "Przejście do udokumentowanego przykładu",
+      "userIntent": "information",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "W trakcie prac: kadr pokazuje mycie okien, bez deklaracji wyniku, miejsca, klienta lub techniki dostępu."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "anchorText": "zakres usługi mycia okien",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "information",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/blog/mycie-dachu-bez-rusztowan.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "anchorText": "jak dobieramy dostęp do prac na wysokości",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "comparison",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-dachow-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "anchorText": "zakres usługi „mycie dachów”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-dachow-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/blog/mycie-dachow-krakow.html",
+      "anchorText": "kiedy warto zlecić mycie dachu",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "anchorText": "zakres usługi „mycie elewacji”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/blog/mycie-elewacji-jak-czesto.html",
+      "anchorText": "po czym poznać, że elewacja wymaga mycia",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "anchorText": "zakres usługi „mycie kostki brukowej”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "targetUrl": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "anchorText": "jak porównać metody czyszczenia kostki",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-dachow-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "anchorText": "zakres usługi „mycie dachów”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-dachow-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/blog/mycie-dachow-krakow.html",
+      "anchorText": "kiedy warto zlecić mycie dachu",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "anchorText": "zakres usługi „mycie elewacji”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/blog/mycie-elewacji-jak-czesto.html",
+      "anchorText": "po czym poznać, że elewacja wymaga mycia",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "anchorText": "zakres usługi „mycie kostki brukowej”",
+      "linkPurpose": "Przejście od lokalnego zgłoszenia do zakresu usługi",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Geografia oferty nie ustala miejsca wykonania fotografowanej pracy."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "targetUrl": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "anchorText": "jak porównać metody czyszczenia kostki",
+      "linkPurpose": "Przejście od decyzji zakupowej do poradnika",
+      "userIntent": "local-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Poradnik objaśnia metodę, objaw lub wycenę; jego treść nie stanowi dowodu zlecenia."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/dla-biznesu/",
+      "targetUrl": "https://brucleanservice.pl/jak-pracujemy.html",
+      "anchorText": "co przygotować do wyceny",
+      "linkPurpose": "Przygotowanie danych do zgłoszenia",
+      "userIntent": "b2b-navigation",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca procedura kontaktu i ustalenia zakresu."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "targetUrl": "https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "anchorText": "mycie elewacji bloku mieszkalnego",
+      "linkPurpose": "Przejście do udokumentowanego przykładu",
+      "userIntent": "b2b-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku."
+    },
+    {
+      "sourceUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "targetUrl": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "anchorText": "zakres czyszczenia przemysłowego",
+      "linkPurpose": "Przejście do właściwego zakresu usługi",
+      "userIntent": "b2b-commercial",
+      "status": "added",
+      "occurrences": 1,
+      "evidenceJustification": "Istniejąca strona opisuje zakres; sam link nie dodaje twierdzenia o wykonanej pracy."
+    }
+  ],
+  "caseStudyMatrix": [
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+          "anchorText": "Mycie podjazdu z kostki z dekoracyjnym kołem",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Mycie podjazdu z kostki z dekoracyjnym kołem",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-podjazdu-przy-domu.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+          "anchorText": "Mycie podjazdu z kostki przy domu",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Mycie podjazdu z kostki przy domu",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+          "anchorText": "Czyszczenie tarasu z płyt",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Czyszczenie tarasu z płyt",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-elewacji-domu.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+          "anchorText": "Mycie elewacji domu",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+          "anchorText": "Mycie elewacji domu",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/",
+        "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+      ],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+          "anchorText": "Mycie elewacji budynku z dużymi oknami",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/",
+          "anchorText": "Mycie elewacji budynku z dużymi oknami",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+          "anchorText": "Mycie elewacji budynku z dużymi oknami",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+          "anchorText": "Mycie elewacji budynku z dużymi oknami",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/",
+        "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html"
+      ],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia dokumentują czyszczenie rynny pod siatką; nie potwierdzają naprawy rynny ani usunięcia przecieku dachu.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html",
+          "anchorText": "Czyszczenie rynien pod siatką ochronną",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/",
+          "anchorText": "Czyszczenie rynien pod siatką ochronną",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "anchorText": "Czyszczenie rynien pod siatką ochronną",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+          "anchorText": "Czyszczenie rynien pod siatką ochronną",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+        "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html"
+      ],
+      "relatedArticles": [],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+          "anchorText": "Mycie ścieżki z kostki przy budynku",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+          "anchorText": "Mycie ścieżki z kostki przy budynku",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Mycie ścieżki z kostki przy budynku",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-sciezki-i-podestu.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Mycie ścieżki i podestu przy domu",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "relatedB2BPages": [],
+      "relatedArticles": [],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+          "anchorText": "Mycie chodnika wzdłuż ogrodzenia",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+        "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html"
+      ],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+          "anchorText": "Mycie elewacji budynku wielorodzinnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "anchorText": "Mycie elewacji budynku wielorodzinnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+          "anchorText": "Mycie elewacji budynku wielorodzinnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+          "anchorText": "Mycie elewacji budynku wielorodzinnego",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html"
+      ],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html"
+      ],
+      "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+          "anchorText": "Mycie elewacji bloku mieszkalnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "anchorText": "Mycie elewacji bloku mieszkalnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "anchorText": "mycie elewacji bloku mieszkalnego",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+          "anchorText": "Mycie elewacji bloku mieszkalnego",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "caseStudyUrl": "https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html",
+      "relatedService": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "relatedB2BPages": [
+        "https://brucleanservice.pl/dla-biznesu/",
+        "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+        "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html"
+      ],
+      "relatedArticles": [
+        "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html"
+      ],
+      "evidenceBoundaries": "W trakcie prac: kadr pokazuje mycie okien, bez deklaracji wyniku, miejsca, klienta lub techniki dostępu.",
+      "incomingContextualLinks": [
+        {
+          "sourceUrl": "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html",
+          "anchorText": "zdjęcie podczas mycia okien na wysokości",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/",
+          "anchorText": "Mycie okien na wysokości",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+          "anchorText": "Mycie okien na wysokości",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+          "anchorText": "Mycie okien na wysokości",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/realizacje/",
+          "anchorText": "Zobacz realizację",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+          "anchorText": "Mycie okien na wysokości",
+          "occurrences": 1
+        },
+        {
+          "sourceUrl": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+          "anchorText": "Mycie okien na wysokości",
+          "occurrences": 1
+        }
+      ]
+    }
+  ]
+}

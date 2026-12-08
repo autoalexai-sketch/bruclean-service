@@ -286,7 +286,20 @@ if (existsSync('content')) {
       report(mapPath, 'expected one entry per canonical page');
     }
 
+    const textFields = ['pageType', 'primaryTopic', 'primarySearchIntent', 'targetAudience',
+      'geographicRelevance', 'evidenceBoundaries'];
+    const topicFields = ['secondaryTopics', 'relatedServices', 'relatedArticles',
+      'relatedCaseStudies', 'relatedB2BPages'];
     for (const entry of map) {
+      const blank = value => typeof value !== 'string' || !value.trim();
+      const incomplete = textFields.some(key => blank(entry[key])) || entry.primarySearchIntent !== entry.intent ||
+        topicFields.some(key => !Array.isArray(entry[key]) || entry[key].some(blank) ||
+          (!entry[key].length && blank(entry.emptyFieldReason?.[key])));
+      const route = entry.primaryConversionPath;
+      if (incomplete || !Array.isArray(route) || route.length < 2 || route[0] !== entry.path ||
+          route.at(-1) !== '/#kontakt') {
+        report(mapPath, 'incomplete semantic coverage or conversion path: ' + entry.path);
+      }
       const current = new URL(entry.path, origin);
       const page = pages.get(localTarget(current));
       if (!page || !entry.question?.trim() || !entry.intent?.trim() || !entry.cluster?.length ||

@@ -14,7 +14,37 @@
       "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
       "/dla-biznesu/",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "home",
+    "primaryTopic": "Elewacja, dach i kostka jak nowe — mycie i renowacja w Krakowie",
+    "secondaryTopics": [
+      "Mycie, czyszczenie i impregnacja w Krakowie",
+      "Specjalistyczne prace dla firm, wspólnot i zarządców",
+      "Efekty prac: przed i po"
+    ],
+    "primarySearchIntent": "navigation",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html",
+      "/uslugi/prace-wysokosciowe.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/",
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/o-firmie.html",
@@ -28,7 +58,32 @@
     "next": [
       "/jak-pracujemy.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "company",
+    "primaryTopic": "O firmie BruClean Service",
+    "secondaryTopics": [
+      "Dane rejestrowe",
+      "Czym się zajmujemy",
+      "Obszar działania"
+    ],
+    "primarySearchIntent": "brand",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/o-firmie.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/jak-pracujemy.html",
@@ -41,7 +96,32 @@
     "question": "Jak zgłosić obiekt do oceny i uzgodnić zakres prac?",
     "next": [
       "/#kontakt"
-    ]
+    ],
+    "pageType": "process",
+    "primaryTopic": "Jak przebiega współpraca z BruClean Service?",
+    "secondaryTopics": [
+      "4 kroki, jeden standard dla każdej usługi",
+      "Dlaczego ten proces się sprawdza",
+      "Zobacz nasze usługi"
+    ],
+    "primarySearchIntent": "process",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/jak-pracujemy.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/",
@@ -56,7 +136,37 @@
       "/blog/mycie-dachow-krakow.html",
       "/blog/prace-wysokosciowe-koszt.html",
       "/blog/czyszczenie-rynien-jesienia.html"
-    ]
+    ],
+    "pageType": "article-catalog",
+    "primaryTopic": "Poradnik BruClean Service",
+    "secondaryTopics": [
+      "Płotki śniegowe na dachu — kiedy są potrzebne i jak wygląda montaż",
+      "Mycie dachu z mchu — czy to działa i na jak długo?",
+      "Alpinizm przemysłowy czy rusztowanie — co się bardziej opłaca?"
+    ],
+    "primarySearchIntent": "navigation",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [],
+    "relatedArticles": [
+      "/blog/mycie-dachow-krakow.html",
+      "/blog/prace-wysokosciowe-koszt.html",
+      "/blog/czyszczenie-rynien-jesienia.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/",
+      "/blog/mycie-dachow-krakow.html",
+      "/uslugi/mycie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/",
@@ -69,7 +179,46 @@
     "question": "Gdzie zobaczyć udokumentowane przykłady według rodzaju prac?",
     "next": [
       "/dla-biznesu/"
-    ]
+    ],
+    "pageType": "case-catalog",
+    "primaryTopic": "Realizacje BruClean Service",
+    "secondaryTopics": [
+      "Kostka brukowa i tarasy",
+      "Elewacje",
+      "Dachy i rynny"
+    ],
+    "primarySearchIntent": "proof-navigation",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-elewacji-domu.html",
+      "/realizacje/mycie-okien-na-wysokosci.html",
+      "/realizacje/mycie-podjazdu-przy-domu.html",
+      "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "/realizacje/mycie-sciezki-i-podestu.html",
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/realizacje/",
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/mycie-dachow.html",
@@ -81,7 +230,35 @@
     "next": [
       "/blog/mycie-dachow-krakow.html",
       "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Mycie i czyszczenie dachów Kraków",
+    "secondaryTopics": [
+      "Jakie problemy z dachem najczęściej rozwiązujemy?",
+      "Zakres prac technicznych",
+      "Ile kosztuje mycie dachu w Krakowie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-dachow-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/mycie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/mycie-elewacji.html",
@@ -99,7 +276,38 @@
       "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
       "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
       "/realizacje/mycie-elewacji-bloku-mieszkalnego.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Mycie i czyszczenie elewacji Kraków",
+    "secondaryTopics": [
+      "Jakie problemy z elewacją najczęściej rozwiązujemy?",
+      "Zakres prac technicznych",
+      "Ile kosztuje mycie elewacji w Krakowie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Wyłącznie przykłady z rejestru realizacji; nie rozszerzać opisu o miejsca, klientów, gwarancje ani inne prace.",
+    "relatedServices": [
+      "/uslugi/naprawa-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-jak-czesto.html"
+    ],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-elewacji-domu.html",
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {}
   },
   {
     "path": "/uslugi/mycie-kostki-brukowej.html",
@@ -118,7 +326,39 @@
       "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
       "/realizacje/mycie-sciezki-i-podestu.html",
       "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Mycie i czyszczenie kostki brukowej Kraków",
+    "secondaryTopics": [
+      "Jakie problemy z kostką brukową najczęściej rozwiązujemy?",
+      "Zakres prac technicznych",
+      "Ile kosztuje czyszczenie kostki brukowej w Krakowie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Wyłącznie przykłady z rejestru realizacji; nie rozszerzać opisu o miejsca, klientów, gwarancje ani inne prace.",
+    "relatedServices": [],
+    "relatedArticles": [
+      "/blog/plamy-z-oleju-na-kostce-brukowej.html"
+    ],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "/realizacje/mycie-podjazdu-przy-domu.html",
+      "/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "/realizacje/mycie-sciezki-i-podestu.html",
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/prace-wysokosciowe.html",
@@ -130,7 +370,35 @@
     "next": [
       "/uslugi/mycie-okien.html",
       "/blog/prace-wysokosciowe-koszt.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Prace wysokościowe Kraków – alpinizm przemysłowy i dobór dostępu",
+    "secondaryTopics": [
+      "Zakres usług wysokościowych w Krakowie",
+      "Jak przebiega zlecenie?",
+      "Powiązane prace techniczne"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Zarządcy, administratorzy, firmy i właściciele trudno dostępnych obiektów.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/mycie-okien.html"
+    ],
+    "relatedArticles": [
+      "/blog/prace-wysokosciowe-koszt.html"
+    ],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/prace-wysokosciowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {}
   },
   {
     "path": "/uslugi/czyszczenie-rynien.html",
@@ -145,7 +413,35 @@
     ],
     "evidence": [
       "/realizacje/czyszczenie-rynien-pod-siatka.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Czyszczenie i naprawa rynien Kraków",
+    "secondaryTopics": [
+      "Jakie problemy z rynnami najczęściej rozwiązujemy?",
+      "Zakres prac technicznych",
+      "Kiedy najlepiej zamówić czyszczenie rynien?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Wyłącznie przykłady z rejestru realizacji; nie rozszerzać opisu o miejsca, klientów, gwarancje ani inne prace.",
+    "relatedServices": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [
+      "/blog/czyszczenie-rynien-jesienia.html"
+    ],
+    "relatedCaseStudies": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/czyszczenie-rynien.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {}
   },
   {
     "path": "/uslugi/czyszczenie-przemyslowe.html",
@@ -157,7 +453,34 @@
     "next": [
       "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
       "/blog/czyszczenie-hal-przemyslowych.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Czyszczenie przemysłowe Kraków",
+    "secondaryTopics": [
+      "Jakie problemy rozwiązujemy w obiektach przemysłowych?",
+      "Zakres prac technicznych",
+      "Kiedy najlepiej zamówić czyszczenie przemysłowe?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Zarządcy, facility managers i osoby odpowiedzialne za hale, magazyny lub produkcję.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [],
+    "relatedArticles": [
+      "/blog/czyszczenie-hal-przemyslowych.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/czyszczenie-przemyslowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/malowanie-impregnacja.html",
@@ -169,7 +492,34 @@
     "next": [
       "/blog/malowanie-dachu-cena.html",
       "/blog/impregnacja-kostki-brukowej.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Malowanie i impregnacja Kraków — elewacje, dachy, kostka brukowa",
+    "secondaryTopics": [
+      "Jakie problemy rozwiązuje malowanie i impregnacja?",
+      "Zakres prac technicznych",
+      "Kiedy najlepiej zamówić malowanie lub impregnację?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [],
+    "relatedArticles": [
+      "/blog/malowanie-dachu-cena.html",
+      "/blog/impregnacja-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/malowanie-impregnacja.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/sprzatanie-pomieszczen.html",
@@ -180,7 +530,32 @@
     "question": "Jak zamówić sprzątanie wnętrz?",
     "next": [
       "/#kontakt"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Sprzątanie pomieszczeń Kraków",
+    "secondaryTopics": [
+      "Jakie obiekty sprzątamy?",
+      "Jak ustalamy zakres prac",
+      "Jak przebiega zlecenie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Klienci indywidualni, administratorzy i firmy odpowiedzialne za wnętrza.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/sprzatanie-pomieszczen.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/montaz-plotkow-sniegowych.html",
@@ -192,7 +567,34 @@
     "next": [
       "/blog/plotki-sniegowe-na-dachu.html",
       "/uslugi/odsniezanie-dachow.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Montaż płotków śniegowych Kraków",
+    "secondaryTopics": [
+      "Przed czym chronią płotki śniegowe?",
+      "Zakres prac technicznych",
+      "Przykłady zabezpieczeń śniegowych"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/odsniezanie-dachow.html"
+    ],
+    "relatedArticles": [
+      "/blog/plotki-sniegowe-na-dachu.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/montaz-plotkow-sniegowych.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/odsniezanie-dachow.html",
@@ -204,7 +606,33 @@
     "next": [
       "/uslugi/montaz-plotkow-sniegowych.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Odśnieżanie dachów Kraków",
+    "secondaryTopics": [
+      "Dlaczego śnieg na dachu to problem?",
+      "Jak odśnieżamy dach",
+      "Ile kosztuje odśnieżanie dachu w Krakowie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/montaz-plotkow-sniegowych.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/odsniezanie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/mycie-okien.html",
@@ -219,7 +647,35 @@
     ],
     "evidence": [
       "/realizacje/mycie-okien-na-wysokosci.html"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Mycie okien Kraków",
+    "secondaryTopics": [
+      "Jakie okna myjemy?",
+      "Dobór dostępu przy myciu okien na wysokości",
+      "Ile kosztuje mycie okien w Krakowie?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele, zarządcy i firmy z oknami lub przeszkleniami.",
+    "evidenceBoundaries": "Wyłącznie przykłady z rejestru realizacji; nie rozszerzać opisu o miejsca, klientów, gwarancje ani inne prace.",
+    "relatedServices": [
+      "/uslugi/prace-wysokosciowe.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-okien-na-wysokosci-krakow.html"
+    ],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/mycie-okien.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {}
   },
   {
     "path": "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
@@ -231,7 +687,37 @@
     "next": [
       "/uslugi/naprawa-uszczelnianie-dachow.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Diagnostyka i lokalizacja nieszczelności dachów – Kraków i Małopolska.",
+    "secondaryTopics": [
+      "Zakres usług",
+      "Kiedy potrzebna jest usługa",
+      "Jak wygląda współpraca"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i zarządcy z nierozpoznanym przeciekiem.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/naprawa-uszczelnianie-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/naprawa-uszczelnianie-dachow.html",
@@ -243,7 +729,37 @@
     "next": [
       "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Naprawa i uszczelnianie dachów – Kraków i Małopolska.",
+    "secondaryTopics": [
+      "Zakres usług",
+      "Kiedy potrzebna jest usługa",
+      "Jak wygląda współpraca"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i zarządcy zgłaszający miejscową usterkę dachu.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/naprawa-uszczelnianie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/uslugi/naprawa-elewacji.html",
@@ -255,7 +771,37 @@
     "next": [
       "/uslugi/mycie-elewacji.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "service",
+    "primaryTopic": "Drobne naprawy i konserwacja elewacji – Kraków i Małopolska.",
+    "secondaryTopics": [
+      "Zakres usług",
+      "Kiedy potrzebna jest usługa",
+      "Jak wygląda współpraca"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele i zarządcy zgłaszający lokalną usterkę wykończenia.",
+    "evidenceBoundaries": "Brak odrębnej zatwierdzonej realizacji tej usługi w katalogu 12. Zdjęcia ilustracyjne i opis zakresu nie dowodzą wykonania konkretnego zlecenia.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/naprawa-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-elewacji-jak-czesto.html",
@@ -266,7 +812,34 @@
     "question": "Kiedy stan fasady wskazuje na potrzebę mycia?",
     "next": [
       "/uslugi/mycie-elewacji.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Jak często myć elewację budynku? Praktyczny przewodnik",
+    "secondaryTopics": [
+      "Co przyspiesza zabrudzenie elewacji?",
+      "Jak często warto myć elewację?",
+      "Sygnały, że czas na mycie"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-elewacji-jak-czesto.html",
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
@@ -277,7 +850,37 @@
     "question": "Jak różnią się metody i kiedy rozważyć każdą z nich?",
     "next": [
       "/uslugi/mycie-kostki-brukowej.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Piaskowanie czy mycie ciśnieniowe kostki brukowej — co wybrać?",
+    "secondaryTopics": [
+      "Czym różni się piaskowanie od mycia ciśnieniowego?",
+      "Kiedy wystarczy mycie ciśnieniowe?",
+      "Kiedy lepiej wybrać piaskowanie?"
+    ],
+    "primarySearchIntent": "comparison",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "/realizacje/mycie-podjazdu-przy-domu.html",
+      "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/czyszczenie-rynien-jesienia.html",
@@ -288,7 +891,36 @@
     "question": "Dlaczego warto ocenić drożność rynien przed zimą?",
     "next": [
       "/uslugi/czyszczenie-rynien.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Czyszczenie rynien jesienią — dlaczego to najważniejszy termin w roku",
+    "secondaryTopics": [
+      "Dlaczego jesień to najlepszy moment na czyszczenie rynien?",
+      "Co się dzieje, gdy rynny nie są czyszczone przed zimą?",
+      "Jak często czyścić rynny?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/czyszczenie-rynien.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/czyszczenie-rynien-jesienia.html",
+      "/uslugi/czyszczenie-rynien.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/ile-kosztuje-mycie-elewacji.html",
@@ -299,7 +931,34 @@
     "question": "Od czego zależy koszt mycia fasady?",
     "next": [
       "/uslugi/mycie-elewacji.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Ile kosztuje mycie elewacji budynku? Co wpływa na cenę",
+    "secondaryTopics": [
+      "Co wpływa na cenę mycia elewacji?",
+      "Dlaczego nie podajemy sztywnego cennika online?",
+      "Jak zaoszczędzić na myciu elewacji?"
+    ],
+    "primarySearchIntent": "pricing-research",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/ile-kosztuje-mycie-elewacji.html",
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-dachu-z-mchu.html",
@@ -310,7 +969,35 @@
     "question": "Co wpływa na powrót mchu po czyszczeniu?",
     "next": [
       "/uslugi/mycie-dachow.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Mycie dachu z mchu — czy to działa i na jak długo?",
+    "secondaryTopics": [
+      "Dlaczego na dachu rośnie mech?",
+      "Jak myjemy dach z mchu?",
+      "Czy mycie usuwa mech na trwałe?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-dachu-z-mchu.html",
+      "/uslugi/mycie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/prace-wysokosciowe-koszt.html",
@@ -321,7 +1008,35 @@
     "question": "Kiedy porównać liny z rusztowaniem i co wpływa na koszt?",
     "next": [
       "/uslugi/prace-wysokosciowe.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Alpinizm przemysłowy czy rusztowanie — co się bardziej opłaca?",
+    "secondaryTopics": [
+      "Czym jest alpinizm przemysłowy?",
+      "Czym różni się od pracy z rusztowania?",
+      "Jakie prace wykonujemy na linach?"
+    ],
+    "primarySearchIntent": "comparison",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/prace-wysokosciowe.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/prace-wysokosciowe-koszt.html",
+      "/uslugi/prace-wysokosciowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-elewacji-krakow.html",
@@ -332,7 +1047,38 @@
     "question": "Czy zlecić mycie fasady i co rozważyć przed decyzją?",
     "next": [
       "/uslugi/mycie-elewacji.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Czy warto myć elewację? Poradnik przed decyzją",
+    "secondaryTopics": [
+      "Czy zabrudzona elewacja to tylko estetyka?",
+      "Co realnie zyskujesz na czystej elewacji?",
+      "Czy da się to zrobić samodzielnie?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-elewacji-domu.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-elewacji-krakow.html",
+      "/uslugi/mycie-elewacji.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-dachow-krakow.html",
@@ -344,7 +1090,35 @@
     "next": [
       "/uslugi/mycie-dachow.html",
       "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Czy warto myć dach? Kiedy zlecić to fachowcom",
+    "secondaryTopics": [
+      "Po co w ogóle myć dach?",
+      "Co realnie zyskujesz?",
+      "Czy da się to zrobić samemu?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-dachow.html",
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-dachow-krakow.html",
+      "/uslugi/mycie-dachow.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/impregnacja-kostki-brukowej.html",
@@ -355,7 +1129,34 @@
     "question": "Co daje impregnacja i od czego zależy efekt?",
     "next": [
       "/uslugi/malowanie-impregnacja.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Impregnacja kostki brukowej — czy warto i na co pozwala?",
+    "secondaryTopics": [
+      "Co się dzieje z kostką bez impregnacji?",
+      "Co realnie zyskujesz dzięki impregnacji?",
+      "Czy da się to zrobić samemu?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/malowanie-impregnacja.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/impregnacja-kostki-brukowej.html",
+      "/uslugi/malowanie-impregnacja.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/czyszczenie-hal-przemyslowych.html",
@@ -367,7 +1168,35 @@
     "next": [
       "/uslugi/czyszczenie-przemyslowe.html",
       "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Czyszczenie hal przemysłowych — kiedy warto to zlecić?",
+    "secondaryTopics": [
+      "Dlaczego bieżące sprzątanie nie wystarcza?",
+      "Co realnie zyskuje firma?",
+      "Dlaczego to nie jest zadanie dla domowego sprzętu?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/czyszczenie-przemyslowe.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/czyszczenie-hal-przemyslowych.html",
+      "/uslugi/czyszczenie-przemyslowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-okien-na-wysokosci-krakow.html",
@@ -379,7 +1208,35 @@
     "next": [
       "/uslugi/mycie-okien.html",
       "/realizacje/mycie-okien-na-wysokosci.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Mycie okien na wysokości Kraków — jak to działa i kiedy warto",
+    "secondaryTopics": [
+      "Kiedy potrzebne jest mycie okien na wysokości?",
+      "Alpinizm przemysłowy zamiast rusztowania",
+      "Czy to bezpieczne?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-okien.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-okien-na-wysokosci-krakow.html",
+      "/uslugi/mycie-okien.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/malowanie-dachu-cena.html",
@@ -390,7 +1247,34 @@
     "question": "Co wpływa na wycenę malowania dachu?",
     "next": [
       "/uslugi/malowanie-impregnacja.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Malowanie dachu cena — co wpływa na wycenę",
+    "secondaryTopics": [
+      "Dlaczego nie da się podać jednej ceny za malowanie dachu?",
+      "Jakie problemy rozwiązuje malowanie dachu?",
+      "Jak wygląda proces malowania dachu"
+    ],
+    "primarySearchIntent": "pricing-research",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/malowanie-impregnacja.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/malowanie-dachu-cena.html",
+      "/uslugi/malowanie-impregnacja.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/plamy-z-oleju-na-kostce-brukowej.html",
@@ -401,7 +1285,34 @@
     "question": "Jak rodzaj plamy i nawierzchni wpływa na dobór metody?",
     "next": [
       "/uslugi/mycie-kostki-brukowej.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Plamy z oleju na kostce brukowej — jak ograniczyć ryzyko odbarwień",
+    "secondaryTopics": [
+      "Świeży wyciek zasyp chłonnym materiałem, stare plamy odtłuść i domyj ciśnieniowo",
+      "Rodzaj kostki ma znaczenie, betonowa, klinkierowa czy granitowa",
+      "Mycie wysokociśnieniowe czy chemiczne odplamianie, kiedy które wybrać"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/plamy-z-oleju-na-kostce-brukowej.html",
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/mycie-dachu-bez-rusztowan.html",
@@ -412,7 +1323,34 @@
     "question": "Kiedy dostęp linowy jest możliwy i kiedy rozważyć rusztowanie?",
     "next": [
       "/uslugi/prace-wysokosciowe.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Mycie dachu bez rusztowań, jak zrobić to bezpiecznie i skutecznie",
+    "secondaryTopics": [
+      "Na czym polega mycie dachu bez rusztowań, czyli prace w dostępie linowym z pełnym BHP",
+      "Co obejmuje usługa w Krakowie, czyszczenie rynien i zwykle 1 dzień realizacji",
+      "Różnice między pokryciami, blachodachówka i delikatna dachówka a dobór ciśnienia"
+    ],
+    "primarySearchIntent": "comparison",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/prace-wysokosciowe.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/mycie-dachu-bez-rusztowan.html",
+      "/uslugi/prace-wysokosciowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/uslugi-wysokosciowe-krakow.html",
@@ -423,7 +1361,34 @@
     "question": "Jakie prace można omówić przy trudnym dostępie?",
     "next": [
       "/uslugi/prace-wysokosciowe.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Alpinizm przemysłowy — co można zlecić? Przegląd prac na linach",
+    "secondaryTopics": [
+      "Mycie i czyszczenie na wysokości",
+      "Naprawy i konserwacja dekarsko-elewacyjna",
+      "Montaż i instalacje na wysokości"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/prace-wysokosciowe.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/uslugi-wysokosciowe-krakow.html",
+      "/uslugi/prace-wysokosciowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/blog/plotki-sniegowe-na-dachu.html",
@@ -434,7 +1399,34 @@
     "question": "Kiedy rozważyć płotki i czym różnią się od haków?",
     "next": [
       "/uslugi/montaz-plotkow-sniegowych.html"
-    ]
+    ],
+    "pageType": "article",
+    "primaryTopic": "Płotki śniegowe na dachu — kiedy są potrzebne i jak wygląda montaż",
+    "secondaryTopics": [
+      "Dlaczego śnieg zsuwa się z dachu nagle?",
+      "Kiedy płotki śniegowe są potrzebne?",
+      "Płotki czy haki śniegowe?"
+    ],
+    "primarySearchIntent": "information",
+    "targetAudience": "Właściciele i osoby odpowiedzialne za utrzymanie podobnej powierzchni.",
+    "evidenceBoundaries": "Treść informacyjna. Przykład, orientacyjny koszt lub omówienie metody nie stanowią warunków konkretnej oferty.",
+    "relatedServices": [
+      "/uslugi/montaz-plotkow-sniegowych.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/blog/plotki-sniegowe-na-dachu.html",
+      "/uslugi/montaz-plotkow-sniegowych.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-dachow-skawina.html",
@@ -447,7 +1439,34 @@
       "/uslugi/mycie-dachow.html",
       "/blog/mycie-dachow-krakow.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie dachów Skawina",
+    "secondaryTopics": [
+      "Mycie dachów w Skawinie — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-dachow.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-dachow-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Skawina — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-dachow-skawina.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-elewacji-skawina.html",
@@ -460,7 +1479,34 @@
       "/uslugi/mycie-elewacji.html",
       "/blog/mycie-elewacji-jak-czesto.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie elewacji Skawina",
+    "secondaryTopics": [
+      "Mycie elewacji w Skawinie — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-jak-czesto.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Skawina — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-elewacji-skawina.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-kostki-brukowej-skawina.html",
@@ -473,7 +1519,34 @@
       "/uslugi/mycie-kostki-brukowej.html",
       "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie kostki brukowej Skawina",
+    "secondaryTopics": [
+      "Mycie kostki brukowej w Skawinie — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Skawina — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-dachow-wieliczka.html",
@@ -486,7 +1559,34 @@
       "/uslugi/mycie-dachow.html",
       "/blog/mycie-dachow-krakow.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie dachów Wieliczka",
+    "secondaryTopics": [
+      "Mycie dachów w Wieliczce — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-dachow.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-dachow-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Wieliczka — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-dachow-wieliczka.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-elewacji-wieliczka.html",
@@ -499,7 +1599,34 @@
       "/uslugi/mycie-elewacji.html",
       "/blog/mycie-elewacji-jak-czesto.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie elewacji Wieliczka",
+    "secondaryTopics": [
+      "Mycie elewacji w Wieliczce — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-jak-czesto.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Wieliczka — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-elewacji-wieliczka.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
@@ -512,7 +1639,34 @@
       "/uslugi/mycie-kostki-brukowej.html",
       "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "local-service",
+    "primaryTopic": "Mycie kostki brukowej Wieliczka",
+    "secondaryTopics": [
+      "Mycie kostki brukowej w Wieliczce — dojeżdżamy z Krakowa",
+      "Przykładowe zdjęcia",
+      "Jakie problemy najczęściej rozwiązujemy?"
+    ],
+    "primarySearchIntent": "local-commercial",
+    "targetAudience": "Właściciele i zarządcy zainteresowani usługą w danej miejscowości.",
+    "evidenceBoundaries": "Miejscowość wskazuje zasięg oferty. Powtarzane zdjęcia nie wskazują miejsca wykonania.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Wieliczka — lokalny zasięg oferty.",
+    "primaryConversionPath": [
+      "/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
@@ -524,7 +1678,34 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie podjazdu z kostki z dekoracyjnym kołem",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-podjazdu-przy-domu.html",
@@ -536,7 +1717,34 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie podjazdu z kostki przy domu",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-podjazdu-przy-domu.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/czyszczenie-tarasu-z-plyt.html",
@@ -548,7 +1756,34 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Czyszczenie tarasu z płyt",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [
+      "/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-elewacji-domu.html",
@@ -560,7 +1795,34 @@
     "next": [
       "/uslugi/mycie-elewacji.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie elewacji domu",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-elewacji-domu.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
@@ -572,7 +1834,36 @@
     "next": [
       "/uslugi/mycie-elewacji.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie elewacji budynku z dużymi oknami",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/czyszczenie-rynien-pod-siatka.html",
@@ -584,7 +1875,36 @@
     "next": [
       "/uslugi/czyszczenie-rynien.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Czyszczenie rynien pod siatką ochronną",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia dokumentują czyszczenie rynny pod siatką; nie potwierdzają naprawy rynny ani usunięcia przecieku dachu.",
+    "relatedServices": [
+      "/uslugi/czyszczenie-rynien.html"
+    ],
+    "relatedArticles": [
+      "/blog/czyszczenie-rynien-jesienia.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
@@ -596,7 +1916,35 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie ścieżki z kostki przy budynku",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-sciezki-i-podestu.html",
@@ -608,7 +1956,33 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie ścieżki i podestu przy domu",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-sciezki-i-podestu.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
@@ -620,7 +1994,33 @@
     "next": [
       "/uslugi/mycie-kostki-brukowej.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie chodnika wzdłuż ogrodzenia",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
@@ -632,7 +2032,36 @@
     "next": [
       "/uslugi/mycie-elewacji.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie elewacji budynku wielorodzinnego",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
@@ -644,7 +2073,35 @@
     "next": [
       "/uslugi/mycie-elewacji.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie elewacji bloku mieszkalnego",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-elewacji-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/realizacje/mycie-okien-na-wysokosci.html",
@@ -656,7 +2113,37 @@
     "next": [
       "/uslugi/mycie-okien.html",
       "/realizacje/"
-    ]
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie okien na wysokości",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Zakres prac",
+      "Zdjęcia z realizacji"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "W trakcie prac: kadr pokazuje mycie okien, bez deklaracji wyniku, miejsca, klienta lub techniki dostępu.",
+    "relatedServices": [
+      "/uslugi/mycie-okien.html"
+    ],
+    "relatedArticles": [
+      "/blog/mycie-okien-na-wysokosci-krakow.html"
+    ],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-okien-na-wysokosci.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/dla-biznesu/",
@@ -673,7 +2160,39 @@
       "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
       "/jak-pracujemy.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "b2b-hub",
+    "primaryTopic": "Specjalistyczne prace konserwacyjne i czyszczenie nieruchomości",
+    "secondaryTopics": [
+      "Krótko o ofercie",
+      "Dla kogo",
+      "Zakres usług"
+    ],
+    "primarySearchIntent": "b2b-navigation",
+    "targetAudience": "Klienci indywidualni, wspólnoty, zarządcy i firmy szukające właściwego etapu zakupu.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-okien-na-wysokosci.html"
+    ],
+    "relatedB2BPages": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/dla-biznesu/",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedServices": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/dla-biznesu/wspolnoty-mieszkaniowe.html",
@@ -687,7 +2206,36 @@
       "/uslugi/mycie-elewacji.html",
       "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "b2b-landing",
+    "primaryTopic": "Prace dla wspólnot i spółdzielni mieszkaniowych",
+    "secondaryTopics": [
+      "Krótko o ofercie",
+      "Dla kogo",
+      "Zakres usług"
+    ],
+    "primarySearchIntent": "b2b-commercial",
+    "targetAudience": "Wspólnoty, spółdzielnie i ich administratorzy.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [
+      "/uslugi/mycie-elewacji.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/dla-biznesu/zarzadcy-nieruchomosci.html",
@@ -701,7 +2249,36 @@
     "next": [
       "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "b2b-landing",
+    "primaryTopic": "Prace dla zarządców i administratorów nieruchomości",
+    "secondaryTopics": [
+      "Krótko o ofercie",
+      "Dla kogo",
+      "Zakres usług"
+    ],
+    "primarySearchIntent": "b2b-commercial",
+    "targetAudience": "Zarządcy, administratorzy i opiekunowie wielu obiektów.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [
+      "/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "/realizacje/mycie-okien-na-wysokosci.html",
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   },
   {
     "path": "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
@@ -716,6 +2293,36 @@
       "/uslugi/czyszczenie-przemyslowe.html",
       "/uslugi/mycie-okien.html",
       "/#kontakt"
-    ]
+    ],
+    "pageType": "b2b-landing",
+    "primaryTopic": "Prace dla obiektów komercyjnych i przemysłowych",
+    "secondaryTopics": [
+      "Krótko o ofercie",
+      "Dla kogo",
+      "Zakres usług"
+    ],
+    "primarySearchIntent": "b2b-commercial",
+    "targetAudience": "Zarządcy i użytkownicy hal, magazynów, biur oraz obiektów handlowych.",
+    "evidenceBoundaries": "Dane firmy i zakres prac zgodne z rejestrem encji i twierdzeń. Powiązane realizacje pokazują jedynie opisane czynności.",
+    "relatedServices": [
+      "/uslugi/czyszczenie-przemyslowe.html",
+      "/uslugi/mycie-okien.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [
+      "/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "/realizacje/mycie-okien-na-wysokosci.html",
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html"
+    ],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
+    "primaryConversionPath": [
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
   }
 ]
