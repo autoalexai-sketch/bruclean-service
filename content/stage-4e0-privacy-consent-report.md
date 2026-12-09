@@ -19,3 +19,22 @@ Lokalne `npm ci` i `npm run check` wykonano w czystej kopii kandydata. CI urucha
 Testy formularza i czatu posługują się danymi syntetycznymi. Nie wysyłają zgłoszeń do rzeczywistych Workerów i nie sprawdzają działania ich zaplecza. Google Fonts pozostał zasobem wyglądu i jest osobno liczony jako zewnętrzna zależność. Test nie pozyskuje danych telemetrycznych odwiedzających. Zachowanie cookies zewnętrznych, niedostępnych dla skryptów lub poza zasięgiem ścieżki opisano w dokumentacji architektury.
 
 Szczegóły: [inwentaryzacja](privacy-tracking-inventory.json), [architektura i rollback](consent-architecture.md), [macierz testowa](consent-test-matrix.md).
+
+## Zarejestrowane wyniki przeglądarkowe
+
+W [udanym przebiegu dla kodu hotfixu](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/48331558371) wykonano 114 wizyt bez decyzji i z odmową, 114 wizyt bez JavaScript oraz 20 przejść po reprezentatywnych trasach z zapisaną zgodą. Chromium odnotował 0 prób i 0 odpowiedzi związanych z opcjonalnym trackingiem. Przechwycono 4 zapytania formularza i 2 czatu. Test używał wyłącznie atrap i danych syntetycznych. [Zrzuty mobile i desktop oraz JSON sieciowy](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/48331558371/artifacts/16299276857)
+
+Skan axe-core 4.11.1 ograniczony do dodanego banera, przycisku w stopce i okna ustawień wykazał 0 naruszeń przy 390 i 1440 px. Szerszy skan strony głównej nadal wskazał m.in. znane problemy kontrastu, hierarchii nagłówków i struktury głównej treści.
+
+## Pomiary laboratoryjne
+
+Początkowy wariant banera w układzie strony powodował przesunięcie treści. Po zmianie na panel o stałym położeniu Lighthouse 13.3.0 zmierzył następujące wartości. Pierwsze pomiary mobile wykonano podczas dodatkowych testów przeglądarkowych i przed drobną korektą nakładania się podpowiedzi czatu. Środowisko testowe blokowało ruch zewnętrzny. LCP i TBT w milisekundach, oceny w skali 0–100.
+
+| Trasa i profil | Performance | Accessibility | LCP | CLS | TBT |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Strona główna, mobile | 74 → 94 | 91 → 90 | 2798 → 2713 | 0 → 0,001 | 792 → 95 |
+| Mycie dachów, mobile | 90 → 66 | 89 → 89 | 3379 → 3385 | 0 → 0 | 95 → 1311 |
+| Strona główna, desktop | 100 → 100 | 93 → 90 | 646 → 646 | 0,001 → 0,001 | 0 → 0 |
+| Mycie dachów, desktop | 100 → 81 | 94 → 89 | 743 → 1056 | 0 → 0 | 0 → 297 |
+
+Lokalny transfer JavaScript wzrósł z 0 do 8020 B w pomiarze, a lokalny transfer CSS wzrósł o 2296–2459 B. W bieżących plikach moduł ma 7826 B, a arkusz 2272 B przed kompresją. Porównanie pomiarów laboratoryjnych nie ustala wpływu na rzeczywiste Core Web Vitals. Rozbieżność TBT na stronie usługi i kolejne próbki odnotowano także w [PR #67](https://github.com/autoalexai-sketch/bruclean-service/pull/67).
