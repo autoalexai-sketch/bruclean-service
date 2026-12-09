@@ -79,3 +79,6 @@ footer > [data-cookie-settings]:not([hidden]) {
   padding: .5rem .75rem;
   min-height: 2.75rem;
 }
+
+/* Keep the chat launcher available while its optional prompt yields to the banner. */
+body:has(.privacy-banner:not([hidden])) #bc-widget-hint { display: none; }

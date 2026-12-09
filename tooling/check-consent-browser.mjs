@@ -188,6 +188,8 @@ try {
     await visit(page, '/?consent=accept&gclid=synthetic-fixture');
     await banner(page).waitFor({ state: 'visible' });
     await page.waitForTimeout(3800);
+    assert(await page.locator('#bc-widget-btn').isVisible());
+    assert(!await page.locator('#bc-widget-hint').isVisible());
     await page.mouse.wheel(0, 500);
     await page.mouse.move(10, 10);
     await page.keyboard.press('Tab');
@@ -198,18 +200,18 @@ try {
     await assertState(page, { stored: false });
     await choose(banner(page), 'Zamknij bez zapisu');
     await assertState(page, { stored: false });
-    await page.reload();
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await banner(page).waitFor({ state: 'visible' });
     await screen(page, 'banner-' + width);
     await reject(banner(page));
-    await page.reload();
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await assertState(page);
     assert(!await banner(page).isVisible());
     await save(page, true, false);
     await save(page, false, true);
     await settings(page);
     await accept(dialog(page));
-    await page.reload();
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await assertState(page, { analytics: true, marketing: true });
 
     for (const path of representatives) {
@@ -270,7 +272,7 @@ try {
     await banner(restricted).waitFor({ state: 'visible' });
     await accept(banner(restricted));
     assert.equal(await restricted.evaluate(() => window.brucleanConsent.getConsentMode().analytics_storage), 'granted');
-    await restricted.reload();
+    await restricted.reload({ waitUntil: 'domcontentloaded' });
     await banner(restricted).waitFor({ state: 'visible' });
     assert.deepEqual(await restricted.evaluate(() => window.brucleanConsent.getConsentMode()), deny);
     assert.deepEqual(noStorage.errors, []);
