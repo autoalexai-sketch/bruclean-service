@@ -1,38 +1,6 @@
 <!DOCTYPE html>
 <html lang="pl-PL">
 <head>
-    <!-- Google Tag Manager + Meta Pixel: deferred load (perf optimization) -->
-    <!-- Loads on first user interaction (scroll/click/touch/key) or after 3.5s fallback, whichever first -->
-    <!-- Reduces main-thread blocking time (TBT) on initial page load; noscript fallbacks below remain unaffected -->
-    <script>
-    (function(){
-    var loaded=false;
-    function loadTrackers(){
-    if(loaded)return;loaded=true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-THM8WPJ3');
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1792681042143896');
-    fbq('track', 'PageView');
-    events.forEach(function(evt){window.removeEventListener(evt,loadTrackers,{passive:true});});
-    clearTimeout(fallbackTimer);
-    }
-    var events=['scroll','mousemove','keydown','touchstart','click'];
-    events.forEach(function(evt){window.addEventListener(evt,loadTrackers,{passive:true,once:true});});
-    var fallbackTimer=setTimeout(loadTrackers,3500);
-    })();
-    </script>
-    <!-- End deferred Google Tag Manager + Meta Pixel -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Czyszczenie rynien jesienią | BruClean Service</title>
@@ -113,17 +81,10 @@
         ]
     }
     </script>
-<!-- Meta Pixel Code (noscript fallback; script now loaded via deferred loader above) -->
-<noscript><img height="1" width="1" style="display:none" alt=""
-src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <link rel="stylesheet" href="/css/consent.css">
+    <script defer src="/js/consent.js"></script>
 </head>
 <body class="bg-white text-brand-dark antialiased">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THM8WPJ3"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
 
     <header class="border-b border-gray-100">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
@@ -194,6 +155,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
     <footer class="border-t border-gray-100 py-10 text-center text-xs text-gray-500">
         <a href="../index.html" class="hover:text-brand-orange">&larr; Wróć do strony głównej BruClean Service</a>
         <p class="px-4 pb-4 text-center text-sm"><a class="font-bold" href="/dla-biznesu/">Dla biznesu</a></p>
+        <button type="button" data-cookie-settings hidden>Ustawienia cookies</button>
     </footer>
 <!-- BruClean AI chat widget -->
 <style>

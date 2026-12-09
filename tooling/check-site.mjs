@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { Script } from 'node:vm';
@@ -31,6 +32,33 @@ function checkCommercialClaims(path, source) {
     .replace(/&nbsp;|&#160;|&#xA0;/gi, ' ').replace(/\s+/gu, ' ');
   const match = searchable.match(unsupportedClaim);
   if (match) report(path, 'unsupported commercial claim: ' + match[0]);
+}
+
+// Keep the source gate independent from the browser's network assertions.
+const trackerPattern = /googletagmanager\.com|google-analytics\.com|analytics\.google\.com|googleadservices\.com|doubleclick\.net|googlesyndication\.com|connect\.facebook\.net|facebook\.com\/tr\b|\b(?:fbq|gtag|loadTrackers)\s*\(|\b(?:GTM-THM8WPJ3|G-BNDQVY39R1|GT-PZ6DR22W|AW-18248577496|1792681042143896)\b/i;
+
+function checkPrivacyMarkup(path, source) {
+  if (trackerPattern.test(source)) report(path, 'optional tracking markup or loader detected');
+  const document = parse(source, { scriptingEnabled: false });
+  let modules = 0;
+  let styles = 0;
+  let settings = 0;
+  walk(document, node => {
+    const attrs = Object.fromEntries(node.attrs.map(({ name, value }) => [name, value]));
+    if (node.tagName === 'script' && attrs.src === '/js/consent.js' && Object.hasOwn(attrs, 'defer')) modules++;
+    if (node.tagName === 'link' && attrs.rel === 'stylesheet' && attrs.href === '/css/consent.css') styles++;
+    if (node.tagName === 'button' && Object.hasOwn(attrs, 'data-cookie-settings')) {
+      for (let ancestor = node.parentNode; ancestor; ancestor = ancestor.parentNode) {
+        if (ancestor.tagName === 'footer') {
+          settings++;
+          break;
+        }
+      }
+    }
+  });
+  if (modules !== 1 || styles !== 1 || settings !== 1) {
+    report(path, 'expected one deferred consent module, stylesheet and footer control');
+  }
 }
 
 function htmlFiles(directory) {
@@ -142,16 +170,12 @@ for (const path of htmlFiles('.')) {
   }
 
   checkCommercialClaims(path, source);
+  checkPrivacyMarkup(path, source);
   const page = { ids: new Set(), links: [], anchors: [], canonicals: [], titles: 0, descriptions: 0 };
   pages.set(path, page);
   const document = parse(source, {
     scriptingEnabled: false,
     onParseError(error) {
-      // Keep the existing tracking markup in place. Allow this one known
-      // parser diagnostic only at the Meta Pixel fallback inside <head>.
-      const remaining = source.slice(error.startOffset);
-      if (error.code === 'disallowed-content-in-noscript-in-head' &&
-          /^<img height="1" width="1" style="display:none" alt=""\s+src="https:\/\/www\.facebook\.com\/tr\?/.test(remaining)) return;
       report(path, 'HTML line ' + error.startLine + ' ' + error.code);
     },
   });
@@ -212,6 +236,18 @@ for (const path of htmlFiles('.')) {
 }
 
 checkCompany();
+if (pages.size !== 57) report('site', 'expected 57 canonical pages');
+try {
+  const sha = createHash('sha256').update(readFileSync('analytics.txt')).digest('hex');
+  if (sha !== '287c0cf583b9a13764befa634b4062db2c74a43ad615224952d14066a1f8f0c2') {
+    report('analytics.txt', 'GA4 ownership verification bytes differ from approved baseline');
+  }
+  const module = readFileSync('js/consent.js', 'utf8');
+  new Script(module, { filename: 'js/consent.js' });
+  if (trackerPattern.test(module)) report('js/consent.js', 'optional tracking loader detected');
+} catch (error) {
+  report('consent', error.message);
+}
 
 for (const [path, page] of pages) {
   for (const link of new Set(page.links)) {

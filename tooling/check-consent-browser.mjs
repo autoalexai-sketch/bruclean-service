@@ -1,0 +1,337 @@
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
+import { extname, resolve, sep } from 'node:path';
+import { chromium } from 'playwright';
+
+const root = resolve(process.env.CONSENT_SITE_ROOT ?? '.');
+const evidence = resolve(process.env.CONSENT_EVIDENCE_DIR ?? '.build/consent-evidence');
+const key = 'bruclean_consent_v1';
+const legacyKey = 'bruclean_cookie_consent';
+const worker = 'bruclean-chat-proxy.autoalexai.workers.dev';
+const tracker = /(^|\.)(googletagmanager\.com|google-analytics\.com|analytics\.google\.com|googleadservices\.com|doubleclick\.net|googlesyndication\.com|facebook\.net|facebook\.com|googleapis\.com)$/;
+const resources = {
+  '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.css': 'text/css',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp',
+  '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.webm': 'video/webm',
+};
+const deny = {
+  analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+};
+const xml = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+const paths = [...xml.matchAll(/<loc>https:\/\/brucleanservice\.pl([^<]*)<\/loc>/g)].map(match => match[1]);
+assert.equal(new Set(paths).size, 57);
+assert.equal(paths.length, 57);
+const representatives = [
+  '/', '/uslugi/mycie-dachow.html', '/lokalizacje/mycie-dachow-skawina.html',
+  '/blog/', '/blog/mycie-dachu-z-mchu.html',
+  '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',
+  '/realizacje/', '/realizacje/mycie-okien-na-wysokosci.html', '/o-firmie.html',
+];
+assert(representatives.every(path => paths.includes(path)));
+const server = createServer(async (req, res) => {
+  try {
+    let path = resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
+    if (path !== root && !path.startsWith(root + sep)) throw new Error('Outside site root');
+    if ((await stat(path)).isDirectory()) path = resolve(path, 'index.html');
+    res.setHeader('Content-Type', resources[extname(path)] ?? 'application/octet-stream');
+    res.end(await readFile(path));
+  } catch {
+    res.writeHead(404).end();
+  }
+});
+await new Promise(ready => server.listen(0, '127.0.0.1', ready));
+const site = 'http://127.0.0.1:' + server.address().port;
+const records = { optionalAttempted: [], unexpected: [], optionalCompleted: [], fontAttemptsBlocked: 0, mockedWorkers: {} };
+const screenshots = [];
+const visits = { cleanAndReject: 0, noJavaScript: 0, representativeStates: 0 };
+
+function isTracking(url) {
+  return url.hostname !== 'fonts.googleapis.com' && tracker.test(url.hostname);
+}
+
+async function setup(browser, width, { skipMedia = false, ...options } = {}) {
+  const context = await browser.newContext({
+    viewport: { width, height: width === 390 ? 844 : 960 },
+    serviceWorkers: 'block', ...options,
+  });
+  const errors = [];
+  let workerStatus = 200;
+  await context.route('**/*', async route => {
+    const req = route.request();
+    const url = new URL(req.url());
+    if (url.origin === site && req.method() === 'GET') {
+      if (skipMedia && ['image', 'media'].includes(req.resourceType())) return route.abort();
+      return route.continue();
+    }
+    if (url.hostname === worker && req.method() === 'POST' && ['/lead', '/chat'].includes(url.pathname)) {
+      records.mockedWorkers[url.pathname] = (records.mockedWorkers[url.pathname] ?? 0) + 1;
+      const body = req.postData() ?? '';
+      if (url.pathname === '/lead') assert(body.includes('privacy-fixture-lead'));
+      else assert(body.includes('privacy-fixture-chat'));
+      return route.fulfill({
+        status: workerStatus, headers: { 'Access-Control-Allow-Origin': site },
+        json: { reply: 'Odpowiedź testowa z atrapy' },
+      });
+    }
+    if (isTracking(url)) records.optionalAttempted.push(url.hostname + url.pathname);
+    else if (['fonts.googleapis.com', 'fonts.gstatic.com'].includes(url.hostname)) records.fontAttemptsBlocked++;
+    else records.unexpected.push(req.method() + ' ' + url.origin + url.pathname);
+    return route.abort();
+  });
+  context.on('response', response => {
+    if (isTracking(new URL(response.url()))) records.optionalCompleted.push(response.url());
+  });
+  context.on('page', child => child.on('pageerror', error => errors.push(error.message)));
+  return { context, errors, setFailure: () => { workerStatus = 500; } };
+}
+
+async function visit(page, path) {
+  const response = await page.goto(site + path, { waitUntil: 'domcontentloaded' });
+  assert.equal(response.status(), 200, path);
+}
+
+async function assertState(page, { analytics = false, marketing = false, stored = true } = {}) {
+  const state = await page.evaluate(key => ({
+    cookies: document.cookie, local: localStorage.getItem(key),
+    mode: window.brucleanConsent?.getConsentMode(),
+    registry: window.brucleanConsent?.integrations,
+    dormant: !window.gtag && !window.fbq && !window.dataLayer && !window.google_tag_manager,
+    modules: document.querySelectorAll('script[src="/js/consent.js"]').length,
+    panels: document.querySelectorAll('.privacy-banner').length,
+    iframes: document.querySelectorAll('iframe').length,
+  }), key);
+  assert.deepEqual(state.mode, { ...deny, analytics_storage: analytics ? 'granted' : 'denied' });
+  assert.deepEqual(state.registry, { gtm: false, ga4: false, googleTag: false, googleAds: false, metaPixel: false });
+  assert(state.dormant && state.modules === 1 && state.panels === 1 && state.iframes === 0);
+  assert(!/(?:^|;\s*)(?:_ga|_gcl_[^=]+|_fbp|_fbc)=/.test(state.cookies));
+  if (stored) {
+    const value = JSON.parse(state.local);
+    assert(value?.version === 1 && value.analytics === analytics && value.marketing === marketing);
+    assert(new Date(value.updatedAt).toISOString() === value.updatedAt);
+  } else assert.equal(state.local, null);
+}
+
+const banner = page => page.locator('.privacy-banner');
+const dialog = page => page.locator('.privacy-dialog');
+const footer = page => page.locator('footer [data-cookie-settings]');
+const choose = (parent, name) => parent.getByRole('button', { name, exact: true }).click();
+const reject = parent => choose(parent, 'Odrzuć opcjonalne');
+const accept = parent => choose(parent, 'Zaakceptuj wszystkie');
+
+async function settings(page) {
+  await choose(footer(page).locator('..'), 'Ustawienia cookies');
+  await dialog(page).waitFor({ state: 'visible' });
+}
+
+async function save(page, analytics, marketing) {
+  await settings(page);
+  await dialog(page).getByRole('checkbox', { name: 'Analityczne' }).setChecked(analytics);
+  await dialog(page).getByRole('checkbox', { name: 'Marketingowe' }).setChecked(marketing);
+  await choose(dialog(page), 'Zapisz ustawienia');
+  await assertState(page, { analytics, marketing });
+}
+
+async function noOverflow(page) {
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), page.url());
+}
+
+async function screen(page, name) {
+  const path = resolve(evidence, name + '.png');
+  await page.screenshot({ path, animations: 'disabled' });
+  screenshots.push(name + '.png');
+}
+
+const browser = await chromium.launch({
+  executablePath: process.env.CONSENT_CHROMIUM || undefined,
+  args: ['--disable-background-networking'],
+});
+
+try {
+  await mkdir(evidence, { recursive: true });
+  for (const width of [390, 1440]) {
+    // Independent contexts prevent another tab's rejection affecting the clean state.
+    let cursor = 0;
+    await Promise.all(Array.from({ length: 4 }, async () => {
+      while (cursor < paths.length) {
+        const path = paths[cursor++];
+        const { context, errors } = await setup(browser, width, { skipMedia: true });
+        const page = await context.newPage();
+        await visit(page, path);
+        await banner(page).waitFor({ state: 'visible' });
+        await assertState(page, { stored: false });
+        assert(await footer(page).isVisible());
+        await reject(banner(page));
+        await assertState(page);
+        await noOverflow(page);
+        assert.deepEqual(errors, []);
+        visits.cleanAndReject++;
+        await context.close();
+      }
+    }));
+
+    console.log(width + 'px clean/rejection sweep complete');
+    const jsOff = await setup(browser, width, { javaScriptEnabled: false, skipMedia: true });
+    const staticPage = await jsOff.context.newPage();
+    for (const path of paths) {
+      await visit(staticPage, path);
+      assert(await staticPage.locator('h1').first().isVisible());
+      assert.equal(await staticPage.locator('.privacy-banner, iframe').count(), 0);
+      visits.noJavaScript++;
+    }
+    await jsOff.context.close();
+    console.log(width + 'px no-JavaScript sweep complete');
+
+    const cases = await setup(browser, width);
+    const page = await cases.context.newPage();
+    // Idle beyond the obsolete fallback delay. User activity must not store a preference.
+    await visit(page, '/?consent=accept&gclid=synthetic-fixture');
+    await banner(page).waitFor({ state: 'visible' });
+    await page.waitForTimeout(3800);
+    await page.mouse.wheel(0, 500);
+    await page.mouse.move(10, 10);
+    await page.keyboard.press('Tab');
+    await page.mouse.click(10, 10);
+    await assertState(page, { stored: false });
+    const module = await page.addScriptTag({ url: site + '/js/consent.js' });
+    await module.evaluate(element => element.remove());
+    await assertState(page, { stored: false });
+    await choose(banner(page), 'Zamknij bez zapisu');
+    await assertState(page, { stored: false });
+    await page.reload();
+    await banner(page).waitFor({ state: 'visible' });
+    await screen(page, 'banner-' + width);
+    await reject(banner(page));
+    await page.reload();
+    await assertState(page);
+    assert(!await banner(page).isVisible());
+    await save(page, true, false);
+    await save(page, false, true);
+    await settings(page);
+    await accept(dialog(page));
+    await page.reload();
+    await assertState(page, { analytics: true, marketing: true });
+
+    for (const path of representatives) {
+      await visit(page, path);
+      await assertState(page, { analytics: true, marketing: true });
+      await settings(page);
+      await accept(dialog(page));
+      await assertState(page, { analytics: true, marketing: true });
+      await noOverflow(page);
+      visits.representativeStates++;
+    }
+    await settings(page);
+    await screen(page, 'settings-' + width);
+    await page.keyboard.press('Escape');
+    assert(await footer(page).evaluate(el => el === document.activeElement));
+    await save(page, true, false);
+    const other = await cases.context.newPage();
+    await visit(other, '/blog/');
+    await assertState(other, { analytics: true });
+    await cases.context.addCookies([
+      { url: site, name: '_ga', value: 'synthetic' },
+      { url: site, name: 'essential-fixture', value: 'retained' },
+    ]);
+    await page.evaluate(() => sessionStorage.setItem('form-fixture', 'retained'));
+    await settings(page);
+    await reject(dialog(page));
+    await other.waitForFunction(() => window.brucleanConsent?.getConsentMode().analytics_storage === 'denied');
+    await assertState(other);
+    await assertState(page);
+    assert.deepEqual((await cases.context.cookies()).map(c => c.name), ['essential-fixture']);
+    assert.equal(await page.evaluate(() => sessionStorage.getItem('form-fixture')), 'retained');
+    assert.deepEqual(cases.errors, []);
+    await cases.context.close();
+
+    for (const raw of ['{corrupt', JSON.stringify({
+      version: 1, analytics: true, marketing: true,
+      updatedAt: new Date(Date.now() - 181 * 86400000).toISOString(),
+    }), 'legacy']) {
+      const fixture = await setup(browser, width);
+      const page = await fixture.context.newPage();
+      await page.addInitScript(({ key, legacyKey, raw }) => {
+        if (raw === 'legacy') localStorage.setItem(legacyKey, 'accepted');
+        else localStorage.setItem(key, raw);
+      }, { key, legacyKey, raw });
+      await visit(page, '/');
+      await banner(page).waitFor({ state: 'visible' });
+      assert.deepEqual(await page.evaluate(() => window.brucleanConsent.getConsentMode()), deny);
+      assert.equal(await page.evaluate(key => localStorage.getItem(key), legacyKey), null);
+      await fixture.context.close();
+    }
+
+    const noStorage = await setup(browser, width);
+    const restricted = await noStorage.context.newPage();
+    await restricted.addInitScript(() => {
+      Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Denied', 'SecurityError'); } });
+    });
+    await visit(restricted, '/');
+    await banner(restricted).waitFor({ state: 'visible' });
+    await accept(banner(restricted));
+    assert.equal(await restricted.evaluate(() => window.brucleanConsent.getConsentMode().analytics_storage), 'granted');
+    await restricted.reload();
+    await banner(restricted).waitFor({ state: 'visible' });
+    assert.deepEqual(await restricted.evaluate(() => window.brucleanConsent.getConsentMode()), deny);
+    assert.deepEqual(noStorage.errors, []);
+    await noStorage.context.close();
+
+    const leads = await setup(browser, width);
+    const form = await leads.context.newPage();
+    await visit(form, '/');
+    for (const [selector, value] of [['#name', 'Privacy Fixture'], ['#phone', '000000000'],
+      ['#email', 'privacy-fixture@example.invalid'], ['#message', 'privacy-fixture-lead']]) {
+      await form.locator(selector).fill(value);
+    }
+    await form.locator('#contact-form button[type=submit]').click();
+    await form.locator('#form-success').waitFor({ state: 'visible' });
+    assert.equal(await form.locator('#name').inputValue(), '');
+    leads.setFailure();
+    await form.locator('#name').fill('Privacy Fixture');
+    await form.locator('#phone').fill('000000000');
+    await form.locator('#message').fill('privacy-fixture-lead');
+    const handledAlert = form.waitForEvent('dialog').then(async alert => {
+      assert.match(alert.message(), /Nie udało się/);
+      await alert.dismiss();
+    });
+    await Promise.all([handledAlert, form.locator('#contact-form button[type=submit]').click()]);
+    await assertState(form, { stored: false });
+    assert.equal(await form.locator('#name').inputValue(), 'Privacy Fixture');
+    await leads.context.close();
+
+    const chat = await setup(browser, width);
+    const chatPage = await chat.context.newPage();
+    await visit(chatPage, '/');
+    await chatPage.locator('#bc-widget-btn').click();
+    await chatPage.locator('#bc-widget-input').fill('privacy-fixture-chat');
+    await chatPage.locator('#bc-widget-send').click();
+    await chatPage.getByText('Odpowiedź testowa z atrapy').waitFor({ state: 'visible' });
+    await assertState(chatPage, { stored: false });
+    await chat.context.close();
+
+    const keyboard = await setup(browser, width);
+    const kb = await keyboard.context.newPage();
+    await visit(kb, '/');
+    await footer(kb).focus();
+    await kb.keyboard.press('Enter');
+    const option = dialog(kb).getByRole('checkbox', { name: 'Analityczne' });
+    assert(await option.evaluate(el => el === document.activeElement && el.matches(':focus-visible')));
+    await kb.keyboard.press('Space');
+    assert(await option.isChecked());
+    await kb.keyboard.press('Escape');
+    assert(await footer(kb).evaluate(el => el === document.activeElement));
+    await assertState(kb, { stored: false });
+    await keyboard.context.close();
+  }
+  assert.equal(visits.cleanAndReject, 114);
+  assert.equal(visits.noJavaScript, 114);
+  assert.deepEqual(records.mockedWorkers, { '/lead': 4, '/chat': 2 });
+  assert.deepEqual(records.optionalAttempted, [], 'an intercepted tracking attempt is a regression');
+  assert.deepEqual(records.optionalCompleted, []);
+  assert.deepEqual(records.unexpected, []);
+  console.log('Consent verified:', JSON.stringify({ visits, ...records, screenshots }));
+} finally {
+  await writeFile(resolve(evidence, 'network-evidence.json'), JSON.stringify({ visits, ...records, screenshots }, null, 2) + '\n');
+  await browser.close();
+  await new Promise(done => server.close(done));
+}

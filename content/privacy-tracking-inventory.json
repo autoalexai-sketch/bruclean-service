@@ -1,0 +1,2493 @@
+{
+  "baseline": "16a56b281556345bf4910df99f6bc08901e50171",
+  "canonicalPages": 57,
+  "counts": {
+    "script": 40,
+    "metaFallback": 40,
+    "gtmFallback": 40
+  },
+  "integrationRegistry": {
+    "gtm": {
+      "id": "GTM-THM8WPJ3",
+      "enabled": false
+    },
+    "ga4": {
+      "id": "G-BNDQVY39R1",
+      "enabled": false
+    },
+    "googleTag": {
+      "id": "GT-PZ6DR22W",
+      "enabled": false
+    },
+    "googleAds": {
+      "id": "AW-18248577496",
+      "enabled": false
+    },
+    "metaPixel": {
+      "id": "1792681042143896",
+      "enabled": false
+    }
+  },
+  "evidence": {
+    "directSource": "GTM and Meta Pixel on tracked pages. GA4, Google Tag and Ads IDs were listed by the prior audit as downstream integrations, not as first-party scripts.",
+    "production": "All 57 HTML responses match baseline. Controlled browser revalidation of the homepage intercepted Google and Meta loaders while untouched and after rejection, and both noscript fallbacks with JavaScript off. Container scripts were blocked; downstream tag settings were not independently observed in this run.",
+    "storage": "Legacy choice on the homepage did not control tags. The candidate removes that key and known first-party optional cookie names. External tag cookies, data retention and user-provided data detection need review with account access.",
+    "attribution": "No first-party attribution capture found in the baseline canonical HTML. Dynamic GTM and destination settings are unverified. Query strings never set consent.",
+    "essential": "Cloudflare Workers /lead and /chat on explicit submission. Phone, email and maps/social links are navigation. Google Fonts connections are retained as presentation resources."
+  },
+  "pages": [
+    {
+      "url": "https://brucleanservice.pl/",
+      "file": "index.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          426
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          420
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          66,
+          67
+        ],
+        "storage": [
+          1416,
+          1419,
+          1424,
+          1439,
+          1440
+        ],
+        "privacyText": [
+          1180,
+          1275,
+          1303,
+          1309,
+          1311,
+          1315,
+          1429,
+          1435,
+          1441
+        ],
+        "workers": [
+          918,
+          1540
+        ],
+        "thirdPartyResources": [
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          426
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 418,
+        "gtmFallback": 425
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/jak-pracujemy.html",
+      "file": "jak-pracujemy.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          132
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          126
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          593
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          132
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 124,
+        "gtmFallback": 131
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/o-firmie.html",
+      "file": "o-firmie.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          104
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          98
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "workers": [
+          586
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          104
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 96,
+        "gtmFallback": 103
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/",
+      "file": "blog/index.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          95
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          89
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          75,
+          76
+        ],
+        "workers": [
+          366
+        ],
+        "thirdPartyResources": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          95
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 87,
+        "gtmFallback": 94
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-elewacji-jak-czesto.html",
+      "file": "blog/mycie-elewacji-jak-czesto.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          281
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "file": "blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          288
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html",
+      "file": "blog/czyszczenie-rynien-jesienia.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          278
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/ile-kosztuje-mycie-elewacji.html",
+      "file": "blog/ile-kosztuje-mycie-elewacji.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          270
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachu-z-mchu.html",
+      "file": "blog/mycie-dachu-z-mchu.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          275
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/prace-wysokosciowe-koszt.html",
+      "file": "blog/prace-wysokosciowe-koszt.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          124
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          118
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          275
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          124
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 116,
+        "gtmFallback": 123
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+      "file": "blog/mycie-elewacji-krakow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          315
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachow-krakow.html",
+      "file": "blog/mycie-dachow-krakow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          312
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/impregnacja-kostki-brukowej.html",
+      "file": "blog/impregnacja-kostki-brukowej.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          313
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/czyszczenie-hal-przemyslowych.html",
+      "file": "blog/czyszczenie-hal-przemyslowych.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          314
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html",
+      "file": "blog/mycie-okien-na-wysokosci-krakow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          312
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/malowanie-dachu-cena.html",
+      "file": "blog/malowanie-dachu-cena.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          309
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/plamy-z-oleju-na-kostce-brukowej.html",
+      "file": "blog/plamy-z-oleju-na-kostce-brukowej.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          330
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachu-bez-rusztowan.html",
+      "file": "blog/mycie-dachu-bez-rusztowan.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "privacyText": [
+          175,
+          217
+        ],
+        "workers": [
+          342
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/uslugi-wysokosciowe-krakow.html",
+      "file": "blog/uslugi-wysokosciowe-krakow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          140
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          134
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          311
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          140
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 132,
+        "gtmFallback": 139
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "file": "uslugi/mycie-dachow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          144
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          138
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          720
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          144
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 136,
+        "gtmFallback": 143
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "file": "uslugi/mycie-elewacji.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          144
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          138
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          721
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          144
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 136,
+        "gtmFallback": 143
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "file": "uslugi/mycie-kostki-brukowej.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          144
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          138
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "privacyText": [
+          446
+        ],
+        "workers": [
+          719
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          144
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 136,
+        "gtmFallback": 143
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "file": "uslugi/prace-wysokosciowe.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          144
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          138
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          646
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          144
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 136,
+        "gtmFallback": 143
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "file": "uslugi/czyszczenie-rynien.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          144
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          138
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          691
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          144
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 136,
+        "gtmFallback": 143
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "file": "uslugi/czyszczenie-przemyslowe.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          136
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          130
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          673
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          136
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 128,
+        "gtmFallback": 135
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html",
+      "file": "uslugi/malowanie-impregnacja.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          136
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          130
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          665
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          136
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 128,
+        "gtmFallback": 135
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html",
+      "file": "uslugi/sprzatanie-pomieszczen.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          136
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          130
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          651
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          136
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 128,
+        "gtmFallback": 135
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-wieliczka.html",
+      "file": "lokalizacje/mycie-elewacji-wieliczka.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "workers": [
+          683
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-dachow-wieliczka.html",
+      "file": "lokalizacje/mycie-dachow-wieliczka.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "workers": [
+          686
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "file": "lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "privacyText": [
+          427
+        ],
+        "workers": [
+          683
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-skawina.html",
+      "file": "lokalizacje/mycie-elewacji-skawina.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "workers": [
+          683
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-dachow-skawina.html",
+      "file": "lokalizacje/mycie-dachow-skawina.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "workers": [
+          686
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "file": "lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          138
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          132
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          58,
+          59
+        ],
+        "privacyText": [
+          427
+        ],
+        "workers": [
+          683
+        ],
+        "thirdPartyResources": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          138
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 130,
+        "gtmFallback": 137
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "file": "uslugi/montaz-plotkow-sniegowych.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          159
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          153
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          704
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          159
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 151,
+        "gtmFallback": 158
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "file": "uslugi/odsniezanie-dachow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          169
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          163
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          712
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          169
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 161,
+        "gtmFallback": 168
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "file": "uslugi/mycie-okien.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          159
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          153
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          57,
+          58
+        ],
+        "workers": [
+          622
+        ],
+        "thirdPartyResources": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          159
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 151,
+        "gtmFallback": 158
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html",
+      "file": "blog/plotki-sniegowe-na-dachu.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          139
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          133
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          55,
+          56
+        ],
+        "workers": [
+          300
+        ],
+        "thirdPartyResources": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          139
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 131,
+        "gtmFallback": 138
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/",
+      "file": "realizacje/index.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "file": "realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-podjazdu-przy-domu.html",
+      "file": "realizacje/mycie-podjazdu-przy-domu.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "file": "realizacje/czyszczenie-tarasu-z-plyt.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-domu.html",
+      "file": "realizacje/mycie-elewacji-domu.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "file": "realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "file": "realizacje/czyszczenie-rynien-pod-siatka.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "file": "realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-sciezki-i-podestu.html",
+      "file": "realizacje/mycie-sciezki-i-podestu.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "file": "realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "file": "realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "file": "realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html",
+      "file": "realizacje/mycie-okien-na-wysokosci.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/",
+      "file": "dla-biznesu/index.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "file": "dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "file": "dla-biznesu/zarzadcy-nieruchomosci.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "file": "dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "baselineIdentifiers": {},
+      "baselineLocations": {
+        "thirdPartyResources": [
+          18
+        ]
+      },
+      "baselineMarkupStartLines": {},
+      "baselineLoading": "no optional loader found",
+      "remediation": "shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "file": "uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          76
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          70
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          53,
+          54
+        ],
+        "workers": [
+          403
+        ],
+        "thirdPartyResources": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          76
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 68,
+        "gtmFallback": 75
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html",
+      "file": "uslugi/naprawa-uszczelnianie-dachow.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          76
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          70
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          53,
+          54
+        ],
+        "workers": [
+          403
+        ],
+        "thirdPartyResources": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          76
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 68,
+        "gtmFallback": 75
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/naprawa-elewacji.html",
+      "file": "uslugi/naprawa-elewacji.html",
+      "baselineIdentifiers": {
+        "gtm": "GTM-THM8WPJ3",
+        "metaPixel": "1792681042143896"
+      },
+      "baselineLocations": {
+        "gtm": [
+          14,
+          15,
+          16,
+          76
+        ],
+        "metaPixel": [
+          18,
+          20,
+          24,
+          25,
+          26,
+          70
+        ],
+        "interactionOrTimer": [
+          10,
+          27,
+          28,
+          31,
+          32
+        ],
+        "resourceHints": [
+          53,
+          54
+        ],
+        "workers": [
+          403
+        ],
+        "thirdPartyResources": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          76
+        ]
+      },
+      "baselineMarkupStartLines": {
+        "script": 4,
+        "metaFallback": 68,
+        "gtmFallback": 75
+      },
+      "baselineLoading": "first scroll, mousemove, keydown, touchstart, click or 3500 ms; noscript bypasses",
+      "remediation": "removed optional loaders and noscript; shared local preferences only"
+    }
+  ]
+}

@@ -1,38 +1,6 @@
 <!DOCTYPE html>
 <html lang="pl-PL" class="scroll-smooth">
 <head>
-    <!-- Google Tag Manager + Meta Pixel: deferred load (perf optimization) -->
-    <!-- Loads on first user interaction (scroll/click/touch/key) or after 3.5s fallback, whichever first -->
-    <!-- Reduces main-thread blocking time (TBT) on initial page load; noscript fallbacks below remain unaffected -->
-    <script>
-    (function(){
-    var loaded=false;
-    function loadTrackers(){
-    if(loaded)return;loaded=true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-THM8WPJ3');
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1792681042143896');
-    fbq('track', 'PageView');
-    events.forEach(function(evt){window.removeEventListener(evt,loadTrackers,{passive:true});});
-    clearTimeout(fallbackTimer);
-    }
-    var events=['scroll','mousemove','keydown','touchstart','click'];
-    events.forEach(function(evt){window.addEventListener(evt,loadTrackers,{passive:true,once:true});});
-    var fallbackTimer=setTimeout(loadTrackers,3500);
-    })();
-    </script>
-    <!-- End deferred Google Tag Manager + Meta Pixel -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="mMrV4eo-Yz5yXwELUqoPSba2pDmYH_-XyKPqtf2NmvA" />
@@ -415,17 +383,10 @@
         ]
     }
     </script>
-<!-- Meta Pixel Code (noscript fallback; script now loaded via deferred loader above) -->
-<noscript><img height="1" width="1" style="display:none" alt=""
-src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <link rel="stylesheet" href="/css/consent.css">
+    <script defer src="/js/consent.js"></script>
 </head>
 <body class="bg-white text-brand-dark antialiased overflow-x-hidden">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THM8WPJ3"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
 
     <!-- ШАПКА / НАВИГАЦИЯ -->
     <header class="sticky top-0 z-50 bg-white/95 border-b border-gray-200/70 shadow-sm">
@@ -1178,11 +1139,11 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
                 <p>&copy; 2026 BruClean Service. Wszystkie prawa zastrzeżone.</p>
                 <div class="flex items-center gap-6">
                     <button onclick="togglePrivacyPolicy()" class="hover:text-white transition-colors">Polityka prywatności</button>
-                    <button onclick="toggleCookieConsent()" class="hover:text-white transition-colors">Zgody cookies</button>
                 </div>
             </div>
         </div>
         <p class="px-4 pb-4 text-center text-sm"><a class="font-bold" href="/dla-biznesu/">Dla biznesu</a></p>
+        <button type="button" data-cookie-settings hidden>Ustawienia cookies</button>
     </footer>
 
     <script>
@@ -1271,30 +1232,6 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
         <i class="fa-brands fa-whatsapp text-3xl"></i>
     </a>
 
-    <!-- КУКИ БАННЕР -->
-    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-100 shadow-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 transform translate-y-0 transition-transform duration-300">
-        <div class="space-y-2 max-w-4xl text-left">
-            <h4 class="text-base font-bold text-brand-dark flex items-center gap-2">
-                <i class="fa-solid fa-cookie-bite text-brand-orange text-lg"></i>
-                Cenimy prywatność użytkowników
-            </h4>
-            <p class="text-sm text-brand-gray leading-relaxed">
-                Używamy plików cookie, aby poprawić jakość przeglądania, wyświetlać reklamy lub treści dostosowane do indywidualnych potrzeb użytkowników oraz analizować ruch na stronie. Kliknięcie przycisku „Akceptuj wszystko" oznacza zgodę na wykorzystywanie przez nas plików cookie.
-            </p>
-        </div>
-        <div class="flex flex-wrap items-center gap-4 w-full md:w-auto shrink-0 justify-end">
-            <button onclick="toggleCookieConsent()" class="px-5 py-2.5 rounded-xl border border-gray-200 text-brand-gray text-xs font-bold hover:bg-gray-50 transition-colors w-full sm:w-auto">
-                Dostosuj preferencje
-            </button>
-            <button onclick="rejectAllCookies()" class="px-5 py-2.5 rounded-xl bg-brand-dark text-white text-xs font-bold hover:bg-brand-dark/90 transition-colors w-full sm:w-auto">
-                Odrzuć wszystkie
-            </button>
-            <button onclick="acceptAllCookies()" class="px-5 py-2.5 rounded-xl bg-brand-orange text-white text-xs font-bold hover:bg-brand-orange/90 transition-colors w-full sm:w-auto shadow-md">
-                Akceptuj wszystko
-            </button>
-        </div>
-    </div>
-
     <!-- МОДАЛЬНОЕ ОКНО: ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ -->
     <div id="privacy-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6">
         <div class="absolute inset-0 bg-brand-dark/80 backdrop-blur-sm" onclick="togglePrivacyPolicy()"></div>
@@ -1308,7 +1245,8 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
             <div class="p-6 overflow-y-auto space-y-6 text-brand-gray text-sm leading-relaxed">
                 <p><strong>1. Informacje ogólne</strong><br>Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych przekazanych przez Użytkowników w związku z korzystaniem przez nich z usług BruClean Service.</p>
                 <p><strong>2. Administrator Danych</strong><br>Administratorem Danych Osobowych jest BruClean Service Sp. z o.o. (NIP: 5273220571), z bazą operacyjną w Krakowie, działający na terenie województwa małopolskiego.</p>
-                <p><strong>3. Cel i podstawa prawna przetwarzania danych</strong><br>Dane osobowe (takie jak imię i nazwisko, numer telefonu, adres e-mail) przekazywane w formularzu kontaktowym są przetwarzane wyłącznie w celu obsługi zapytań, przygotowania darmowej wyceny oraz realizacji zamówionych usług (np. prace wysokościowe, czyszczenie i renowacje) — na podstawie art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy / wykonanie umowy) oraz lit. f RODO (prawnie uzasadniony interes administratora w postaci udzielenia odpowiedzi na zapytanie). Przetwarzamy również anonimowe dane analityczne w celu poprawy działania strony internetowej (pliki cookies) na podstawie zgody użytkownika (art. 6 ust. 1 lit. a RODO).</p>
+                <p><strong>3. Cel i podstawa prawna przetwarzania danych</strong><br>Dane osobowe (takie jak imię i nazwisko, numer telefonu, adres e-mail) przekazywane w formularzu kontaktowym są przetwarzane wyłącznie w celu obsługi zapytań, przygotowania darmowej wyceny oraz realizacji zamówionych usług (np. prace wysokościowe, czyszczenie i renowacje) — na podstawie art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy / wykonanie umowy) oraz lit. f RODO (prawnie uzasadniony interes administratora w postaci udzielenia odpowiedzi na zapytanie).</p>
+                <p><strong>Technologie strony i ustawienia cookies</strong><br>Strona korzysta z GitHub Pages (hosting) oraz Cloudflare Workers (obsługa formularza i czatu). Formularz i czat wysyłają dane do obsługi zapytania po użyciu odpowiedniego przycisku. Kroje pisma są pobierane z Google Fonts na stronach, które ich używają. Ustawienia prywatności przechowujemy lokalnie w przeglądarce do 180 dni. Możesz je zmienić lub wycofać w dowolnej chwili przyciskiem „Ustawienia cookies” w stopce. Analityka i marketing są obecnie wyłączone, również po zapisaniu zgody. Strona może usunąć znane opcjonalne pliki cookie dostępne na jej domenie. Pliki innych domen i pliki niedostępne dla skryptów możesz usunąć w ustawieniach przeglądarki.</p>
                 <p><strong>4. Okres przechowywania danych</strong><br>Dane z formularza kontaktowego przechowujemy przez czas niezbędny do obsługi zapytania i realizacji usługi, a w przypadku zawarcia umowy — przez okres wymagany przepisami prawa podatkowego i rachunkowego (standardowo 5 lat licząc od końca roku, w którym wystawiono dokument rozliczeniowy).</p>
                 <p><strong>5. Udostępnianie danych</strong><br>Zgromadzone dane podlegają udostępnieniu podmiotom zewnętrznym wyłącznie w granicach prawnie dozwolonych (np. niezbędna obsługa księgowa czy infrastruktura IT/hosting). BruClean Service gwarantuje, że nie sprzedaje danych osobowych żadnym stronom trzecim ani nie wykorzystuje ich do rozsyłania spamu.</p>
                 <p><strong>6. Bezpieczeństwo danych</strong><br>Dokładamy wszelkich starań, aby chronić przekazane nam dane osobowe przed nieuprawnionym dostępem, utratą czy zniszczeniem. Stosujemy odpowiednie środki techniczne i organizacyjne zapewniające bezpieczeństwo.</p>
@@ -1411,35 +1349,6 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
             }).catch(() => {
                 alert('Nie udało się wysłać wiadomości. Zadzwoń do nas: +48 797 584 863');
             });
-        }
-
-        const COOKIE_CONSENT_KEY = 'bruclean_cookie_consent';
-
-        function acceptAllCookies() {
-            localStorage.setItem(COOKIE_CONSENT_KEY, 'accepted');
-            closeCookieBanner();
-        }
-
-        function rejectAllCookies() {
-            localStorage.setItem(COOKIE_CONSENT_KEY, 'rejected');
-            closeCookieBanner();
-        }
-
-        function closeCookieBanner() {
-            const banner = document.getElementById('cookie-banner');
-            banner.classList.add('translate-y-full');
-            setTimeout(() => banner.classList.add('hidden'), 300);
-        }
-
-        function toggleCookieConsent() {
-            const banner = document.getElementById('cookie-banner');
-            banner.classList.remove('hidden', 'translate-y-full');
-        }
-
-        // Nie pokazuj banera ponownie, jeśli użytkownik już podjął decyzję (zapisane w localStorage)
-        if (localStorage.getItem(COOKIE_CONSENT_KEY)) {
-            const banner = document.getElementById('cookie-banner');
-            banner.classList.add('hidden', 'translate-y-full');
         }
 
         function togglePrivacyPolicy() {

@@ -62,7 +62,9 @@ function inspect(pages, reviewMode) {
       for (const target of [attrs.href, attrs.src]) {
         if (target) links.push([path, new URL(target, origin + path)]);
       }
-      if (node.tagName === 'script') {
+      if (node.tagName === 'script' && attrs.src === '/js/consent.js') {
+        assert(Object.hasOwn(attrs, 'defer'));
+      } else if (node.tagName === 'script') {
         assert.equal(attrs.type, 'application/ld+json');
         graph.push(...JSON.parse(node.childNodes[0].value)['@graph']);
       }

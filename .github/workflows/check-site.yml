@@ -34,3 +34,16 @@ jobs:
           cmp css/tailwind.min.css .build/pages/css/tailwind.min.css
           cd .build/pages
           node ../../tooling/check-site.mjs
+      - name: Install Chromium for consent tests
+        run: npx playwright install --with-deps chromium
+      - name: Verify consent on the generated site in Chromium
+        env:
+          CONSENT_SITE_ROOT: .build/pages
+        run: npm run check:consent
+      - name: Upload consent test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: consent-browser-evidence
+          path: .build/consent-evidence
+          if-no-files-found: warn
