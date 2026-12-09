@@ -75,7 +75,7 @@ body:has(#bc-widget-window.open) .privacy-banner {
 
 footer > [data-cookie-settings]:not([hidden]) {
   display: block;
-  margin: 0 auto;
+  margin: .5rem auto 0;
   padding: .5rem .75rem;
   min-height: 2.75rem;
 }

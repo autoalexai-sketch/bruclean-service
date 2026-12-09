@@ -38,3 +38,5 @@ Początkowy wariant banera w układzie strony powodował przesunięcie treści. 
 | Mycie dachów, desktop | 100 → 81 | 94 → 89 | 743 → 1056 | 0 → 0 | 0 → 297 |
 
 Lokalny transfer JavaScript wzrósł z 0 do 8020 B w pomiarze, a lokalny transfer CSS wzrósł o 2296–2459 B. W bieżących plikach moduł ma 7826 B, a arkusz 2272 B przed kompresją. Porównanie pomiarów laboratoryjnych nie ustala wpływu na rzeczywiste Core Web Vitals. Rozbieżność TBT na stronie usługi i kolejne próbki odnotowano także w [PR #67](https://github.com/autoalexai-sketch/bruclean-service/pull/67).
+
+Powtórne serie na stronie usługi dały medianę Performance 66 → 66 na mobile oraz 100 → 100 na desktopie. Mediany TBT wynosiły odpowiednio 1267 → 1311 ms i 0 → 63 ms. Dodatkowy test dostępności wskazał, że przycisk w stopce był zbyt blisko istniejącego linku „Dla biznesu”. Zwiększono odstęp przy przycisku ustawień bez zmiany linku.
