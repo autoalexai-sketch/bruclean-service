@@ -1,38 +1,6 @@
 <!DOCTYPE html>
 <html lang="pl-PL">
 <head>
-    <!-- Google Tag Manager + Meta Pixel: deferred load (perf optimization) -->
-    <!-- Loads on first user interaction (scroll/click/touch/key) or after 3.5s fallback, whichever first -->
-    <!-- Reduces main-thread blocking time (TBT) on initial page load; noscript fallbacks below remain unaffected -->
-    <script>
-    (function(){
-    var loaded=false;
-    function loadTrackers(){
-    if(loaded)return;loaded=true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-THM8WPJ3');
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1792681042143896');
-    fbq('track', 'PageView');
-    events.forEach(function(evt){window.removeEventListener(evt,loadTrackers,{passive:true});});
-    clearTimeout(fallbackTimer);
-    }
-    var events=['scroll','mousemove','keydown','touchstart','click'];
-    events.forEach(function(evt){window.addEventListener(evt,loadTrackers,{passive:true,once:true});});
-    var fallbackTimer=setTimeout(loadTrackers,3500);
-    })();
-    </script>
-    <!-- End deferred Google Tag Manager + Meta Pixel -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Malowanie i impregnacja Kraków | BruClean Service</title>
@@ -125,17 +93,10 @@
         ]
     }
     </script>
-<!-- Meta Pixel Code (noscript fallback; script now loaded via deferred loader above) -->
-<noscript><img height="1" width="1" style="display:none" alt=""
-src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <link rel="stylesheet" href="/css/consent.css">
+    <script defer src="/js/consent.js"></script>
 </head>
 <body class="bg-white text-brand-dark antialiased overflow-x-hidden">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THM8WPJ3"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
 
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -551,6 +512,7 @@ src="https://www.facebook.com/tr?id=1792681042143896&ev=PageView&noscript=1"
             <a href="../index.html" class="hover:text-white transition-colors">&larr; Wróć do strony głównej</a>
         </div>
         <p class="px-4 pb-4 text-center text-sm"><a class="font-bold" href="/dla-biznesu/">Dla biznesu</a></p>
+        <button type="button" data-cookie-settings hidden>Ustawienia cookies</button>
     </footer>
 
     <a href="https://wa.me/48797584863?text=Dzień%20dobry%2C%20chciałbym%20zapytać%20o%20wycenę%20usługi." target="_blank" rel="noopener" aria-label="Napisz do nas na WhatsApp" class="fixed bottom-24 right-5 sm:right-8 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-xl shadow-black/25 hover:scale-105 transition-transform">

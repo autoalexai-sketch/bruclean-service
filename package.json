@@ -11,11 +11,13 @@
     "build:realizacje": "node tooling/build-realizacje.mjs",
     "preview:realizacje": "node tooling/build-realizacje.mjs --review",
     "check:realizacje": "node tooling/check-realizacje.mjs",
-    "serve:realizacje": "node tooling/serve-realizacje.mjs"
+    "serve:realizacje": "node tooling/serve-realizacje.mjs",
+    "check:consent": "node tooling/check-consent-browser.mjs"
   },
   "devDependencies": {
     "@xmldom/xmldom": "0.9.12",
     "parse5": "7.3.0",
+    "playwright": "1.62.1",
     "postcss": "8.5.34",
     "tailwind-home": "npm:tailwindcss@3.4.17",
     "tailwind-pages": "npm:tailwindcss@3.4.19"

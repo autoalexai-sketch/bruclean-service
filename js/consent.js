@@ -1,0 +1,194 @@
+(() => {
+  'use strict';
+
+  const settings = document.querySelector('[data-cookie-settings]');
+  if (!settings || settings.dataset.initialized) return;
+  settings.dataset.initialized = 'true';
+
+  const key = 'bruclean_consent_v1';
+  const lifetime = 180 * 24 * 60 * 60 * 1000;
+  // Activation needs a reviewed code change. This registry has no loader.
+  const integrations = Object.freeze({ gtm: false, ga4: false, googleTag: false, googleAds: false, metaPixel: false });
+
+  function validPreference(value) {
+    if (value?.version !== 1 || typeof value.analytics !== 'boolean' ||
+        typeof value.marketing !== 'boolean' || typeof value.updatedAt !== 'string') return false;
+    const timestamp = new Date(value.updatedAt);
+    const age = Date.now() - timestamp.getTime();
+    return age >= 0 && age < lifetime && timestamp.toISOString() === value.updatedAt;
+  }
+
+  function readPreference() {
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw === null) return null;
+      let value;
+      try {
+        value = JSON.parse(raw);
+      } catch {
+        // A corrupt value is handled like an expired one.
+      }
+      if (validPreference(value)) return value;
+      localStorage.removeItem(key);
+    } catch {
+      // Unavailable storage is treated like a new visit.
+    }
+    return null;
+  }
+
+  let preference = readPreference();
+  function consentMode() {
+    return Object.freeze({
+      analytics_storage: validPreference(preference) && preference.analytics ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+    });
+  }
+
+  // This is a local snapshot for future Basic Consent Mode wiring. No dataLayer or network traffic.
+  Object.defineProperty(window, 'brucleanConsent', {
+    value: Object.freeze({ integrations, getConsentMode: consentMode }),
+  });
+
+  function clearLegacyTracking() {
+    for (const storageName of ['localStorage', 'sessionStorage']) {
+      try {
+        window[storageName].removeItem('bruclean_cookie_consent');
+      } catch {
+        // Browsing and the in-page controls remain available without storage.
+      }
+    }
+    const optionalCookie = /^(?:_ga(?:_[A-Z0-9]+)?|_gid|_gat(?:_[\w-]+)?|_gac_[\w-]+|_gcl_[\w-]+|_fbp|_fbc)$/i;
+    const paths = new Set(['/']);
+    let path = '';
+    for (const segment of location.pathname.split('/').filter(Boolean)) {
+      if (!/^[\w.-]+$/.test(segment)) break;
+      path += '/' + segment;
+      paths.add(path);
+      paths.add(path + '/');
+    }
+    try {
+      for (const entry of document.cookie.split(';')) {
+        const name = entry.split('=', 1)[0].trim();
+        if (!optionalCookie.test(name)) continue;
+        for (const path of paths) {
+          const expired = name + '=; Max-Age=0; Path=' + path;
+          document.cookie = expired;
+          if (location.hostname === 'brucleanservice.pl') {
+            document.cookie = expired + '; Domain=brucleanservice.pl';
+          }
+        }
+      }
+    } catch {
+      // Cookies restricted by the browser or HttpOnly remain outside this module's control.
+    }
+  }
+
+  const banner = document.createElement('section');
+  banner.className = 'privacy-banner';
+  banner.hidden = Boolean(preference);
+  banner.setAttribute('aria-labelledby', 'privacy-banner-title');
+  banner.innerHTML = `
+    <h2 id="privacy-banner-title">Ustawienia prywatności</h2>
+    <p>Niezbędne technologie umożliwiają działanie strony. Analityka i marketing są obecnie wyłączone. Preferencje możesz zmienić w dowolnym momencie w stopce.</p>
+    <div class="privacy-actions">
+      <button type="button" data-choice="all">Zaakceptuj wszystkie</button>
+      <button type="button" data-choice="none">Odrzuć opcjonalne</button>
+      <button type="button" data-choice="open">Ustawienia cookies</button>
+      <button type="button" data-choice="dismiss">Zamknij bez zapisu</button>
+    </div>`;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'privacy-dialog';
+  dialog.setAttribute('aria-labelledby', 'privacy-settings-title');
+  dialog.setAttribute('aria-describedby', 'privacy-settings-summary');
+  dialog.innerHTML = `
+    <h2 id="privacy-settings-title">Ustawienia prywatności</h2>
+    <p id="privacy-settings-summary">Zgoda dotyczy wybranych kategorii. Obecne integracje analityczne i marketingowe są wyłączone także po zapisaniu zgody.</p>
+    <fieldset>
+      <legend>Kategorie</legend>
+      <p><strong>Niezbędne</strong> — zawsze dostępne, w tym zapis preferencji, formularz i czat.</p>
+      <label><input type="checkbox" name="analytics"> Analityczne</label>
+      <p>Pomiar korzystania ze strony po sprawdzeniu i odrębnym uruchomieniu integracji.</p>
+      <label><input type="checkbox" name="marketing"> Marketingowe</label>
+      <p>Opcjonalny pomiar reklam po sprawdzeniu i odrębnym uruchomieniu integracji.</p>
+    </fieldset>
+    <p>Preferencje zapisujemy w tej przeglądarce na 180 dni. Jeśli zapis jest niedostępny, wybór obowiązuje na tej stronie do jej zamknięcia lub odświeżenia.</p>
+    <div class="privacy-actions">
+      <button type="button" data-choice="all">Zaakceptuj wszystkie</button>
+      <button type="button" data-choice="none">Odrzuć opcjonalne</button>
+      <button type="button" data-choice="save">Zapisz ustawienia</button>
+      <button type="button" data-choice="dismiss">Zamknij bez zapisu</button>
+    </div>`;
+
+  const main = document.querySelector('main') ?? document.body;
+  main.prepend(banner);
+  document.body.append(dialog);
+  settings.hidden = false;
+  const analytics = dialog.querySelector('[name="analytics"]');
+  const marketing = dialog.querySelector('[name="marketing"]');
+  function showPreferences() {
+    const current = validPreference(preference) ? preference : null;
+    analytics.checked = current?.analytics ?? false;
+    marketing.checked = current?.marketing ?? false;
+  }
+
+  function hideBanner(origin) {
+    banner.hidden = true;
+    if (origin && !banner.contains(origin)) return;
+    const target = main.querySelector('h1') ?? main;
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+  }
+
+  let dialogOpener;
+  function save(allowAnalytics, allowMarketing, origin) {
+    preference = {
+      version: 1, analytics: allowAnalytics, marketing: allowMarketing,
+      updatedAt: new Date().toISOString(),
+    };
+    try {
+      localStorage.setItem(key, JSON.stringify(preference));
+    } catch {
+      // Keep the explicit selection in memory only.
+    }
+    clearLegacyTracking();
+    if (dialog.open) dialog.close();
+    hideBanner(origin);
+  }
+
+  function openSettings(event) {
+    if (dialog.open) return;
+    dialogOpener = event.target.closest('button');
+    showPreferences();
+    dialog.showModal();
+    analytics.focus();
+  }
+
+  function handleChoice(event) {
+    const choice = event.target.closest('button')?.dataset.choice;
+    switch (choice) {
+      case 'all': save(true, true, dialog.open ? dialogOpener : event.target); break;
+      case 'none': save(false, false, dialog.open ? dialogOpener : event.target); break;
+      case 'save': save(analytics.checked, marketing.checked, dialogOpener); break;
+      case 'open': openSettings(event); break;
+      case 'dismiss':
+        if (dialog.open) dialog.close();
+        else hideBanner(event.target);
+        break;
+    }
+  }
+
+  banner.addEventListener('click', handleChoice);
+  dialog.addEventListener('click', handleChoice);
+  settings.addEventListener('click', openSettings);
+  window.addEventListener('storage', event => {
+    if (event.key !== key && event.key !== null) return;
+    preference = readPreference();
+    banner.hidden = Boolean(preference);
+    if (dialog.open) showPreferences();
+    clearLegacyTracking();
+  });
+  clearLegacyTracking();
+})();
