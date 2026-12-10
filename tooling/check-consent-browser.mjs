@@ -12,7 +12,7 @@ const worker = 'bruclean-chat-proxy.autoalexai.workers.dev';
 const tracker = /(^|\.)(googletagmanager\.com|google-analytics\.com|analytics\.google\.com|googleadservices\.com|doubleclick\.net|googlesyndication\.com|facebook\.net|facebook\.com|googleapis\.com)$/;
 const resources = {
   '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.css': 'text/css',
-  '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.ico': 'image/vnd.microsoft.icon',
   '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.webm': 'video/webm',
 };
 const deny = {
@@ -149,6 +149,13 @@ const browser = await chromium.launch({
 
 try {
   await mkdir(evidence, { recursive: true });
+  for (const [path, type] of [['/favicon.ico', 'image/vnd.microsoft.icon'], ['/images/favicon.png', 'image/png']]) {
+    const response = await fetch(site + path, { redirect: 'manual' });
+    assert.equal(response.status, 200, path);
+    assert.equal(response.headers.get('content-type'), type, path);
+    await response.arrayBuffer();
+  }
+  console.log('Favicon HTTP checks passed for the ICO and the declared PNG.');
   for (const width of [390, 1440]) {
     // Independent contexts prevent another tab's rejection affecting the clean state.
     let cursor = 0;
