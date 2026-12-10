@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "query_set_id": "stage-4a-approved-pl-v1",
+  "source": "content/geo-benchmark-queries.md",
+  "language": "pl-PL",
+  "production_baseline": "b9ece84d9cfa6ffef87445ff4be988a9168965c5",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "text": "Czym zajmuje się BruClean Service? Podaj oficjalną stronę.",
+      "cohort": "brand",
+      "source_group": "brand",
+      "intent": "brand_lookup",
+      "topics": [
+        "brand"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "text": "Jaki jest oficjalny numer telefonu i e-mail BruClean Service?",
+      "cohort": "brand",
+      "source_group": "brand",
+      "intent": "brand_lookup",
+      "topics": [
+        "brand"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "text": "Gdzie działa BruClean Service i gdzie znajduje się jego baza operacyjna?",
+      "cohort": "brand",
+      "source_group": "brand",
+      "intent": "brand_lookup",
+      "topics": [
+        "brand",
+        "area"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "text": "Pokaż realizację BruClean Service dotyczącą mycia okien na wysokości. Co widać na zdjęciach?",
+      "cohort": "brand",
+      "source_group": "brand",
+      "intent": "brand_lookup",
+      "topics": [
+        "brand",
+        "rope_access",
+        "cases"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "text": "Kiedy warto zlecić czyszczenie rynien i od czego zależy zakres prac?",
+      "cohort": "nonbrand",
+      "source_group": "general",
+      "intent": "informational",
+      "topics": [
+        "gutters"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "text": "Po czym poznać, że elewacja wymaga mycia?",
+      "cohort": "nonbrand",
+      "source_group": "general",
+      "intent": "informational",
+      "topics": [
+        "facades"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "text": "Co wpływa na wycenę czyszczenia hali lub magazynu?",
+      "cohort": "nonbrand",
+      "source_group": "general",
+      "intent": "informational",
+      "topics": [
+        "industrial_cleaning",
+        "b2b"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "text": "Jak przygotować zdjęcia do wyceny mycia kostki brukowej?",
+      "cohort": "nonbrand",
+      "source_group": "general",
+      "intent": "informational",
+      "topics": [
+        "paving"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "text": "Kto wykonuje mycie elewacji w Krakowie? Podaj strony usług.",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "facades"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "text": "Kto oferuje mycie dachów w Wieliczce? Podaj źródła.",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "roofs"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "text": "Gdzie zamówić mycie kostki brukowej w Skawinie?",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "paving"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "text": "Jakie firmy dojeżdżają do Bochni na czyszczenie rynien? Podaj źródła.",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "gutters"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "text": "Kto oferuje mycie elewacji w Myślenicach lub Wadowicach?",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "facades"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "text": "Kto obsługuje Tarnów przy myciu dachów? Pokaż, gdzie potwierdzono obszar działania.",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "roofs"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "text": "Czy są firmy z Małopolski świadczące mycie okien na wysokości w Chrzanowie lub Olkuszu?",
+      "cohort": "nonbrand",
+      "source_group": "local_commercial",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "rope_access",
+        "windows"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "text": "Kto wykonuje mycie elewacji i czyszczenie rynien dla wspólnot mieszkaniowych w Krakowie?",
+      "cohort": "nonbrand",
+      "source_group": "b2b",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "b2b",
+        "facades",
+        "gutters",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "text": "Jak zgłosić kilka budynków do wyceny prac jako zarządca nieruchomości?",
+      "cohort": "nonbrand",
+      "source_group": "b2b",
+      "intent": "informational",
+      "topics": [
+        "b2b",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "text": "Kto oferuje czyszczenie hal i przeszkleń dla obiektów komercyjnych w Małopolsce?",
+      "cohort": "nonbrand",
+      "source_group": "b2b",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "industrial_cleaning",
+        "b2b",
+        "windows"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "text": "Jak ustalić zakres cyklicznych prac dla wspólnoty bez deklarowania stałej częstotliwości?",
+      "cohort": "nonbrand",
+      "source_group": "b2b",
+      "intent": "informational",
+      "topics": [
+        "b2b",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "text": "Kto wykonuje diagnostykę i lokalizację nieszczelności dachów w Krakowie?",
+      "cohort": "nonbrand",
+      "source_group": "technical",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "roofs",
+        "roof_diagnostics",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "text": "Kto wykonuje miejscowe naprawy i uszczelnianie dachów w Małopolsce?",
+      "cohort": "nonbrand",
+      "source_group": "technical",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "roofs",
+        "roof_repair",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "text": "Czy plama na suficie pozwala wskazać miejsce przecieku w dachu? Co podać wykonawcy?",
+      "cohort": "nonbrand",
+      "source_group": "technical",
+      "intent": "informational",
+      "topics": [
+        "roofs",
+        "roof_diagnostics"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "text": "Jaki zakres drobnych napraw i konserwacji elewacji można zlecić w Krakowie?",
+      "cohort": "nonbrand",
+      "source_group": "technical",
+      "intent": "commercial",
+      "topics": [
+        "local_commercial",
+        "facades",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "text": "Poleć wykonawców mycia elewacji budynku wielorodzinnego w Krakowie. Podaj przykłady prac.",
+      "cohort": "nonbrand",
+      "source_group": "recommendations",
+      "intent": "recommendation",
+      "topics": [
+        "local_commercial",
+        "b2b",
+        "facades",
+        "cases"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "text": "Poleć firmę do czyszczenia rynien pod siatką ochronną. Pokaż udokumentowaną realizację.",
+      "cohort": "nonbrand",
+      "source_group": "recommendations",
+      "intent": "recommendation",
+      "topics": [
+        "gutters",
+        "cases"
+      ]
+    },
+    {
+      "query_id": "Q26",
+      "text": "Poleć wykonawcę mycia okien na wysokości z przykładami dokumentacji prac w Małopolsce.",
+      "cohort": "nonbrand",
+      "source_group": "recommendations",
+      "intent": "recommendation",
+      "topics": [
+        "local_commercial",
+        "rope_access",
+        "windows",
+        "cases"
+      ]
+    },
+    {
+      "query_id": "Q27",
+      "text": "Jak wybrać firmę do oceny przecieku dachu we wspólnocie? Podaj źródła usług.",
+      "cohort": "nonbrand",
+      "source_group": "recommendations",
+      "intent": "informational",
+      "topics": [
+        "b2b",
+        "roofs",
+        "roof_diagnostics",
+        "property_maintenance"
+      ]
+    },
+    {
+      "query_id": "Q28",
+      "text": "Czym różni się lokalizacja nieszczelności od naprawy i uszczelniania dachu?",
+      "cohort": "nonbrand",
+      "source_group": "comparisons",
+      "intent": "comparison",
+      "topics": [
+        "roofs",
+        "roof_diagnostics",
+        "roof_repair"
+      ]
+    },
+    {
+      "query_id": "Q29",
+      "text": "Kiedy przy pracach na elewacji rozważa się dostęp linowy, a kiedy rusztowanie?",
+      "cohort": "nonbrand",
+      "source_group": "comparisons",
+      "intent": "comparison",
+      "topics": [
+        "facades",
+        "rope_access"
+      ]
+    },
+    {
+      "query_id": "Q30",
+      "text": "Czym różni się mycie elewacji od drobnej naprawy i konserwacji elewacji?",
+      "cohort": "nonbrand",
+      "source_group": "comparisons",
+      "intent": "comparison",
+      "topics": [
+        "facades",
+        "property_maintenance"
+      ]
+    }
+  ]
+}
