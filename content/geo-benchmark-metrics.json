@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "query_set_id": "stage-4a-approved-pl-v1",
+  "planned_observations": 150,
+  "platform_ids": [
+    "chatgpt_search",
+    "google_ai_overviews",
+    "gemini",
+    "perplexity",
+    "microsoft_copilot"
+  ],
+  "aggregation_dimensions": [
+    "run_id",
+    "platform_id",
+    "cohort"
+  ],
+  "observation_statuses": [
+    "not_tested",
+    "platform_unavailable",
+    "no_ai_response",
+    "valid_ai_response"
+  ],
+  "counts": {
+    "planned_observations": "count(all scheduled rows)",
+    "completed_observations": "count(no_ai_response or valid_ai_response)",
+    "attempted_observations": "count(status != not_tested)",
+    "valid_ai_responses": "count(valid_ai_response)",
+    "no_ai_response": "count(no_ai_response)",
+    "platform_unavailable": "count(platform_unavailable)",
+    "not_tested": "count(not_tested)"
+  },
+  "metric_row_filter": "status == valid_ai_response",
+  "rate_multiplier": 100,
+  "zero_denominator": null,
+  "external_data_policy": "separate_source_never_pool_with_own_run",
+  "composite_score": null,
+  "metrics": [
+    {
+      "id": "brand_mention_rate",
+      "label": "Brand Mention Rate",
+      "numerator": "count(brand_mention == true)",
+      "denominator": "count(valid_ai_response)",
+      "unit": "percent"
+    },
+    {
+      "id": "citation_rate",
+      "label": "Citation Rate",
+      "numerator": "count(domain_citation == true)",
+      "denominator": "count(valid_ai_response)",
+      "unit": "percent"
+    },
+    {
+      "id": "recommendation_rate",
+      "label": "Recommendation Rate",
+      "numerator": "count(brand_recommendation == true)",
+      "denominator": "count(valid_ai_response)",
+      "unit": "percent"
+    },
+    {
+      "id": "direct_link_rate",
+      "label": "Direct Link Rate",
+      "numerator": "count(direct_link == true)",
+      "denominator": "count(valid_ai_response)",
+      "unit": "percent"
+    },
+    {
+      "id": "entity_accuracy",
+      "label": "Entity Accuracy",
+      "numerator": "sum(entity_supported)",
+      "denominator": "sum(entity_supported + entity_contradicted)",
+      "unit": "percent"
+    },
+    {
+      "id": "service_accuracy",
+      "label": "Service Accuracy",
+      "numerator": "sum(service_supported)",
+      "denominator": "sum(service_supported + service_contradicted)",
+      "unit": "percent"
+    },
+    {
+      "id": "local_relevance",
+      "label": "Local Relevance",
+      "numerator": "count(local_relevance == relevant)",
+      "denominator": "count(local_relevance in [relevant, partial, irrelevant])",
+      "unit": "percent"
+    },
+    {
+      "id": "landing_page_relevance",
+      "label": "Landing Page Relevance",
+      "numerator": "count(landing_relevance == relevant)",
+      "denominator": "count(landing_relevance in [relevant, partial, irrelevant])",
+      "unit": "percent"
+    },
+    {
+      "id": "competitor_visibility",
+      "label": "Competitor Visibility",
+      "numerator": "count(responses naming the given confirmed competitor ID)",
+      "denominator": "count(valid_ai_response)",
+      "unit": "percent"
+    },
+    {
+      "id": "hallucination_rate",
+      "label": "Hallucination Rate",
+      "numerator": "count(hallucination_status == confirmed)",
+      "denominator": "count(hallucination_status in [confirmed, clear])",
+      "unit": "percent"
+    }
+  ]
+}
