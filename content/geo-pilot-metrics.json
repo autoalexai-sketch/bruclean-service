@@ -6,6 +6,7 @@
   "acceptance": "pending",
   "metric_definition_source": "geo-benchmark-metrics.json",
   "collection": {
+    "state": "completed",
     "planned": 15,
     "owner_material_or_report_received": 15,
     "received_percent": 100,
@@ -20,7 +21,7 @@
     "google_ai_overviews": {
       "Q01": "overview_reported_present",
       "Q05": "overview_reported_present",
-      "Q09": "overview_availability_unknown_screenshot_missing"
+      "Q09": "overview_reported_present_original_pending_review"
     },
     "chatgpt_search": "search_mode_unverified",
     "perplexity_Q01": "exact_prompt_response_correspondence_pending"
@@ -38,6 +39,6 @@
     "hallucination_rate": null
   },
   "metrics_null_reason": "no_methodologically_accepted_observations",
-  "excluded_supplemental": ["google_ai_mode", "price", "roof_cleaning", "reviews", "company_comparisons", "florank_external"],
+  "excluded_supplemental": ["google_maps", "local_pack", "organic_search", "google_ai_mode", "price", "roof_cleaning", "reviews", "company_comparisons", "florank_external"],
   "full_benchmark_started": false
 }
