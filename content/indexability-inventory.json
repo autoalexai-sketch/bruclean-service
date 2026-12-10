@@ -1,0 +1,3361 @@
+{
+  "schemaVersion": 1,
+  "observedOn": "2026-12-10",
+  "baseline": "441fe262778b2907e5bb657b1350d665b987241b",
+  "site": "https://brucleanservice.pl",
+  "method": "Anonymous direct GET with default TLS validation. Static word counts exclude navigation and scripts. Per-URL search-console status is not included.",
+  "summary": {
+    "pages": 57,
+    "eligible": 57,
+    "metaRobots": {
+      "robots: index, follow, max-image-preview:large": 40,
+      "(none)": 17
+    },
+    "headingCounts": {
+      "1": 57
+    },
+    "staticMinWords": 46,
+    "staticScopes": {
+      "article": 1,
+      "sections": 19,
+      "main": 37
+    },
+    "inlineJsPages": 40,
+    "chatPages": 40,
+    "formPages": 1,
+    "scriptSrc": [
+      "/js/consent.js"
+    ],
+    "iconsPages": 40,
+    "headersPresence": {
+      "Content-Type": 57,
+      "X-Robots-Tag": 0,
+      "Cache-Control": 57,
+      "ETag": 57,
+      "Last-Modified": 57,
+      "Strict-Transport-Security": 57,
+      "Content-Security-Policy": 0,
+      "X-Content-Type-Options": 0,
+      "X-Frame-Options": 0,
+      "Referrer-Policy": 0,
+      "Link": 0,
+      "Location": 0
+    },
+    "aliasCount": {
+      "/blog/index.html": 85,
+      "/index.html": 444
+    },
+    "aliasPages": 40
+  },
+  "sitemap": {
+    "lastmodMissing": 20,
+    "lastmodPresent": 37,
+    "lastmodValues": {
+      "2026-10-26": 10,
+      "2026-08-26": 1,
+      "2026-09-02": 4,
+      "2026-08-25": 8,
+      "2026-08-27": 4,
+      "2026-08-31": 7,
+      "2026-09-01": 1,
+      "2026-08-30": 1,
+      "2026-11-18": 1,
+      "(missing)": 20
+    },
+    "urlSetMatchesLlms": true
+  },
+  "llmsTxt": {
+    "h1Count": 1,
+    "hasSummaryBlockquote": true,
+    "markdownLinkCount": 57,
+    "uniqueLinkCount": 57,
+    "sections": {
+      "Usługi": {
+        "links": 14,
+        "unannotated": 0
+      },
+      "Blog": {
+        "links": 17,
+        "unannotated": 0
+      },
+      "Lokalizacje": {
+        "links": 6,
+        "unannotated": 0
+      },
+      "O firmie": {
+        "links": 3,
+        "unannotated": 0
+      },
+      "Realizacje": {
+        "links": 13,
+        "unannotated": 0
+      },
+      "Dla biznesu": {
+        "links": 4,
+        "unannotated": 0
+      }
+    }
+  },
+  "technicalEndpoints": {
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain",
+      "xRobotsTag": []
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml",
+      "xRobotsTag": []
+    },
+    "/llms.txt": {
+      "status": 200,
+      "contentType": "text/plain",
+      "xRobotsTag": []
+    },
+    "/images/favicon.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "xRobotsTag": [],
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    "/favicon.ico": {
+      "status": 404,
+      "contentType": "text/html",
+      "xRobotsTag": []
+    },
+    "/apple-app-site-association": {
+      "status": 404,
+      "contentType": "text/html",
+      "xRobotsTag": []
+    },
+    "/.well-known/apple-app-site-association": {
+      "status": 404,
+      "contentType": "text/html",
+      "xRobotsTag": []
+    }
+  },
+  "pages": [
+    {
+      "url": "https://brucleanservice.pl/",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Elewacja, dach i kostka jak nowe — mycie i renowacja w Krakowie"
+      ],
+      "staticContent": {
+        "scope": "article",
+        "wordCountEstimate": 67
+      },
+      "javascript": {
+        "inlineExecutable": 4,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 1,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-21229\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/jak-pracujemy.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/jak-pracujemy.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Jak przebiega współpraca z BruClean Service?"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 372
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-c853\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/o-firmie.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/o-firmie.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "O firmie BruClean Service"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 300
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-09-02",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-d1f8\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Poradnik BruClean Service"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 502
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-09-02",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-82f7\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-elewacji-jak-czesto.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-jak-czesto.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Jak często myć elewację budynku? Praktyczny przewodnik"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 342
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-5807\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/piaskowanie-czy-mycie-cisnieniowe-kostki-brukowej.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Piaskowanie czy mycie ciśnieniowe kostki brukowej — co wybrać?"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 439
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-5e41\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie rynien jesienią — dlaczego to najważniejszy termin w roku"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 329
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-595f\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/ile-kosztuje-mycie-elewacji.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/ile-kosztuje-mycie-elewacji.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Ile kosztuje mycie elewacji budynku? Co wpływa na cenę"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 310
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-55b5\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachu-z-mchu.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-dachu-z-mchu.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie dachu z mchu — czy to działa i na jak długo?"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 310
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-55bd\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/prace-wysokosciowe-koszt.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/prace-wysokosciowe-koszt.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Alpinizm przemysłowy czy rusztowanie — co się bardziej opłaca?"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 303
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-5916\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-elewacji-krakow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czy warto myć elewację? Poradnik przed decyzją"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 643
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-27",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-6a01\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachow-krakow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-dachow-krakow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czy warto myć dach? Kiedy zlecić to fachowcom"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 635
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-27",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-67ee\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/impregnacja-kostki-brukowej.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/impregnacja-kostki-brukowej.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Impregnacja kostki brukowej — czy warto i na co pozwala?"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 597
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-27",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-671b\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/czyszczenie-hal-przemyslowych.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/czyszczenie-hal-przemyslowych.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie hal przemysłowych — kiedy warto to zlecić?"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 540
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-27",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-6694\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-okien-na-wysokosci-krakow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie okien na wysokości Kraków — jak to działa i kiedy warto"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 703
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-6a0b\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/malowanie-dachu-cena.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/malowanie-dachu-cena.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Malowanie dachu cena — co wpływa na wycenę"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 606
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-66bb\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/plamy-z-oleju-na-kostce-brukowej.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/plamy-z-oleju-na-kostce-brukowej.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Plamy z oleju na kostce brukowej — jak ograniczyć ryzyko odbarwień"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 1375
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-80f8\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/mycie-dachu-bez-rusztowan.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/mycie-dachu-bez-rusztowan.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie dachu bez rusztowań, jak zrobić to bezpiecznie i skutecznie"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 1641
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-09-01",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-8960\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/uslugi-wysokosciowe-krakow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/uslugi-wysokosciowe-krakow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Alpinizm przemysłowy — co można zlecić? Przegląd prac na linach"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 778
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-09-02",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-6d18\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/mycie-dachow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie i czyszczenie dachów Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 722
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-ff5f\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/mycie-elewacji.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie i czyszczenie elewacji Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 732
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-ffac\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie i czyszczenie kostki brukowej Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 696
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-fd5d\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Prace wysokościowe Kraków – alpinizm przemysłowy i dobór dostępu"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 483
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-e54b\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie i naprawa rynien Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 627
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-09-02",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f3f5\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie przemysłowe Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 537
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-ec6c\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/malowanie-impregnacja.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Malowanie i impregnacja Kraków — elewacje, dachy, kostka brukowa"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 547
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-25",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-e973\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Sprzątanie pomieszczeń Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 522
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-30",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-e3dd\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-wieliczka.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-elewacji-wieliczka.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji Wieliczka"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 679
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f2b6\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-dachow-wieliczka.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-dachow-wieliczka.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie dachów Wieliczka"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 664
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f3a5\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-wieliczka.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-wieliczka.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie kostki brukowej Wieliczka"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 620
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f13f\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-elewacji-skawina.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-elewacji-skawina.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji Skawina"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 670
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f264\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-dachow-skawina.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-dachow-skawina.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie dachów Skawina"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 666
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f37a\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-skawina.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/lokalizacje/mycie-kostki-brukowej-skawina.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie kostki brukowej Skawina"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 623
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-08-31",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f13c\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 17,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Montaż płotków śniegowych Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 604
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f243\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Odśnieżanie dachów Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 741
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-11-18",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-f2b9\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/mycie-okien.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie okien Kraków"
+      ],
+      "staticContent": {
+        "scope": "sections",
+        "wordCountEstimate": 406
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-ce91\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 18,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Płotki śniegowe na dachu — kiedy są potrzebne i jak wygląda montaż"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 436
+      },
+      "javascript": {
+        "inlineExecutable": 1,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": "2026-10-26",
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-5cbb\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 4,
+        "/blog/index.html": 1
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Realizacje BruClean Service"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 262
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-3c50\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie podjazdu z kostki z dekoracyjnym kołem"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 87
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1a03\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-podjazdu-przy-domu.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-podjazdu-przy-domu.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie podjazdu z kostki przy domu"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 85
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-198c\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/czyszczenie-tarasu-z-plyt.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/czyszczenie-tarasu-z-plyt.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie tarasu z płyt"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 76
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1862\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-domu.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-elewacji-domu.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji domu"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 72
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1842\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-z-duzymi-oknami.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji budynku z dużymi oknami"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 88
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1a21\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Czyszczenie rynien pod siatką ochronną"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 87
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1969\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-sciezki-z-kostki-przy-budynku.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie ścieżki z kostki przy budynku"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 76
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-190b\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-sciezki-i-podestu.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-sciezki-i-podestu.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie ścieżki i podestu przy domu"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 82
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-18ec\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie chodnika wzdłuż ogrodzenia"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 76
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-1929\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-elewacji-budynku-wielorodzinnego.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji budynku wielorodzinnego"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 71
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-197a\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-elewacji-bloku-mieszkalnego.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie elewacji bloku mieszkalnego"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 74
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-19e4\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/realizacje/mycie-okien-na-wysokosci.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Mycie okien na wysokości"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 46
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199385-14ef\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:37 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/dla-biznesu/"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Specjalistyczne prace konserwacyjne i czyszczenie nieruchomości"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 364
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-2e32\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Prace dla wspólnot i spółdzielni mieszkaniowych"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 336
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-2be6\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Prace dla zarządców i administratorów nieruchomości"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 343
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-2adb\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Prace dla obiektów komercyjnych i przemysłowych"
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 356
+      },
+      "javascript": {
+        "inlineExecutable": 0,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": false
+      },
+      "metaRobots": [],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-2c89\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [],
+      "canonicalAliasLinkOccurrences": {}
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/lokalizacja-nieszczelnosci-dachow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Diagnostyka i lokalizacja nieszczelności dachów – Kraków i Małopolska."
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 254
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-a5bf\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 14,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/naprawa-uszczelnianie-dachow.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Naprawa i uszczelnianie dachów – Kraków i Małopolska."
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 256
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-a588\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 14,
+        "/blog/index.html": 3
+      }
+    },
+    {
+      "url": "https://brucleanservice.pl/uslugi/naprawa-elewacji.html",
+      "httpStatus": 200,
+      "canonical": [
+        "https://brucleanservice.pl/uslugi/naprawa-elewacji.html"
+      ],
+      "technicalIndexability": "eligible",
+      "engineIndexStatus": "not_verified_per_url",
+      "h1": [
+        "Drobne naprawy i konserwacja elewacji – Kraków i Małopolska."
+      ],
+      "staticContent": {
+        "scope": "main",
+        "wordCountEstimate": 252
+      },
+      "javascript": {
+        "inlineExecutable": 2,
+        "src": [
+          "/js/consent.js"
+        ],
+        "formElements": 0,
+        "chatMarkup": true
+      },
+      "metaRobots": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "sitemapLastmod": null,
+      "listedInLlmsTxt": true,
+      "responseHeaders": {
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Cache-Control": [
+          "max-age=600"
+        ],
+        "ETag": [
+          "\"6b199386-a48f\""
+        ],
+        "Last-Modified": [
+          "Wed, 09 Dec 2026 17:44:38 GMT"
+        ],
+        "Strict-Transport-Security": [
+          "max-age=31556952"
+        ]
+      },
+      "favicon": [
+        {
+          "rel": "icon",
+          "href": "../images/favicon.png",
+          "type": "image/png"
+        }
+      ],
+      "canonicalAliasLinkOccurrences": {
+        "/index.html": 14,
+        "/blog/index.html": 3
+      }
+    }
+  ],
+  "browserWithoutJavaScript": {
+    "scope": "representative production pages at two viewport widths with all external requests blocked; TLS verified independently in anonymous HTTP inventory",
+    "runs": [
+      {
+        "width": 390,
+        "pages": 11,
+        "hrefs": [
+          "/",
+          "/o-firmie.html",
+          "/jak-pracujemy.html",
+          "/uslugi/mycie-dachow.html",
+          "/lokalizacje/mycie-dachow-skawina.html",
+          "/blog/",
+          "/blog/mycie-dachu-z-mchu.html",
+          "/dla-biznesu/",
+          "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "/realizacje/",
+          "/realizacje/mycie-okien-na-wysokosci.html"
+        ]
+      },
+      {
+        "width": 1440,
+        "pages": 11,
+        "hrefs": [
+          "/",
+          "/o-firmie.html",
+          "/jak-pracujemy.html",
+          "/uslugi/mycie-dachow.html",
+          "/lokalizacje/mycie-dachow-skawina.html",
+          "/blog/",
+          "/blog/mycie-dachu-z-mchu.html",
+          "/dla-biznesu/",
+          "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+          "/realizacje/",
+          "/realizacje/mycie-okien-na-wysokosci.html"
+        ]
+      }
+    ]
+  }
+}

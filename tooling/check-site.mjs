@@ -18,9 +18,48 @@ const companyNodes = new Map();
 const contactLinks = [];
 const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 const verification = /^google[0-9a-f]+\.html$/;
+const canonicalAliases = new Set(['/index.html', '/blog/index.html']);
+const siteHosts = new Set(['brucleanservice.pl', 'www.brucleanservice.pl']);
 
 function report(path, message) {
   problems.push(path + ': ' + message);
+}
+
+function isCanonicalAlias(url) {
+  if (siteHosts.has(url.hostname)) {
+    return canonicalAliases.has(decodeURIComponent(url.pathname));
+  }
+  if (url.hostname !== 'autoalexai-sketch.github.io') return false;
+
+  const pathname = decodeURIComponent(url.pathname);
+  const projectPrefix = '/bruclean-service';
+  return pathname.startsWith(projectPrefix + '/') &&
+    canonicalAliases.has(pathname.slice(projectPrefix.length));
+}
+
+// Run these cases in the source and Pages checks without adding test links to HTML.
+for (const [href, expected] of [
+  ['/index.html', true],
+  ['/blog/index.html', true],
+  ['https://brucleanservice.pl/index.html', true],
+  ['https://brucleanservice.pl/blog/index.html', true],
+  ['https://autoalexai-sketch.github.io/bruclean-service/index.html', true],
+  ['https://autoalexai-sketch.github.io/bruclean-service/blog/index.html', true],
+  ['//autoalexai-sketch.github.io/bruclean-service/index.html?ref=test#section', true],
+  ['//autoalexai-sketch.github.io/bruclean-service/blog/index.html?ref=test#section', true],
+  ['https://brucleanservice.pl/blog/index.html?ref=test#section', true],
+  ['/', false],
+  ['/blog/?ref=test#section', false],
+  ['//autoalexai-sketch.github.io/bruclean-service/', false],
+  ['//autoalexai-sketch.github.io/bruclean-service/blog/', false],
+  ['//autoalexai-sketch.github.io/other-project/index.html', false],
+  ['//autoalexai-sketch.github.io/bruclean-service-other/blog/index.html', false],
+  ['https://example.com/bruclean-service/blog/index.html?ref=test#section', false],
+  ['https://autoalexai-sketch.github.io.example.com/bruclean-service/index.html', false],
+]) {
+  if (isCanonicalAlias(new URL(href, origin)) !== expected) {
+    report('canonical alias regression', 'unexpected result for ' + href);
+  }
 }
 
 // Match explicit slogans and timed response promises. Editorial review covers
@@ -162,6 +201,35 @@ function localTarget(url) {
   return name.startsWith('..') ? null : name;
 }
 
+function checkFaviconFiles() {
+  const png = readFileSync('images/favicon.png');
+  const ico = readFileSync('favicon.ico');
+  const sizes = [16, 32, 48, 64];
+  const signature = Buffer.from('89504e470d0a1a0a', 'hex');
+  const directoryLength = 6 + 16 * sizes.length;
+  if (ico.length < directoryLength || ico.readUInt16LE(0) !== 0 ||
+      ico.readUInt16LE(2) !== 1 || ico.readUInt16LE(4) !== sizes.length) {
+    throw new Error('expected an ICO directory with four image sizes');
+  }
+  let offset = directoryLength;
+  for (const [index, size] of sizes.entries()) {
+    const entry = 6 + index * 16;
+    const length = ico.readUInt32LE(entry + 8);
+    if (ico[entry] !== size || ico[entry + 1] !== size || ico.readUInt16LE(entry + 6) !== 32 ||
+        ico.readUInt32LE(entry + 12) !== offset || length < 24 || offset + length > ico.length) {
+      throw new Error('invalid ICO entry at ' + size + ' pixels');
+    }
+    const image = ico.subarray(offset, offset + length);
+    if (!image.subarray(0, 8).equals(signature) || image.toString('ascii', 12, 16) !== 'IHDR' ||
+        image.readUInt32BE(16) !== size || image.readUInt32BE(20) !== size ||
+        (size === 64 && !image.equals(png))) {
+      throw new Error('invalid favicon PNG payload at ' + size + ' pixels');
+    }
+    offset += length;
+  }
+  if (offset !== ico.length) throw new Error('unexpected bytes after favicon images');
+}
+
 for (const path of htmlFiles('.')) {
   const source = readFileSync(path, 'utf8');
   if (verification.test(path)) {
@@ -171,7 +239,7 @@ for (const path of htmlFiles('.')) {
 
   checkCommercialClaims(path, source);
   checkPrivacyMarkup(path, source);
-  const page = { ids: new Set(), links: [], anchors: [], canonicals: [], titles: 0, descriptions: 0 };
+  const page = { ids: new Set(), links: [], anchors: [], canonicals: [], icons: [], titles: 0, descriptions: 0 };
   pages.set(path, page);
   const document = parse(source, {
     scriptingEnabled: false,
@@ -190,6 +258,7 @@ for (const path of htmlFiles('.')) {
     if (tag === 'title' && node.childNodes.some(child => child.value?.trim())) page.titles++;
     if (tag === 'meta' && attrs.name === 'description' && attrs.content?.trim()) page.descriptions++;
     if (tag === 'link' && attrs.rel === 'canonical') page.canonicals.push(attrs.href);
+    if (tag === 'link' && attrs.rel?.toLowerCase().split(/\s+/).includes('icon')) page.icons.push(attrs);
     if (tag === 'meta' && ['og:image', 'twitter:image'].includes(attrs.property ?? attrs.name)
         && attrs.content) page.links.push(attrs.content);
     if (tag === 'img' && (!Object.hasOwn(attrs, 'alt') || !attrs.src?.trim() && !attrs.srcset?.trim())) {
@@ -225,6 +294,11 @@ for (const path of htmlFiles('.')) {
     }
   }
 
+  const [icon] = page.icons;
+  if (page.icons.length !== 1 || icon.rel !== 'icon' || icon.href !== '/images/favicon.png' ||
+      icon.type !== 'image/png' || icon.sizes !== '64x64') {
+    report(path, 'expected one 64x64 PNG favicon declaration at /images/favicon.png');
+  }
   if (page.titles !== 1 || page.descriptions !== 1) report(path, 'expected one title and one meta description');
   if (page.canonicals.length !== 1 || page.canonicals[0] !== siteUrl(path).href) {
     report(path, 'canonical must be ' + siteUrl(path).href);
@@ -236,6 +310,11 @@ for (const path of htmlFiles('.')) {
 }
 
 checkCompany();
+try {
+  checkFaviconFiles();
+} catch (error) {
+  report('favicon.ico', error.message);
+}
 if (pages.size !== 57) report('site', 'expected 57 canonical pages');
 try {
   const sha = createHash('sha256').update(readFileSync('analytics.txt')).digest('hex');
@@ -253,7 +332,11 @@ for (const [path, page] of pages) {
   for (const link of new Set(page.links)) {
     try {
       const url = new URL(link, siteUrl(path));
-      if (url.origin !== origin || !['https:', 'http:'].includes(url.protocol)) continue;
+      if (!['https:', 'http:'].includes(url.protocol)) continue;
+      if (isCanonicalAlias(url)) {
+        report(path, 'noncanonical internal URL: ' + link);
+      }
+      if (url.origin !== origin) continue;
       const target = localTarget(url);
       if (!target || !existsSync(target)) report(path, 'missing local target ' + link);
       const destination = pages.get(target);
@@ -376,5 +459,5 @@ if (problems.length) {
   for (const problem of new Set(problems)) console.error(problem);
   process.exitCode = 1;
 } else {
-  console.log('Validated ' + pages.size + ' pages, local links and images, ALT, JSON-LD, canonicals and sitemap.xml.');
+  console.log('Validated ' + pages.size + ' pages, local links and images, ALT, JSON-LD, canonicals, favicon and sitemap.xml.');
 }
