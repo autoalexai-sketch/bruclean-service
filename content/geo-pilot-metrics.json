@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "run_id": "pilot-v1",
+  "checkpoint_date_reported": "2026-12-10",
+  "status": "partial_evidence_verification_required",
+  "acceptance": "pending",
+  "metric_definition_source": "geo-benchmark-metrics.json",
+  "collection": {
+    "planned": 15,
+    "owner_material_or_report_received": 15,
+    "received_percent": 100,
+    "independently_verified": 0,
+    "accepted_valid_ai_responses": 0,
+    "cohorts": {
+      "brand": { "planned": 5, "received": 5, "accepted_valid_ai_responses": 0 },
+      "nonbrand": { "planned": 10, "received": 10, "accepted_valid_ai_responses": 0 }
+    }
+  },
+  "owner_reported_surface_signals": {
+    "google_ai_overviews": {
+      "Q01": "overview_reported_present",
+      "Q05": "overview_reported_present",
+      "Q09": "overview_availability_unknown_screenshot_missing"
+    },
+    "chatgpt_search": "search_mode_unverified",
+    "perplexity_Q01": "exact_prompt_response_correspondence_pending"
+  },
+  "metrics_percent": {
+    "brand_mention_rate": null,
+    "citation_rate": null,
+    "recommendation_rate": null,
+    "direct_link_rate": null,
+    "entity_accuracy": null,
+    "service_accuracy": null,
+    "local_relevance": null,
+    "landing_page_relevance": null,
+    "competitor_visibility": null,
+    "hallucination_rate": null
+  },
+  "metrics_null_reason": "no_methodologically_accepted_observations",
+  "excluded_supplemental": ["google_ai_mode", "price", "roof_cleaning", "reviews", "company_comparisons", "florank_external"],
+  "full_benchmark_started": false
+}
