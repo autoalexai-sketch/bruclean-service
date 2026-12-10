@@ -25,6 +25,43 @@ function report(path, message) {
   problems.push(path + ': ' + message);
 }
 
+function isCanonicalAlias(url) {
+  if (siteHosts.has(url.hostname)) {
+    return canonicalAliases.has(decodeURIComponent(url.pathname));
+  }
+  if (url.hostname !== 'autoalexai-sketch.github.io') return false;
+
+  const pathname = decodeURIComponent(url.pathname);
+  const projectPrefix = '/bruclean-service';
+  return pathname.startsWith(projectPrefix + '/') &&
+    canonicalAliases.has(pathname.slice(projectPrefix.length));
+}
+
+// Run these cases in the source and Pages checks without adding test links to HTML.
+for (const [href, expected] of [
+  ['/index.html', true],
+  ['/blog/index.html', true],
+  ['https://brucleanservice.pl/index.html', true],
+  ['https://brucleanservice.pl/blog/index.html', true],
+  ['https://autoalexai-sketch.github.io/bruclean-service/index.html', true],
+  ['https://autoalexai-sketch.github.io/bruclean-service/blog/index.html', true],
+  ['//autoalexai-sketch.github.io/bruclean-service/index.html?ref=test#section', true],
+  ['//autoalexai-sketch.github.io/bruclean-service/blog/index.html?ref=test#section', true],
+  ['https://brucleanservice.pl/blog/index.html?ref=test#section', true],
+  ['/', false],
+  ['/blog/?ref=test#section', false],
+  ['//autoalexai-sketch.github.io/bruclean-service/', false],
+  ['//autoalexai-sketch.github.io/bruclean-service/blog/', false],
+  ['//autoalexai-sketch.github.io/other-project/index.html', false],
+  ['//autoalexai-sketch.github.io/bruclean-service-other/blog/index.html', false],
+  ['https://example.com/bruclean-service/blog/index.html?ref=test#section', false],
+  ['https://autoalexai-sketch.github.io.example.com/bruclean-service/index.html', false],
+]) {
+  if (isCanonicalAlias(new URL(href, origin)) !== expected) {
+    report('canonical alias regression', 'unexpected result for ' + href);
+  }
+}
+
 // Match explicit slogans and timed response promises. Editorial review covers
 // paraphrases; conditional discussions of access and work duration are valid.
 const unsupportedClaim = /(?<![\p{L}\p{N}])(?:(?:odpowied[źz]|odpowiadamy|oddzwaniamy|kontaktujemy się)\s+(?:w\s+(?:ciągu\s+)?|do\s+)(?:2\s*(?:h|godzin\p{L}*)|dwóch\s+godzin)|gwarantowany czas reakcji|gwarancj[aeęąi] jakości|realizacja bez przestojów|zawsze bez rusztowań|100\s*%\s*bezpieczeństwa|pogotowie\s+24\s*\/\s*7)(?![\p{L}\p{N}])/iu;
@@ -296,7 +333,7 @@ for (const [path, page] of pages) {
     try {
       const url = new URL(link, siteUrl(path));
       if (!['https:', 'http:'].includes(url.protocol)) continue;
-      if (siteHosts.has(url.hostname) && canonicalAliases.has(decodeURIComponent(url.pathname))) {
+      if (isCanonicalAlias(url)) {
         report(path, 'noncanonical internal URL: ' + link);
       }
       if (url.origin !== origin) continue;
