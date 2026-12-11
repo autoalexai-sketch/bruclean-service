@@ -3,7 +3,7 @@
   "run_id": "pilot-v1b",
   "rerun_of": "pilot-v1",
   "run_date_utc": "2026-12-11",
-  "status": "collected_9_accepted_copilot_retest_pending",
+  "status": "closed_9_accepted_copilot_diagnostic_only",
   "merge_with_pilot_v1": false,
   "integral_geo_score": null,
   "metric_definition_source": "geo-benchmark-metrics.json",
@@ -50,5 +50,26 @@
       "metrics": "excluded",
       "retest_run": "pilot-v1b-copilot"
     }
+  },
+  "copilot_retest": {
+    "run_id": "pilot-v1b-copilot",
+    "logged_out_attempt": "platform_unavailable",
+    "owner_session": {
+      "account_type": "personal",
+      "corporate_affiliation": "none reported",
+      "browser": "incognito",
+      "memory_settings": "unknown",
+      "personalization": "unverified",
+      "ui_language": "ru",
+      "model": "Auto",
+      "region": "PL, Kraków",
+      "observation_window_utc": "approx. 20:58-21:00",
+      "exact_timestamps": "unknown",
+      "chats": "all three queries in one chat"
+    },
+    "chatgpt_condition": "separate new chat per query — not met",
+    "owner_decision": "Copilot closed for Stage 4F.2, no further retests",
+    "acceptance": "diagnostic_only",
+    "metrics": "excluded"
   }
 }
