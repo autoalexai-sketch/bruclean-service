@@ -62,3 +62,8 @@ Rozpoznawalny typ obiektu można opisać na podstawie kadru. Natura zlecenia, kl
   - czas: mycie dachu „zwykle 1 dzień roboczy” (dom jednorodzinny) — `/uslugi/mycie-dachow.html`, dwie strony lokalne, `/blog/mycie-dachu-bez-rusztowan.html`; rynny „2–4 godziny” (`/uslugi/czyszczenie-rynien.html`) i „1–2 godziny pracy” (`/blog/czyszczenie-rynien-jesienia.html`) — dwie różne wartości dla tej samej czynności.
 - Przerwy technologiczne 24–48 h przed impregnacją lub malowaniem to zalecenie technologiczne, a nie termin realizacji.
 
+
+## Decyzje właściciela (2026-12-11, 23:18)
+
+- **C16 → owner-confirmed.** Czyszczenie rynien: „zwykle 2–4 godziny” dla domu jednorodzinnego. Wartość „1–2 godziny pracy” w FAQ bloga poprawiono na 2–4 godziny. Mycie dachu: „zwykle 1 dzień roboczy” dla dachu domu jednorodzinnego do ok. 200 m². Doprecyzowano na stronie usługi, dwóch stronach lokalnych i w artykule o myciu dachu bez rusztowań.
+- **C15 — częściowo.** Rynny: od 15 zł netto za metr bieżący, minimalna wartość zlecenia 400 zł netto. Opublikowano na `/uslugi/czyszczenie-rynien.html`. Ceny będą oznaczane jako netto. Nowe widełki dla elewacji i dachów czekają na doprecyzowanie przez właściciela. Do tego czasu na stronach zostają obecne wartości. Kostka brukowa 8–16 zł/m² bez zmian.
