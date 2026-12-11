@@ -3,7 +3,7 @@
   "run_id": "pilot-v1b",
   "rerun_of": "pilot-v1",
   "run_date_utc": "2026-12-11",
-  "status": "closed_9_accepted_copilot_diagnostic_only",
+  "status": "accepted_with_limitations",
   "merge_with_pilot_v1": false,
   "integral_geo_score": null,
   "metric_definition_source": "geo-benchmark-metrics.json",
@@ -28,10 +28,9 @@
       "brand_mention": 3,
       "domain_citation": 2,
       "direct_link": 2,
-      "accurate_entity_and_site": 2
+      "official_site_named_correctly_descriptive": 2
     }
   },
-  "pending_acceptance": {},
   "hypotheses_not_facts": [
     "Partial Bing index coverage may limit Copilot visibility"
   ],
@@ -71,5 +70,57 @@
     "owner_decision": "Copilot closed for Stage 4F.2, no further retests",
     "acceptance": "diagnostic_only",
     "metrics": "excluded"
-  }
+  },
+  "acceptance": "PASS WITH LIMITATIONS (ChatGPT methodology review, 2026-12-12)",
+  "by_platform_cohort": {
+    "chatgpt_search": {
+      "nonbrand": {
+        "valid": 2,
+        "brand_mention": 1,
+        "brand_recommendation": 1,
+        "domain_citation": 1,
+        "direct_link": 1
+      },
+      "brand": {
+        "valid": 1,
+        "brand_mention": 1,
+        "domain_citation": 1,
+        "direct_link": 1
+      }
+    },
+    "perplexity": {
+      "nonbrand": {
+        "valid": 2,
+        "platform_unavailable": 1,
+        "brand_mention": 1,
+        "brand_recommendation": 1,
+        "domain_citation": 2,
+        "direct_link": 1
+      },
+      "brand": {
+        "valid": 1,
+        "brand_mention": 1,
+        "domain_citation": 1,
+        "direct_link": 1
+      }
+    },
+    "gemini": {
+      "nonbrand": {
+        "valid": 2,
+        "brand_mention": 0,
+        "brand_recommendation": 0,
+        "domain_citation": 0,
+        "direct_link": 0
+      },
+      "brand": {
+        "valid": 1,
+        "brand_mention": 1,
+        "domain_citation": 0,
+        "direct_link": 0
+      }
+    },
+    "microsoft_copilot": "diagnostic_only_not_counted"
+  },
+  "denominator_rule": "count(valid_ai_response) per run/platform/cohort; platform_unavailable and excluded/diagnostic rows are not negatives",
+  "causality_note": "Differences may relate to personalization, account, search mode, time and generative variability. Causality not established."
 }

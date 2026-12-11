@@ -1,6 +1,6 @@
-# Stage 4F.2 — итоговая приёмка GEO-пилота (проект)
+# Stage 4F.2 — итоговая приёмка GEO-пилота
 
-Подготовлено 11.12.2026 для финального решения владельца и методического ревью. Прогоны не объединяются, интегральный GEO Score не считается. [pilot-v1](geo-pilot-results.md) · [pilot-v1b](geo-pilot-v1b-results.md) · [Методика](geo-benchmark-methodology.md)
+**GEO Pilot — COMPLETED WITH LIMITATIONS.** Методическое решение ChatGPT: PASS WITH LIMITATIONS — GEO PILOT ACCEPTED (12.12.2026). Copilot повторно не тестируется по решению владельца. Прогоны не объединяются, интегральный GEO Score не считается. [pilot-v1](geo-pilot-results.md) · [pilot-v1b](geo-pilot-v1b-results.md) · [Методика](geo-benchmark-methodology.md)
 
 ## Принятые наблюдения
 
@@ -19,7 +19,7 @@
 - Q09, локальная услуга: BruClean Service называют ChatGPT и Perplexity, а Google AI Overviews и Gemini — нет. В Google вместо нас видна карточка партнёрского предприятия.
 - Q05, информационный: бренда нет ни на одной платформе. Сайт цитирует только Perplexity, и то среди источников.
 - Q01, брендовый: компанию верно определяют Google, ChatGPT и Perplexity. Gemini без поиска сайт не определяет. Смешение источников с bruclean.pl и br-clean.ch — задача 4F.4.
-- Ранее замеченные высокие позиции в Gemini и Copilot объяснялись персонализацией или аккаунтом. В нейтральных сессиях их нет.
+- В более ранних проверках вне протокола Gemini и Copilot ставили BruClean выше, чем в принятых наблюдениях. Различия между результатами могут быть связаны с персонализацией, аккаунтом, режимом поиска, временем и вариативностью генеративных ответов. Причинная связь не установлена.
 
 ## Чем пилот ограничен
 
@@ -31,4 +31,6 @@
 2. Perplexity: без входа ответы блокируются. Режим и аккаунт фиксировать заранее.
 3. Отдельно мерить Google AI Mode и Local Pack, не смешивая их с AI Overviews.
 
-Решение о приёмке Stage 4F.2 принимает владелец после методического ревью. Полный benchmark не начат, Stage 9 на паузе.
+Пропущенные или исключённые наблюдения не считаются отрицательным результатом видимости: в знаменатель входят только `valid_ai_response` (см. [формулы](geo-benchmark-metrics.json)). Разбивка по прогону, платформе и когорте — в [pilot-v1b-metrics](geo-pilot-v1b-metrics.json) и [pilot-v1-metrics](geo-pilot-metrics.json).
+
+Статусы: GEO Pilot — COMPLETED WITH LIMITATIONS. Full Benchmark — NOT STARTED. 4F.3 и 4F.4 — предварительное исследование в работе. Stage 9 — PAUSED.
