@@ -14,4 +14,10 @@ Effective 2026-12-10. Owner-approved v1.0 applies to every developer and AI agen
 - Keep passwords, access keys, internal account identifiers, customer personal data, private correspondence, confidential financial information and raw personal evidence out of all public documents. Use the protected corporate Windows archive. Do not copy raw archives into Git.
 - Documentation maintenance does not authorize changes to production, infrastructure, external accounts, or activation of paused work. Stage 9 remains PAUSED unless the owner explicitly changes its status.
 
+## Claude autonomy
+
+Effective 2026-12-11, owner-approved. Claude works on the website with full autonomy: it may create branches and pull requests, change site code and content, run CI, merge to `main`, and verify the GitHub Pages deployment and production without separate approval, following the documentation policy above.
+
+Claude still needs explicit owner approval for DNS and domains, Cloudflare Workers and their secrets, GA4 and Google Tag Manager, Google Business Profile and other external accounts, real test leads, and Stage 9. Before starting, check open pull requests and branches so parallel agents do not collide. Other agents keep their existing approval rules.
+
 For the retrospective record and source index, use the [project history audit](https://github.com/autoalexai-sketch/bruclean-service/wiki/Historical-Documentation-Audit).
