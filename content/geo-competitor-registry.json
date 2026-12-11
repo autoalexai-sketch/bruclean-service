@@ -1,0 +1,1507 @@
+{
+ "schema_version": 1,
+ "stage": "4F.3",
+ "status": "preliminary",
+ "checked_date": "2026-12-12",
+ "method": "Automated read-only fetch of homepage, contact page, robots/sitemap/llms.txt from PL IP; legal identity via public MF VAT whitelist API (wl-api.mf.gov.pl). Names of sole proprietors and NIP numbers are kept only in the private archive.",
+ "categories": {
+  "direct": "Kraków/Małopolska exterior cleaning or rope-access contractor",
+  "direct_specialized_drone": "drone facade cleaning",
+  "adjacent_facade_contractor": "facade/insulation contractor with a cleaning page",
+  "general_cleaning": "cleaning company with a facade page",
+  "general_cleaning_national": "national facility services",
+  "national_specialized": "national specialized cleaning with city pages",
+  "regional_other": "other region",
+  "adjacent_services": "other trade with a related service page",
+  "materials_supplier": "roofing materials seller",
+  "international_network": "foreign network with PL pages",
+  "irrelevant_foreign": "foreign source irrelevant to Kraków",
+  "marketplace": "marketplace",
+  "equipment_manufacturer": "equipment manufacturer",
+  "information_source": "information portal",
+  "related_enterprise": "related enterprise — count separately",
+  "unrelated_similar_name": "similar name, no confirmed relation"
+ },
+ "records": [
+  {
+   "id": "alpi-tech",
+   "name": "Alpi-Tech / MycieKrakow.pl",
+   "domain": "myciekrakow.pl",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków i okolice",
+   "services_detected_homepage": [
+    "elewacje",
+    "wysokosciowe",
+    "okna",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://myciekrakow.pl/mycie-elewacji-krakow",
+    "https://myciekrakow.pl/mycie-elewacji-krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (Perplexity, Bing, Gemini)",
+    "pilot-v1b-copilot:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Szkło, elewacje, prace wysokościowe; strona /mycie-elewacji-krakow/ z cennikiem 2026."
+  },
+  {
+   "id": "brudtech",
+   "name": "Brudtech",
+   "domain": "brudtech.pl",
+   "category": "direct",
+   "legal_form": "sp_zoo",
+   "legal_name": "Grupa Technicy Czyszczenia Budynków Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "wiele miast (Kraków, Katowice, Wrocław, Rzeszów i in.)",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://www.brudtech.pl/firma/mycie-i-czyszczenie-elewacji/mycie-elewacji-krakow",
+    "https://www.brudtech.pl/firma/mycie-i-czyszczenie-elewacji/mycie-elewacji-krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity",
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1,C3",
+    "pilot-v1b-copilot:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Sieć stron miejskich (np. /mycie-elewacji-krakow/). Siedziba nie ustalona z pierwszej strony."
+  },
+  {
+   "id": "arco",
+   "name": "ARCO (MycieKostki.eu)",
+   "domain": "myciekostki.eu",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Małopolska, Podkarpacie",
+   "services_detected_homepage": [
+    "elewacje",
+    "kostka",
+    "wysokosciowe",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Publiczny cennik (10–16 zł/m² na stronie głównej). NIP ze strony nie znaleziony w białej liście VAT (możliwe zwolnienie z VAT) — status prawny niepotwierdzony."
+  },
+  {
+   "id": "grabowski",
+   "name": "Mycie Ciśnieniowe (MycieKostki.com)",
+   "domain": "myciekostki.com",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Kraków, Bielsko-Biała, Wadowice",
+   "services_detected_homepage": [
+    "elewacje",
+    "kostka",
+    "okna",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Domena podobna do ARCO (myciekostki.eu) — odrębny podmiot."
+  },
+  {
+   "id": "meru",
+   "name": "Meru Alpinistyka",
+   "domain": "merualpinistyka.pl",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C2"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Wariant meru-alpinistyka.pl nie istnieje w DNS — błąd wariantu domeny w źródłach."
+  },
+  {
+   "id": "ejas",
+   "name": "EJAS",
+   "domain": "ejas.com.pl",
+   "category": "direct",
+   "legal_form": "sp_zoo",
+   "legal_name": "EJAS Sp. z o.o.",
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Świątniki Górne",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C2",
+    "pilot-v1b-copilot:Q09,Q05"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Prace wysokościowe, mycie elewacji; NIP nie odczytany automatycznie."
+  },
+  {
+   "id": "szurubruk",
+   "name": "Szurubruk",
+   "domain": "szurubruk.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Śląsk + strony miejskie (Kraków)",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://szurubruk.pl/czyszczenie-elewacji/krakow",
+    "https://szurubruk.pl/czyszczenie-elewacji/krakow/"
+   ],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1",
+    "pilot-v1b-copilot:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Strona /czyszczenie-elewacji/krakow/ z cennikiem; siedziba nie ustalona."
+  },
+  {
+   "id": "skyhigh",
+   "name": "SkyHigh",
+   "domain": "skyhigh.com.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Kraków",
+   "service_area": "Kraków i okolice",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie"
+   ],
+   "ai_cited_city_pages": [
+    "https://skyhigh.com.pl/mycie-elewacji-krakow-i-okolice",
+    "https://skyhigh.com.pl/udraznianie-i-czyszczenie-rynien-krakow-i-okolice"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity",
+    "pilot-v1b:Q05/perplexity"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C2,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Osobne strony mycia elewacji i czyszczenia rynien Kraków. NIP ze strony nie znaleziony w białej liście VAT."
+  },
+  {
+   "id": "dronewash",
+   "name": "DroneWash",
+   "domain": "dronewash.pl",
+   "category": "direct_specialized_drone",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "wysokosciowe",
+    "okna",
+    "b2b",
+    "dron"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (Google)"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Cennik: elewacja od 12 zł/m², od 9 i od 4 zł/m² w innych pozycjach. Źródło ceny łączonej przez AI z BruClean (4F.4)."
+  },
+  {
+   "id": "flywash",
+   "name": "FlyWash",
+   "domain": "flywash.pl",
+   "category": "direct_specialized_drone",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "przemysl",
+    "b2b",
+    "dron"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search",
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Mycie elewacji dronem."
+  },
+  {
+   "id": "aeroclean",
+   "name": "Aeroclean Pro",
+   "domain": "aerocleanpro.pl",
+   "category": "direct_specialized_drone",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "b2b",
+    "dron"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Robots.txt i sitemap zwracają 404."
+  },
+  {
+   "id": "everbest",
+   "name": "EverBest",
+   "domain": "ever-best.pl",
+   "category": "direct",
+   "legal_form": "sp_zoo",
+   "legal_name": "EverBest Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C2"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Prace wysokościowe; na stronie także drugi NIP (JDG)."
+  },
+  {
+   "id": "czystypoziom",
+   "name": "Czysty Poziom",
+   "domain": "czystypoziom.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Kraków",
+   "service_area": "Kraków i okolice",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "NIP ze strony nie znaleziony w białej liście VAT."
+  },
+  {
+   "id": "clean-bruk",
+   "name": "CLEAN-BRUK",
+   "domain": "clean-bruk.pl",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Skawina",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "rynny",
+    "wysokosciowe",
+    "okna",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://www.clean-bruk.pl/czyszczenie-elewacji-malopolskie.html"
+   ],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Rozstrzyga wcześniejszy status „nie ustalony”. Strona elewacji Małopolska."
+  },
+  {
+   "id": "elevatio",
+   "name": "Elevatio",
+   "domain": "elevatio.pl",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "Kraków, Katowice",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "wysokosciowe",
+    "okna",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Mycie elewacji, renowacja cegły."
+  },
+  {
+   "id": "nodwig",
+   "name": "NODWIG",
+   "domain": "nodwig.pl",
+   "category": "direct",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Narama",
+   "service_area": "Kraków i okolice",
+   "services_detected_homepage": [
+    "elewacje",
+    "kostka",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C1"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Firma czyszcząca; cennik według diagnostyki."
+  },
+  {
+   "id": "balance",
+   "name": "Balance – usługi wysokościowe",
+   "domain": "balance.net.pl",
+   "category": "direct",
+   "legal_form": "sc",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:C2,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Spółka cywilna."
+  },
+  {
+   "id": "goes",
+   "name": "GOES Kraków",
+   "domain": "goeskrakow.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Balice",
+   "service_area": "Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "odsniezanie",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:C2"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Podnośnik koszowy, prace wysokościowe."
+  },
+  {
+   "id": "myciedomu",
+   "name": "Mycie Domu",
+   "domain": "myciedomu.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka"
+   ],
+   "ai_cited_city_pages": [
+    "https://myciedomu.pl/mycie-elewacji/krakow"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Strona /mycie-elewacji/krakow."
+  },
+  {
+   "id": "alpitechnika",
+   "name": "Alpitechnika",
+   "domain": "alpitechnika.pl",
+   "category": "direct",
+   "legal_form": "sp_zoo",
+   "legal_name": "Alpitechnika Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b",
+    "dron"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Prace alpinistyczne, arborystyka, mycie elewacji i przeszkleń."
+  },
+  {
+   "id": "k2l",
+   "name": "K2L – Kombinat II Lipiec",
+   "domain": "k2l.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "wysokosciowe",
+    "dron"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (ChatGPT)"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Prace wysokościowe."
+  },
+  {
+   "id": "alpin-group",
+   "name": "Alpin Group",
+   "domain": "alpin-group.pl",
+   "category": "direct",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "—",
+   "services_detected_homepage": [],
+   "ai_cited_city_pages": [
+    "https://alpin-group.pl/mycie-elewacji-krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (Google: bez witryny w karcie)"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Strona /mycie-elewacji-krakow/ istnieje; strona główna nie pokazuje usług ani miasta — tożsamość częściowo niepotwierdzona."
+  },
+  {
+   "id": "elewacje-z-klasa",
+   "name": "Elewacje z Klasą",
+   "domain": "elewacjezklasa.pl",
+   "category": "adjacent_facade_contractor",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "Kraków, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://www.elewacjezklasa.pl/uslugi/mycie-elewacji-krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Głównie ocieplenia i elewacje; strona mycia elewacji Kraków."
+  },
+  {
+   "id": "cleanfrog",
+   "name": "Clean Frog",
+   "domain": "cleanfrog.pl",
+   "category": "general_cleaning",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków, Katowice",
+   "services_detected_homepage": [
+    "elewacje",
+    "kostka",
+    "okna",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Firma sprzątająca ze stroną mycia elewacji."
+  },
+  {
+   "id": "gcs",
+   "name": "GCS Polska (Global Construction Systems)",
+   "domain": "gcspolska.pl",
+   "category": "adjacent_facade_contractor",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "wysokosciowe",
+    "okna",
+    "przemysl"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Fasady szklane, okna; strona mycia elewacji."
+  },
+  {
+   "id": "reefa",
+   "name": "Reefa",
+   "domain": "reefa.pl",
+   "category": "general_cleaning",
+   "legal_form": "sp_zoo",
+   "legal_name": "Reefa Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Krzeszowice",
+   "service_area": "Kraków, Katowice",
+   "services_detected_homepage": [
+    "elewacje",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://reefa.pl/krakow/mycie-elewacji"
+   ],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "pilot-v1b-copilot:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Firma sprzątająca B2B ze stroną /krakow/mycie-elewacji (od 18 zł/m²)."
+  },
+  {
+   "id": "betaclean",
+   "name": "BetaClean",
+   "domain": "betaclean.pl",
+   "category": "general_cleaning",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "wysokosciowe",
+    "okna",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "URL cytowany przez Gemini (/mycie-czyszczenie-elewacji/) przekierowuje na stronę sprzątania po budowie — cytat nie prowadzi do usługi."
+  },
+  {
+   "id": "grupavip",
+   "name": "Grupa VIP",
+   "domain": "grupavip.com.pl",
+   "category": "general_cleaning_national",
+   "legal_form": "sp_zoo",
+   "legal_name": "VIP Business Solutions Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "cała Polska",
+   "services_detected_homepage": [
+    "elewacje",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Facility services; techniczna obsługa budynków."
+  },
+  {
+   "id": "cleanup",
+   "name": "CleanUp",
+   "domain": "cleanup.com.pl",
+   "category": "general_cleaning",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "Kraków, Małopolska, Śląsk",
+   "services_detected_homepage": [
+    "elewacje",
+    "wysokosciowe",
+    "okna",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (Gemini, Google)"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Inny podmiot niż SCO Clean Up."
+  },
+  {
+   "id": "sco-cleanup",
+   "name": "SCO Clean Up",
+   "domain": "sco-cleanup.pl",
+   "category": "national_specialized",
+   "legal_form": "jdg",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Zławieś Wielka (kujawsko-pomorskie)",
+   "service_area": "cała Polska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "wysokosciowe",
+    "okna",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://sco-cleanup.pl/mycie-elewacji-krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Strona /mycie-elewacji-krakow/ przy siedzibie poza Małopolską — strony miejskie dla całej Polski."
+  },
+  {
+   "id": "eco-para",
+   "name": "Eco-Para",
+   "domain": "eco-para.eu",
+   "category": "national_specialized",
+   "legal_form": "sc",
+   "legal_name": null,
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Poznań",
+   "service_area": "cała Polska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09 (Bing)"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Czyszczenie parą; siedziba w Poznaniu."
+  },
+  {
+   "id": "renova",
+   "name": "Renova",
+   "domain": "renova.bielsko.pl",
+   "category": "regional_other",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Bielsko-Biała",
+   "service_area": "Śląsk, Małopolska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "rynny",
+    "wysokosciowe",
+    "okna",
+    "odsniezanie",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q05/chatgpt_search"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Cytowana jako poradnik o rynnach (źródło informacyjne + wykonawca)."
+  },
+  {
+   "id": "grupabiotop",
+   "name": "Grupa Biotop",
+   "domain": "grupabiotop.pl",
+   "category": "national_specialized",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "cała Polska",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "rynny",
+    "wysokosciowe",
+    "okna",
+    "przemysl",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:C2,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Malowanie dachów."
+  },
+  {
+   "id": "jaktuzielono",
+   "name": "JakTuZielono",
+   "domain": "jaktuzielono.pl",
+   "category": "adjacent_services",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "odsniezanie",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://www.jaktuzielono.pl/cennik/prace-sezonowe-jesien-zima-krakow",
+    "https://www.jaktuzielono.pl/uslugi/czyszczenie-rynien-krakow"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q05/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Usługi ogrodnicze z osobną stroną czyszczenia rynien Kraków."
+  },
+  {
+   "id": "dachcentrum",
+   "name": "Dach Centrum",
+   "domain": "dachcentrum.pl",
+   "category": "materials_supplier",
+   "legal_form": "sp_zoo",
+   "legal_name": "DACH CENTRUM-UNEX Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "—",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "dachy",
+    "rynny",
+    "okna",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12:C4"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Sprzedaż pokryć + montaż."
+  },
+  {
+   "id": "steinrein",
+   "name": "SteinRein",
+   "domain": "steinrein.com",
+   "category": "international_network",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Niemcy (strona główna DE)",
+   "service_area": "strony miejskie PL",
+   "services_detected_homepage": [
+    "dachy",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [
+    "https://www.steinrein.com/pl/uslugi/mycie-elewacji/krakow/"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09,C3"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Rozstrzyga wcześniejszy status: sieć z niemiecką stroną główną i polskimi stronami miast (/pl/uslugi/mycie-elewacji/krakow/). Lokalna obecność niepotwierdzona."
+  },
+  {
+   "id": "heinrich-schmid",
+   "name": "Heinrich Schmid",
+   "domain": "heinrich-schmid.com",
+   "category": "irrelevant_foreign",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Niemcy",
+   "service_area": "Stuttgart",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Cytat ChatGPT spoza Polski — nietrafne źródło."
+  },
+  {
+   "id": "altiviz",
+   "name": "Altiviz",
+   "domain": "altiviz.fr",
+   "category": "irrelevant_foreign",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Francja",
+   "service_area": "—",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Cytat ChatGPT spoza Polski — nietrafne źródło."
+  },
+  {
+   "id": "oferteo",
+   "name": "Oferteo",
+   "domain": "oferteo.pl",
+   "category": "marketplace",
+   "legal_form": "n/a",
+   "legal_name": null,
+   "legal_id_verified": "n/a",
+   "hq": "—",
+   "service_area": "cała Polska",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [
+    "https://www.oferteo.pl/mycie-elewacji/krakow"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search",
+    "pilot-v1b:Q09/gemini"
+   ],
+   "seen_in_diagnostics": [
+    "diag-11.12:Q09"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Strona kategorii zwraca 403 dla automatycznego klienta."
+  },
+  {
+   "id": "fixly",
+   "name": "Fixly",
+   "domain": "fixly.pl",
+   "category": "marketplace",
+   "legal_form": "n/a",
+   "legal_name": null,
+   "legal_id_verified": "n/a",
+   "hq": "—",
+   "service_area": "cała Polska",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [
+    "https://fixly.pl/kategoria/mycie-elewacji/krakow"
+   ],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q09/chatgpt_search"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Kategoria mycie elewacji Kraków."
+  },
+  {
+   "id": "karcher",
+   "name": "Kärcher",
+   "domain": "karcher.com",
+   "category": "equipment_manufacturer",
+   "legal_form": "n/a",
+   "legal_name": null,
+   "legal_id_verified": "n/a",
+   "hq": "—",
+   "service_area": "—",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q05/chatgpt_search",
+    "pilot-v1b:Q05/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Poradnik czyszczenia rynien."
+  },
+  {
+   "id": "info-q05",
+   "name": "Portale informacyjne Q05 (biznes.o2.pl, drewnianebaterie.pl, dzwig-podnosnik.pl, kpb.com.pl)",
+   "domain": "—",
+   "category": "information_source",
+   "legal_form": "n/a",
+   "legal_name": null,
+   "legal_id_verified": "n/a",
+   "hq": "—",
+   "service_area": "—",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q05/perplexity"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Artykuły o kosztach i częstotliwości czyszczenia rynien."
+  },
+  {
+   "id": "bruclean-partner",
+   "name": "Bruclean (partner)",
+   "domain": "bruclean.pl",
+   "category": "related_enterprise",
+   "legal_form": "sp_zoo",
+   "legal_name": "BRUCLEAN Sp. z o.o.",
+   "legal_id_verified": "mf_vat_whitelist",
+   "hq": "Kraków",
+   "service_area": "Kraków",
+   "services_detected_homepage": [
+    "elewacje",
+    "dachy",
+    "kostka",
+    "wysokosciowe",
+    "odsniezanie",
+    "przemysl"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q01/perplexity (źródło)"
+   ],
+   "seen_in_diagnostics": [
+    "pilot-v1:Q09/google_ai_overviews (karta)"
+   ],
+   "independent_of_bruclean_service": false,
+   "verification_status": "domain_and_identity_checked",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Odrębne przedsiębiorstwo partnera. Nie łączyć opinii, usług ani ofert z BruClean Service."
+  },
+  {
+   "id": "luxeclean",
+   "name": "LuxeClean",
+   "domain": "—",
+   "category": "related_enterprise",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "—",
+   "service_area": "—",
+   "services_detected_homepage": null,
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "Localo: profil „BruClean Servise” na subdomenie luxeclean (4F.4)"
+   ],
+   "independent_of_bruclean_service": false,
+   "verification_status": "not_checked",
+   "sources": [],
+   "checked_date": "2026-12-12",
+   "notes": "Odrębne przedsiębiorstwo powiązane z założycielem."
+  },
+  {
+   "id": "bruclean-com-pl",
+   "name": "bruclean.com.pl",
+   "domain": "bruclean.com.pl",
+   "category": "unrelated_similar_name",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Warszawa",
+   "service_area": "Warszawa",
+   "services_detected_homepage": [
+    "kostka",
+    "b2b"
+   ],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [],
+   "seen_in_diagnostics": [
+    "diag-11.12"
+   ],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Podobna nazwa, Warszawa, mycie kostki. Brak potwierdzonego powiązania."
+  },
+  {
+   "id": "br-clean-ch",
+   "name": "BR Clean (Szwajcaria)",
+   "domain": "br-clean.ch",
+   "category": "unrelated_similar_name",
+   "legal_form": "unknown",
+   "legal_name": null,
+   "legal_id_verified": "not_found_or_not_checked",
+   "hq": "Szwajcaria",
+   "service_area": "—",
+   "services_detected_homepage": [],
+   "ai_cited_city_pages": [],
+   "seen_in_accepted_observations": [
+    "pilot-v1b:Q01/perplexity (źródło)"
+   ],
+   "seen_in_diagnostics": [],
+   "independent_of_bruclean_service": true,
+   "verification_status": "domain_checked_identity_partial",
+   "sources": [
+    "homepage",
+    "kontakt page",
+    "wl-api.mf.gov.pl"
+   ],
+   "checked_date": "2026-12-12",
+   "notes": "Niezwiązany podmiot cytowany w odpowiedzi brandowej — ryzyko pomylenia encji."
+  }
+ ],
+ "unverified_candidates": [
+  "Eksperci Czystości",
+  "Jarosław Grabowski (wariant bez domeny)",
+  "Timur Prace Wysokościowe",
+  "Dwie Liny",
+  "ALP-DACH",
+  "Mar-bud",
+  "Gekon",
+  "Banitech",
+  "Dachy Pro",
+  "Apium",
+  "Mint Clean",
+  "HighClean (Florank; highclean.pl — nie skanowano 12.12)",
+  "ASPEKT (Florank)",
+  "MAKALU (makalu.biz — DNS nie rozwiązuje)",
+  "Franc-Deker"
+ ],
+ "rules": [
+  "Related enterprises are not competitors and are not merged with BruClean Service",
+  "No reviews, services or offers are attributed across entities",
+  "Seen-in fields are presence only; no competitor_visibility rates are computed in the pilot"
+ ]
+}
