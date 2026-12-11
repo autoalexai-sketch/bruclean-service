@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "pilot-v1b",
+  "rerun_of": "pilot-v1",
+  "run_date_utc": "2026-12-11",
+  "status": "collected_pending_methodology_review",
+  "merge_with_pilot_v1": false,
+  "integral_geo_score": null,
+  "metric_definition_source": "geo-benchmark-metrics.json",
+  "collection": {
+    "planned_cells": 12,
+    "observations_recorded": 13,
+    "platform_unavailable": 1,
+    "technical_retries": 1,
+    "screenshot_evidenced_valid": 9,
+    "owner_reported_text_pending_acceptance": 3
+  },
+  "counts_screenshot_evidenced": {
+    "nonbrand": { "n": 6, "brand_mention": 2, "brand_recommendation": 2, "domain_citation": 3, "direct_link": 2 },
+    "brand": { "n": 3, "brand_mention": 3, "domain_citation": 2, "direct_link": 2, "accurate_entity_and_site": 2 }
+  },
+  "pending_acceptance": {
+    "microsoft_copilot": {
+      "cells": ["Q09", "Q05", "Q01"],
+      "reason": "owner-entered queries after CAPTCHA; answer text only, no screenshots; account of a related business; temporary chat not verified"
+    }
+  },
+  "hypotheses_not_facts": ["Partial Bing index coverage may limit Copilot visibility"],
+  "full_benchmark_started": false
+}
