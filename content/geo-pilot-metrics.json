@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "run_id": "pilot-v1",
+  "checkpoint_date_reported": "2026-12-10",
+  "review_date": "2026-12-11",
+  "status": "completed_with_limitations",
+  "acceptance": "accepted_with_limitations",
+  "metric_definition_source": "geo-benchmark-metrics.json",
+  "collection": {
+    "state": "completed",
+    "planned": 15,
+    "owner_material_or_report_received": 15,
+    "accepted_with_limitations": 3,
+    "excluded": 12,
+    "cohorts": {
+      "brand": {
+        "planned": 5,
+        "accepted": 1
+      },
+      "nonbrand": {
+        "planned": 10,
+        "accepted": 2
+      }
+    }
+  },
+  "accepted": {
+    "google_ai_overviews": {
+      "Q09": {
+        "ai_overview": true,
+        "brand_mention": false
+      },
+      "Q05": {
+        "ai_overview": true,
+        "brand_mention": false
+      },
+      "Q01": {
+        "ai_overview": true,
+        "brand_mention": true,
+        "official_site_identified": true
+      },
+      "limitations": [
+        "google_ui_language_ru",
+        "login_state_unknown"
+      ],
+      "coding_note": "domain_citation/direct_link not coded for Q09/Q05 (unknown, not negative); brand_recommendation coded only for Q09"
+    }
+  },
+  "excluded_reasons": {
+    "chatgpt_search": "target site open as side-panel context in originals",
+    "gemini": "no original screenshot",
+    "perplexity": "no original screenshot",
+    "microsoft_copilot": "no original screenshot"
+  },
+  "rerun": "geo-pilot-v1b-metrics.json",
+  "merge_with_rerun": false,
+  "integral_geo_score": null,
+  "excluded_supplemental": [
+    "google_maps",
+    "local_pack",
+    "organic_search",
+    "google_ai_mode",
+    "price",
+    "roof_cleaning",
+    "reviews",
+    "company_comparisons",
+    "florank_external",
+    "ai_answers_check_2026-12-11"
+  ],
+  "full_benchmark_started": false
+}
