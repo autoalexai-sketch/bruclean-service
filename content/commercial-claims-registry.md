@@ -50,3 +50,15 @@ W check:site działa wąska kontrola charakterystycznych formuł obietnic. Ocena
 ## Decyzja dla istniejących realizacji
 
 Rozpoznawalny typ obiektu można opisać na podstawie kadru. Natura zlecenia, klient, adres, data wykonania, metraż, cena, technologia i ilościowe wyniki wymagają osobnego materiału. Daty publikacji artykułów i aktualizacji sitemap mają inne znaczenie niż data wykonania. Zachowano wszystkie 12 zatwierdzonych realizacji. Korekta stron lokalnych obejmuje wyłącznie przypisanie zdjęć i opis logo; obszar oferty zachowano.
+
+## Aktualizacja po decyzji właściciela (2026-12-11)
+
+- **C22 → owner-confirmed.** Standardowy obszar: Kraków + do ok. 100 km; dalej — po indywidualnym uzgodnieniu z klientem. Obecna treść strony (`index.html`, `o-firmie.html`, `llms.txt`) odpowiada tej decyzji, zmiana treści nie jest potrzebna.
+- **C15 (ceny) i C16 (czas realizacji) — w przeglądzie właściciela.** Status pozostaje `pending-owner-confirmation`. Do przeglądu opublikowane wartości:
+  - kostka brukowa: 8–16 zł/m² (przykład: 150 m² → 1 200–2 400 zł) — `/index.html`, `/uslugi/mycie-kostki-brukowej.html`;
+  - elewacja i dach: 10–24 zł/m² (przykłady: elewacja 200 m² → 2 000–4 800 zł; dach 150 m² → 1 500–3 600 zł), „od 10 zł/m²” na stronie głównej — `/index.html`, `/uslugi/mycie-elewacji.html`, `/uslugi/mycie-dachow.html`;
+  - odśnieżanie: od 8 zł/m² (dach do 200 m²), od ok. 6 zł/m² (duże dachy płaskie), od 20 zł/m² (strome dachy, praca z liny) — `/uslugi/odsniezanie-dachow.html`;
+  - priceRange „8–24 zł/m²” w schema `/index.html`;
+  - czas: mycie dachu „zwykle 1 dzień roboczy” (dom jednorodzinny) — `/uslugi/mycie-dachow.html`, dwie strony lokalne, `/blog/mycie-dachu-bez-rusztowan.html`; rynny „2–4 godziny” (`/uslugi/czyszczenie-rynien.html`) i „1–2 godziny pracy” (`/blog/czyszczenie-rynien-jesienia.html`) — dwie różne wartości dla tej samej czynności.
+- Przerwy technologiczne 24–48 h przed impregnacją lub malowaniem to zalecenie technologiczne, a nie termin realizacji.
+
