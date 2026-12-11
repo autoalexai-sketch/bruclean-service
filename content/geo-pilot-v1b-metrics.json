@@ -22,7 +22,7 @@
   "pending_acceptance": {
     "microsoft_copilot": {
       "cells": ["Q09", "Q05", "Q01"],
-      "reason": "owner-entered queries after CAPTCHA; answer text only, no screenshots; account of a related business; temporary chat not verified"
+      "reason": "owner-entered queries after CAPTCHA; owner text and screenshots of the same conversation; account of a related business; temporary chat and answer times not shown; referred to ChatGPT methodology review"
     }
   },
   "hypotheses_not_facts": ["Partial Bing index coverage may limit Copilot visibility"],
