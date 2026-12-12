@@ -30,6 +30,10 @@ jobs:
           test ! -e .build/pages/tooling
           test ! -e .build/pages/node_modules
           test ! -e .build/pages/DEVLOG.html
+          test ! -e .build/pages/README.md
+          test ! -e .build/pages/package.json
+          test ! -e .build/pages/package-lock.json
+          test ! -e .build/pages/tailwind.config.cjs
           cmp css/home.css .build/pages/css/home.css
           cmp css/tailwind.min.css .build/pages/css/tailwind.min.css
           cd .build/pages

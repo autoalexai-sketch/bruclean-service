@@ -3,3 +3,7 @@ exclude:
   - tooling
   - node_modules
   - DEVLOG.md
+  - README.md
+  - package.json
+  - package-lock.json
+  - tailwind.config.cjs
