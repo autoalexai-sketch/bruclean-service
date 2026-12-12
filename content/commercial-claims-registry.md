@@ -67,3 +67,8 @@ Rozpoznawalny typ obiektu można opisać na podstawie kadru. Natura zlecenia, kl
 
 - **C16 → owner-confirmed.** Czyszczenie rynien: „zwykle 2–4 godziny” dla domu jednorodzinnego. Wartość „1–2 godziny pracy” w FAQ bloga poprawiono na 2–4 godziny. Mycie dachu: „zwykle 1 dzień roboczy” dla dachu domu jednorodzinnego do ok. 200 m². Doprecyzowano na stronie usługi, dwóch stronach lokalnych i w artykule o myciu dachu bez rusztowań.
 - **C15 — częściowo.** Rynny: od 15 zł netto za metr bieżący, minimalna wartość zlecenia 400 zł netto. Opublikowano na `/uslugi/czyszczenie-rynien.html`. Ceny będą oznaczane jako netto. Nowe widełki dla elewacji i dachów czekają na doprecyzowanie przez właściciela. Do tego czasu na stronach zostają obecne wartości. Kostka brukowa 8–16 zł/m² bez zmian.
+
+## Decyzje właściciela (2026-12-12)
+
+- **C15 → owner-confirmed.** Ceny orientacyjne netto: elewacje 10–20 zł/m², dachy 15–40 zł/m², kostka brukowa 8–16 zł/m², odśnieżanie od 8 / od ok. 6 / od 20 zł/m², rynny od 15 zł/mb (minimum 400 zł). Wszystkie ceny na stronie oznaczone jako netto. Przykłady przeliczono: elewacja 200 m² → 2 000–4 000 zł netto; dach 150 m² → 2 250–6 000 zł netto. W schema priceRange: „8–40 zł/m² netto”. W kalkulatorze na stronie głównej opcja „Mycie elewacji / dachów” liczy 10–40 zł/m² netto, bo łączy obie usługi.
+- **C01 — jednolita formulacja.** Na wszystkich stronach: „z udziałem certyfikowanych alpinistów przemysłowych IRATA” (w nagłówkach i plakietkach: „Certyfikowani alpiniści przemysłowi IRATA”). Usunięto krótkie warianty „Alpiniści IRATA” i „alpiniści z certyfikatem IRATA”, które mogły sugerować certyfikację firmy.
