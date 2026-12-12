@@ -1,0 +1,151 @@
+run_id,window,seq,query_id,cohort,platform_id,position_in_query,entered_by,qc_control,exec_seq,planned_status,reason
+stage-4f2-baseline-v1,1,1,Q01,brand,chatgpt_search,1,claude,yes,1,to_collect,
+stage-4f2-baseline-v1,1,2,Q01,brand,google_ai_overviews,2,claude,yes,2,to_collect,
+stage-4f2-baseline-v1,1,3,Q01,brand,gemini,3,claude,yes,3,to_collect,
+stage-4f2-baseline-v1,1,4,Q01,brand,perplexity,4,claude,yes,4,to_collect,
+stage-4f2-baseline-v1,1,5,Q01,brand,microsoft_copilot,5,,yes,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,6,Q02,brand,google_ai_overviews,1,claude,,5,to_collect,
+stage-4f2-baseline-v1,1,7,Q02,brand,gemini,2,claude,,6,to_collect,
+stage-4f2-baseline-v1,1,8,Q02,brand,perplexity,3,claude,,7,to_collect,
+stage-4f2-baseline-v1,1,9,Q02,brand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,10,Q02,brand,chatgpt_search,5,claude,,8,to_collect,
+stage-4f2-baseline-v1,1,11,Q03,brand,gemini,1,claude,,9,to_collect,
+stage-4f2-baseline-v1,1,12,Q03,brand,perplexity,2,claude,,10,to_collect,
+stage-4f2-baseline-v1,1,13,Q03,brand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,14,Q03,brand,chatgpt_search,4,claude,,11,to_collect,
+stage-4f2-baseline-v1,1,15,Q03,brand,google_ai_overviews,5,claude,,12,to_collect,
+stage-4f2-baseline-v1,1,16,Q04,brand,perplexity,1,claude,,13,to_collect,
+stage-4f2-baseline-v1,1,17,Q04,brand,microsoft_copilot,2,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,18,Q04,brand,chatgpt_search,3,claude,,14,to_collect,
+stage-4f2-baseline-v1,1,19,Q04,brand,google_ai_overviews,4,claude,,15,to_collect,
+stage-4f2-baseline-v1,1,20,Q04,brand,gemini,5,claude,,16,to_collect,
+stage-4f2-baseline-v1,1,21,Q05,nonbrand,microsoft_copilot,1,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,22,Q05,nonbrand,chatgpt_search,2,claude,,17,to_collect,
+stage-4f2-baseline-v1,1,23,Q05,nonbrand,google_ai_overviews,3,claude,,18,to_collect,
+stage-4f2-baseline-v1,1,24,Q05,nonbrand,gemini,4,claude,,19,to_collect,
+stage-4f2-baseline-v1,1,25,Q05,nonbrand,perplexity,5,claude,,20,to_collect,
+stage-4f2-baseline-v1,1,26,Q06,nonbrand,chatgpt_search,1,claude,,21,to_collect,
+stage-4f2-baseline-v1,1,27,Q06,nonbrand,google_ai_overviews,2,claude,,22,to_collect,
+stage-4f2-baseline-v1,1,28,Q06,nonbrand,gemini,3,claude,,23,to_collect,
+stage-4f2-baseline-v1,1,29,Q06,nonbrand,perplexity,4,claude,,24,to_collect,
+stage-4f2-baseline-v1,1,30,Q06,nonbrand,microsoft_copilot,5,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,31,Q07,nonbrand,google_ai_overviews,1,claude,,25,to_collect,
+stage-4f2-baseline-v1,1,32,Q07,nonbrand,gemini,2,claude,,26,to_collect,
+stage-4f2-baseline-v1,1,33,Q07,nonbrand,perplexity,3,claude,,27,to_collect,
+stage-4f2-baseline-v1,1,34,Q07,nonbrand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,35,Q07,nonbrand,chatgpt_search,5,claude,,28,to_collect,
+stage-4f2-baseline-v1,1,36,Q08,nonbrand,gemini,1,claude,,29,to_collect,
+stage-4f2-baseline-v1,1,37,Q08,nonbrand,perplexity,2,claude,,30,to_collect,
+stage-4f2-baseline-v1,1,38,Q08,nonbrand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,39,Q08,nonbrand,chatgpt_search,4,claude,,31,to_collect,
+stage-4f2-baseline-v1,1,40,Q08,nonbrand,google_ai_overviews,5,claude,,32,to_collect,
+stage-4f2-baseline-v1,1,41,Q09,nonbrand,perplexity,1,claude,yes,33,to_collect,
+stage-4f2-baseline-v1,1,42,Q09,nonbrand,microsoft_copilot,2,,yes,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,43,Q09,nonbrand,chatgpt_search,3,claude,yes,34,to_collect,
+stage-4f2-baseline-v1,1,44,Q09,nonbrand,google_ai_overviews,4,claude,yes,35,to_collect,
+stage-4f2-baseline-v1,1,45,Q09,nonbrand,gemini,5,claude,yes,36,to_collect,
+stage-4f2-baseline-v1,1,46,Q10,nonbrand,microsoft_copilot,1,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,47,Q10,nonbrand,chatgpt_search,2,claude,,37,to_collect,
+stage-4f2-baseline-v1,1,48,Q10,nonbrand,google_ai_overviews,3,claude,,38,to_collect,
+stage-4f2-baseline-v1,1,49,Q10,nonbrand,gemini,4,claude,,39,to_collect,
+stage-4f2-baseline-v1,1,50,Q10,nonbrand,perplexity,5,claude,,40,to_collect,
+stage-4f2-baseline-v1,1,51,Q11,nonbrand,chatgpt_search,1,claude,,41,to_collect,
+stage-4f2-baseline-v1,1,52,Q11,nonbrand,google_ai_overviews,2,claude,,42,to_collect,
+stage-4f2-baseline-v1,1,53,Q11,nonbrand,gemini,3,claude,,43,to_collect,
+stage-4f2-baseline-v1,1,54,Q11,nonbrand,perplexity,4,claude,,44,to_collect,
+stage-4f2-baseline-v1,1,55,Q11,nonbrand,microsoft_copilot,5,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,56,Q12,nonbrand,google_ai_overviews,1,claude,,45,to_collect,
+stage-4f2-baseline-v1,1,57,Q12,nonbrand,gemini,2,claude,,46,to_collect,
+stage-4f2-baseline-v1,1,58,Q12,nonbrand,perplexity,3,claude,,47,to_collect,
+stage-4f2-baseline-v1,1,59,Q12,nonbrand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,60,Q12,nonbrand,chatgpt_search,5,claude,,48,to_collect,
+stage-4f2-baseline-v1,1,61,Q13,nonbrand,gemini,1,claude,,49,to_collect,
+stage-4f2-baseline-v1,1,62,Q13,nonbrand,perplexity,2,claude,,50,to_collect,
+stage-4f2-baseline-v1,1,63,Q13,nonbrand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,64,Q13,nonbrand,chatgpt_search,4,claude,,51,to_collect,
+stage-4f2-baseline-v1,1,65,Q13,nonbrand,google_ai_overviews,5,claude,,52,to_collect,
+stage-4f2-baseline-v1,1,66,Q14,nonbrand,perplexity,1,claude,,53,to_collect,
+stage-4f2-baseline-v1,1,67,Q14,nonbrand,microsoft_copilot,2,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,68,Q14,nonbrand,chatgpt_search,3,claude,,54,to_collect,
+stage-4f2-baseline-v1,1,69,Q14,nonbrand,google_ai_overviews,4,claude,,55,to_collect,
+stage-4f2-baseline-v1,1,70,Q14,nonbrand,gemini,5,claude,,56,to_collect,
+stage-4f2-baseline-v1,1,71,Q15,nonbrand,microsoft_copilot,1,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,1,72,Q15,nonbrand,chatgpt_search,2,claude,,57,to_collect,
+stage-4f2-baseline-v1,1,73,Q15,nonbrand,google_ai_overviews,3,claude,,58,to_collect,
+stage-4f2-baseline-v1,1,74,Q15,nonbrand,gemini,4,claude,,59,to_collect,
+stage-4f2-baseline-v1,1,75,Q15,nonbrand,perplexity,5,claude,,60,to_collect,
+stage-4f2-baseline-v1,2,76,Q16,nonbrand,chatgpt_search,1,claude,,61,to_collect,
+stage-4f2-baseline-v1,2,77,Q16,nonbrand,google_ai_overviews,2,claude,,62,to_collect,
+stage-4f2-baseline-v1,2,78,Q16,nonbrand,gemini,3,claude,,63,to_collect,
+stage-4f2-baseline-v1,2,79,Q16,nonbrand,perplexity,4,claude,,64,to_collect,
+stage-4f2-baseline-v1,2,80,Q16,nonbrand,microsoft_copilot,5,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,81,Q17,nonbrand,google_ai_overviews,1,claude,,65,to_collect,
+stage-4f2-baseline-v1,2,82,Q17,nonbrand,gemini,2,claude,,66,to_collect,
+stage-4f2-baseline-v1,2,83,Q17,nonbrand,perplexity,3,claude,,67,to_collect,
+stage-4f2-baseline-v1,2,84,Q17,nonbrand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,85,Q17,nonbrand,chatgpt_search,5,claude,,68,to_collect,
+stage-4f2-baseline-v1,2,86,Q18,nonbrand,gemini,1,claude,,69,to_collect,
+stage-4f2-baseline-v1,2,87,Q18,nonbrand,perplexity,2,claude,,70,to_collect,
+stage-4f2-baseline-v1,2,88,Q18,nonbrand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,89,Q18,nonbrand,chatgpt_search,4,claude,,71,to_collect,
+stage-4f2-baseline-v1,2,90,Q18,nonbrand,google_ai_overviews,5,claude,,72,to_collect,
+stage-4f2-baseline-v1,2,91,Q19,nonbrand,perplexity,1,claude,,73,to_collect,
+stage-4f2-baseline-v1,2,92,Q19,nonbrand,microsoft_copilot,2,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,93,Q19,nonbrand,chatgpt_search,3,claude,,74,to_collect,
+stage-4f2-baseline-v1,2,94,Q19,nonbrand,google_ai_overviews,4,claude,,75,to_collect,
+stage-4f2-baseline-v1,2,95,Q19,nonbrand,gemini,5,claude,,76,to_collect,
+stage-4f2-baseline-v1,2,96,Q20,nonbrand,microsoft_copilot,1,,yes,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,97,Q20,nonbrand,chatgpt_search,2,claude,yes,77,to_collect,
+stage-4f2-baseline-v1,2,98,Q20,nonbrand,google_ai_overviews,3,claude,yes,78,to_collect,
+stage-4f2-baseline-v1,2,99,Q20,nonbrand,gemini,4,claude,yes,79,to_collect,
+stage-4f2-baseline-v1,2,100,Q20,nonbrand,perplexity,5,claude,yes,80,to_collect,
+stage-4f2-baseline-v1,2,101,Q21,nonbrand,chatgpt_search,1,claude,,81,to_collect,
+stage-4f2-baseline-v1,2,102,Q21,nonbrand,google_ai_overviews,2,claude,,82,to_collect,
+stage-4f2-baseline-v1,2,103,Q21,nonbrand,gemini,3,claude,,83,to_collect,
+stage-4f2-baseline-v1,2,104,Q21,nonbrand,perplexity,4,claude,,84,to_collect,
+stage-4f2-baseline-v1,2,105,Q21,nonbrand,microsoft_copilot,5,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,106,Q22,nonbrand,google_ai_overviews,1,claude,,85,to_collect,
+stage-4f2-baseline-v1,2,107,Q22,nonbrand,gemini,2,claude,,86,to_collect,
+stage-4f2-baseline-v1,2,108,Q22,nonbrand,perplexity,3,claude,,87,to_collect,
+stage-4f2-baseline-v1,2,109,Q22,nonbrand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,110,Q22,nonbrand,chatgpt_search,5,claude,,88,to_collect,
+stage-4f2-baseline-v1,2,111,Q23,nonbrand,gemini,1,claude,,89,to_collect,
+stage-4f2-baseline-v1,2,112,Q23,nonbrand,perplexity,2,claude,,90,to_collect,
+stage-4f2-baseline-v1,2,113,Q23,nonbrand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,114,Q23,nonbrand,chatgpt_search,4,claude,,91,to_collect,
+stage-4f2-baseline-v1,2,115,Q23,nonbrand,google_ai_overviews,5,claude,,92,to_collect,
+stage-4f2-baseline-v1,2,116,Q24,nonbrand,perplexity,1,claude,,93,to_collect,
+stage-4f2-baseline-v1,2,117,Q24,nonbrand,microsoft_copilot,2,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,118,Q24,nonbrand,chatgpt_search,3,claude,,94,to_collect,
+stage-4f2-baseline-v1,2,119,Q24,nonbrand,google_ai_overviews,4,claude,,95,to_collect,
+stage-4f2-baseline-v1,2,120,Q24,nonbrand,gemini,5,claude,,96,to_collect,
+stage-4f2-baseline-v1,2,121,Q25,nonbrand,microsoft_copilot,1,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,122,Q25,nonbrand,chatgpt_search,2,claude,,97,to_collect,
+stage-4f2-baseline-v1,2,123,Q25,nonbrand,google_ai_overviews,3,claude,,98,to_collect,
+stage-4f2-baseline-v1,2,124,Q25,nonbrand,gemini,4,claude,,99,to_collect,
+stage-4f2-baseline-v1,2,125,Q25,nonbrand,perplexity,5,claude,,100,to_collect,
+stage-4f2-baseline-v1,2,126,Q26,nonbrand,chatgpt_search,1,claude,,101,to_collect,
+stage-4f2-baseline-v1,2,127,Q26,nonbrand,google_ai_overviews,2,claude,,102,to_collect,
+stage-4f2-baseline-v1,2,128,Q26,nonbrand,gemini,3,claude,,103,to_collect,
+stage-4f2-baseline-v1,2,129,Q26,nonbrand,perplexity,4,claude,,104,to_collect,
+stage-4f2-baseline-v1,2,130,Q26,nonbrand,microsoft_copilot,5,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,131,Q27,nonbrand,google_ai_overviews,1,claude,,105,to_collect,
+stage-4f2-baseline-v1,2,132,Q27,nonbrand,gemini,2,claude,,106,to_collect,
+stage-4f2-baseline-v1,2,133,Q27,nonbrand,perplexity,3,claude,,107,to_collect,
+stage-4f2-baseline-v1,2,134,Q27,nonbrand,microsoft_copilot,4,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,135,Q27,nonbrand,chatgpt_search,5,claude,,108,to_collect,
+stage-4f2-baseline-v1,2,136,Q28,nonbrand,gemini,1,claude,,109,to_collect,
+stage-4f2-baseline-v1,2,137,Q28,nonbrand,perplexity,2,claude,,110,to_collect,
+stage-4f2-baseline-v1,2,138,Q28,nonbrand,microsoft_copilot,3,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,139,Q28,nonbrand,chatgpt_search,4,claude,,111,to_collect,
+stage-4f2-baseline-v1,2,140,Q28,nonbrand,google_ai_overviews,5,claude,,112,to_collect,
+stage-4f2-baseline-v1,2,141,Q29,nonbrand,perplexity,1,claude,,113,to_collect,
+stage-4f2-baseline-v1,2,142,Q29,nonbrand,microsoft_copilot,2,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,143,Q29,nonbrand,chatgpt_search,3,claude,,114,to_collect,
+stage-4f2-baseline-v1,2,144,Q29,nonbrand,google_ai_overviews,4,claude,,115,to_collect,
+stage-4f2-baseline-v1,2,145,Q29,nonbrand,gemini,5,claude,,116,to_collect,
+stage-4f2-baseline-v1,2,146,Q30,nonbrand,microsoft_copilot,1,,,,not_tested,"owner decision 2026-12-12: excluded from baseline, Copilot ~0.4% of AI chatbot referrals in Poland (StatCounter, Nov 2026)"
+stage-4f2-baseline-v1,2,147,Q30,nonbrand,chatgpt_search,2,claude,,117,to_collect,
+stage-4f2-baseline-v1,2,148,Q30,nonbrand,google_ai_overviews,3,claude,,118,to_collect,
+stage-4f2-baseline-v1,2,149,Q30,nonbrand,gemini,4,claude,,119,to_collect,
+stage-4f2-baseline-v1,2,150,Q30,nonbrand,perplexity,5,claude,,120,to_collect,
