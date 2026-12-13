@@ -5,7 +5,8 @@
   if (!settings || settings.dataset.initialized) return;
   settings.dataset.initialized = 'true';
 
-  const key = 'bruclean_consent_v1';
+  // v2: v1 was collected while analytics was disabled, so it cannot authorise GA4 (fresh consent required).
+  const key = 'bruclean_consent_v2';
   const lifetime = 180 * 24 * 60 * 60 * 1000;
   // Only GA4 (owner's own property) is active, and only after analytics consent. Approved 13.12.2026.
   const integrations = Object.freeze({ gtm: false, ga4: true, googleTag: false, googleAds: false, metaPixel: false });
@@ -13,7 +14,7 @@
   const disableFlag = 'ga-disable-' + measurementId;
 
   function validPreference(value) {
-    if (value?.version !== 1 || typeof value.analytics !== 'boolean' ||
+    if (value?.version !== 2 || typeof value.analytics !== 'boolean' ||
         typeof value.marketing !== 'boolean' || typeof value.updatedAt !== 'string') return false;
     const timestamp = new Date(value.updatedAt);
     const age = Date.now() - timestamp.getTime();
@@ -54,6 +55,10 @@
 
   // GA4 loads only after analytics consent. Revoking sets the official disable flag, so no further hits.
   let analyticsLoaded = false;
+  function analyticsAllowed() {
+    const allowed = validPreference(preference) && preference.analytics;
+    return allowed;
+  }
   function applyAnalytics() {
     const allowed = validPreference(preference) && preference.analytics;
     window[disableFlag] = !allowed;
@@ -70,6 +75,15 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('consent', 'default', consentMode());
     window.gtag('js', new Date());
+    // GA4 reads the address bar, so only utm_source/medium/campaign stay in it; other parameters
+    // (click IDs, anything a visitor pasted) are removed before the tag loads. The referrer is sent as an origin.
+    const kept = [...new URLSearchParams(location.search)].filter(([name]) => /^utm_(?:source|medium|campaign)$/.test(name));
+    const query = new URLSearchParams(kept).toString();
+    const clean = location.pathname + (query ? '?' + query : '') + location.hash;
+    if (clean !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', clean);
+    let referrer = '';
+    try { referrer = document.referrer ? new URL(document.referrer).origin + '/' : ''; } catch { referrer = ''; }
+    window.gtag('set', { page_referrer: referrer });
     window.gtag('config', measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false });
     const script = document.createElement('script');
     script.async = true;
@@ -79,6 +93,10 @@
 
   // Events carry no personal data: no names, phone numbers or form content.
   function track(name) {
+    if (!analyticsAllowed()) {
+      window[disableFlag] = true;
+      return;
+    }
     if (analyticsLoaded && !window[disableFlag]) window.gtag('event', name);
   }
   document.addEventListener('click', event => {
@@ -94,11 +112,15 @@
     for (const storageName of ['localStorage', 'sessionStorage']) {
       try {
         window[storageName].removeItem('bruclean_cookie_consent');
+        window[storageName].removeItem('bruclean_consent_v1');
       } catch {
         // Browsing and the in-page controls remain available without storage.
       }
     }
-    const optionalCookie = /^(?:_ga(?:_[A-Z0-9]+)?|_gid|_gat(?:_[\w-]+)?|_gac_[\w-]+|_gcl_[\w-]+|_fbp|_fbc)$/i;
+    const analyticsCookie = /^(?:_ga(?:_[A-Z0-9]+)?|_gid|_gat(?:_[\w-]+)?)$/i;
+    const marketingCookie = /^(?:_gac_[\w-]+|_gcl_[\w-]+|_fbp|_fbc)$/i;
+    const keepAnalytics = analyticsAllowed();
+    const optionalCookie = { test: name => marketingCookie.test(name) || (!keepAnalytics && analyticsCookie.test(name)) };
     const paths = new Set(['/']);
     let path = '';
     for (const segment of location.pathname.split('/').filter(Boolean)) {
@@ -184,7 +206,7 @@
   let dialogOpener;
   function save(allowAnalytics, allowMarketing, origin) {
     preference = {
-      version: 1, analytics: allowAnalytics, marketing: allowMarketing,
+      version: 2, analytics: allowAnalytics, marketing: allowMarketing,
       updatedAt: new Date().toISOString(),
     };
     try {
