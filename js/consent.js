@@ -7,8 +7,10 @@
 
   const key = 'bruclean_consent_v1';
   const lifetime = 180 * 24 * 60 * 60 * 1000;
-  // Activation needs a reviewed code change. This registry has no loader.
-  const integrations = Object.freeze({ gtm: false, ga4: false, googleTag: false, googleAds: false, metaPixel: false });
+  // Only GA4 (owner's own property) is active, and only after analytics consent. Approved 13.12.2026.
+  const integrations = Object.freeze({ gtm: false, ga4: true, googleTag: false, googleAds: false, metaPixel: false });
+  const measurementId = 'G-51PNVH2740';
+  const disableFlag = 'ga-disable-' + measurementId;
 
   function validPreference(value) {
     if (value?.version !== 1 || typeof value.analytics !== 'boolean' ||
@@ -46,10 +48,47 @@
     });
   }
 
-  // This is a local snapshot for future Basic Consent Mode wiring. No dataLayer or network traffic.
   Object.defineProperty(window, 'brucleanConsent', {
     value: Object.freeze({ integrations, getConsentMode: consentMode }),
   });
+
+  // GA4 loads only after analytics consent. Revoking sets the official disable flag, so no further hits.
+  let analyticsLoaded = false;
+  function applyAnalytics() {
+    const allowed = validPreference(preference) && preference.analytics;
+    window[disableFlag] = !allowed;
+    if (!allowed) {
+      if (analyticsLoaded) window.gtag('consent', 'update', { analytics_storage: 'denied' });
+      return;
+    }
+    if (analyticsLoaded) {
+      window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      return;
+    }
+    analyticsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', consentMode());
+    window.gtag('js', new Date());
+    window.gtag('config', measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.append(script);
+  }
+
+  // Events carry no personal data: no names, phone numbers or form content.
+  function track(name) {
+    if (analyticsLoaded && !window[disableFlag]) window.gtag('event', name);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+    const href = link.getAttribute('href');
+    if (href.startsWith('tel:')) track('click_phone');
+    else if (/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//.test(href)) track('click_whatsapp');
+  });
+  window.addEventListener('bruclean:lead', () => track('generate_lead'));
 
   function clearLegacyTracking() {
     for (const storageName of ['localStorage', 'sessionStorage']) {
@@ -91,7 +130,7 @@
   banner.setAttribute('aria-labelledby', 'privacy-banner-title');
   banner.innerHTML = `
     <h2 id="privacy-banner-title">Ustawienia prywatności</h2>
-    <p>Niezbędne technologie umożliwiają działanie strony. Analityka i marketing są obecnie wyłączone. Preferencje możesz zmienić w dowolnym momencie w stopce.</p>
+    <p>Niezbędne technologie umożliwiają działanie strony. Analityka (Google Analytics 4) działa tylko po Twojej zgodzie, marketing jest wyłączony. Preferencje możesz zmienić w dowolnym momencie w stopce.</p>
     <div class="privacy-actions">
       <button type="button" data-choice="all">Zaakceptuj wszystkie</button>
       <button type="button" data-choice="none">Odrzuć opcjonalne</button>
@@ -105,12 +144,12 @@
   dialog.setAttribute('aria-describedby', 'privacy-settings-summary');
   dialog.innerHTML = `
     <h2 id="privacy-settings-title">Ustawienia prywatności</h2>
-    <p id="privacy-settings-summary">Zgoda dotyczy wybranych kategorii. Obecne integracje analityczne i marketingowe są wyłączone także po zapisaniu zgody.</p>
+    <p id="privacy-settings-summary">Zgoda dotyczy wybranych kategorii. Zgoda analityczna włącza Google Analytics 4 bez sygnałów reklamowych. Integracje marketingowe pozostają wyłączone.</p>
     <fieldset>
       <legend>Kategorie</legend>
       <p><strong>Niezbędne</strong> — zawsze dostępne, w tym zapis preferencji, formularz i czat.</p>
       <label><input type="checkbox" name="analytics"> Analityczne</label>
-      <p>Pomiar korzystania ze strony po sprawdzeniu i odrębnym uruchomieniu integracji.</p>
+      <p>Google Analytics 4: statystyki odwiedzin oraz zdarzenia wysłania formularza i kliknięcia telefonu lub WhatsApp, bez danych z formularza.</p>
       <label><input type="checkbox" name="marketing"> Marketingowe</label>
       <p>Opcjonalny pomiar reklam po sprawdzeniu i odrębnym uruchomieniu integracji.</p>
     </fieldset>
@@ -154,6 +193,7 @@
       // Keep the explicit selection in memory only.
     }
     clearLegacyTracking();
+    applyAnalytics();
     if (dialog.open) dialog.close();
     hideBanner(origin);
   }
@@ -189,6 +229,8 @@
     banner.hidden = Boolean(preference);
     if (dialog.open) showPreferences();
     clearLegacyTracking();
+    applyAnalytics();
   });
   clearLegacyTracking();
+  applyAnalytics();
 })();

@@ -56,6 +56,7 @@ async function setup(browser, width, { skipMedia = false, ...options } = {}) {
     serviceWorkers: 'block', ...options,
   });
   const errors = [];
+  const attempts = [];
   let workerStatus = 200;
   await context.route('**/*', async route => {
     const req = route.request();
@@ -74,7 +75,10 @@ async function setup(browser, width, { skipMedia = false, ...options } = {}) {
         json: { reply: 'Odpowiedź testowa z atrapy' },
       });
     }
-    if (isTracking(url)) records.optionalAttempted.push(url.hostname + url.pathname);
+    if (isTracking(url)) {
+      records.optionalAttempted.push(url.hostname + url.pathname);
+      attempts.push(url.hostname + url.pathname);
+    }
     else if (['fonts.googleapis.com', 'fonts.gstatic.com'].includes(url.hostname)) records.fontAttemptsBlocked++;
     else records.unexpected.push(req.method() + ' ' + url.origin + url.pathname);
     return route.abort();
@@ -83,7 +87,7 @@ async function setup(browser, width, { skipMedia = false, ...options } = {}) {
     if (isTracking(new URL(response.url()))) records.optionalCompleted.push(response.url());
   });
   context.on('page', child => child.on('pageerror', error => errors.push(error.message)));
-  return { context, errors, setFailure: () => { workerStatus = 500; } };
+  return { context, errors, attempts, setFailure: () => { workerStatus = 500; } };
 }
 
 async function visit(page, path) {
@@ -96,14 +100,19 @@ async function assertState(page, { analytics = false, marketing = false, stored 
     cookies: document.cookie, local: localStorage.getItem(key),
     mode: window.brucleanConsent?.getConsentMode(),
     registry: window.brucleanConsent?.integrations,
-    dormant: !window.gtag && !window.fbq && !window.dataLayer && !window.google_tag_manager,
+    ga4: typeof window.gtag === 'function' && Array.isArray(window.dataLayer),
+    ga4Disabled: window['ga-disable-G-51PNVH2740'] === true,
+    others: !window.fbq && !window.google_tag_manager,
     modules: document.querySelectorAll('script[src="/js/consent.js"]').length,
     panels: document.querySelectorAll('.privacy-banner').length,
     iframes: document.querySelectorAll('iframe').length,
   }), key);
   assert.deepEqual(state.mode, { ...deny, analytics_storage: analytics ? 'granted' : 'denied' });
-  assert.deepEqual(state.registry, { gtm: false, ga4: false, googleTag: false, googleAds: false, metaPixel: false });
-  assert(state.dormant && state.modules === 1 && state.panels === 1 && state.iframes === 0);
+  assert.deepEqual(state.registry, { gtm: false, ga4: true, googleTag: false, googleAds: false, metaPixel: false });
+  // GA4 runs only with analytics consent; without it either nothing is loaded or the disable flag is set.
+  if (analytics) assert(state.ga4 && !state.ga4Disabled);
+  else assert(!state.ga4 || state.ga4Disabled);
+  assert(state.others && state.modules === 1 && state.panels === 1 && state.iframes === 0);
   assert(!/(?:^|;\s*)(?:_ga|_gcl_[^=]+|_fbp|_fbc)=/.test(state.cookies));
   if (stored) {
     const value = JSON.parse(state.local);
@@ -162,7 +171,7 @@ try {
     await Promise.all(Array.from({ length: 4 }, async () => {
       while (cursor < paths.length) {
         const path = paths[cursor++];
-        const { context, errors } = await setup(browser, width, { skipMedia: true });
+        const { context, errors, attempts } = await setup(browser, width, { skipMedia: true });
         const page = await context.newPage();
         await visit(page, path);
         await banner(page).waitFor({ state: 'visible' });
@@ -172,6 +181,7 @@ try {
         await assertState(page);
         await noOverflow(page);
         assert.deepEqual(errors, []);
+        assert.deepEqual(attempts, [], 'no analytics request without consent: ' + path);
         visits.cleanAndReject++;
         await context.close();
       }
@@ -186,6 +196,7 @@ try {
       assert.equal(await staticPage.locator('.privacy-banner, iframe').count(), 0);
       visits.noJavaScript++;
     }
+    assert.deepEqual(jsOff.attempts, []);
     await jsOff.context.close();
     console.log(width + 'px no-JavaScript sweep complete');
 
@@ -220,6 +231,15 @@ try {
     await accept(dialog(page));
     await page.reload({ waitUntil: 'domcontentloaded' });
     await assertState(page, { analytics: true, marketing: true });
+    // Events carry only their name, no form or contact data.
+    const events = await page.evaluate(() => {
+      window.addEventListener('click', event => event.preventDefault());
+      document.querySelector('a[href^="tel:"]').click();
+      document.querySelector('a[href^="https://wa.me/"]').click();
+      window.dispatchEvent(new Event('bruclean:lead'));
+      return window.dataLayer.filter(entry => entry[0] === 'event').map(entry => Array.from(entry));
+    });
+    assert.deepEqual(events, [['event', 'click_phone'], ['event', 'click_whatsapp'], ['event', 'generate_lead']]);
 
     for (const path of representatives) {
       await visit(page, path);
@@ -246,6 +266,12 @@ try {
     await settings(page);
     await reject(dialog(page));
     await other.waitForFunction(() => window.brucleanConsent?.getConsentMode().analytics_storage === 'denied');
+    const afterRevoke = await page.evaluate(() => {
+      const before = window.dataLayer.length;
+      window.dispatchEvent(new Event('bruclean:lead'));
+      return window.dataLayer.length - before;
+    });
+    assert.equal(afterRevoke, 0, 'no events after consent is withdrawn');
     await assertState(other);
     await assertState(page);
     assert.deepEqual((await cases.context.cookies()).map(c => c.name), ['essential-fixture']);
@@ -267,6 +293,7 @@ try {
       await banner(page).waitFor({ state: 'visible' });
       assert.deepEqual(await page.evaluate(() => window.brucleanConsent.getConsentMode()), deny);
       assert.equal(await page.evaluate(key => localStorage.getItem(key), legacyKey), null);
+      assert.deepEqual(fixture.attempts, [], 'expired or legacy consent must not load analytics');
       await fixture.context.close();
     }
 
@@ -335,7 +362,8 @@ try {
   assert.equal(visits.cleanAndReject, 118);
   assert.equal(visits.noJavaScript, 118);
   assert.deepEqual(records.mockedWorkers, { '/lead': 4, '/chat': 2 });
-  assert.deepEqual(records.optionalAttempted, [], 'an intercepted tracking attempt is a regression');
+  // The only permitted optional request is the GA4 loader, and only in contexts that granted consent.
+  assert(records.optionalAttempted.every(url => url === 'www.googletagmanager.com/gtag/js'), 'unexpected tracking attempt');
   assert.deepEqual(records.optionalCompleted, []);
   assert.deepEqual(records.unexpected, []);
   console.log('Consent verified:', JSON.stringify({ visits, ...records, screenshots }));
