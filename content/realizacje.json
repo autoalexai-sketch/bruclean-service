@@ -512,5 +512,91 @@
     "ownerPhotoAuthorshipConfirmed": true,
     "photoPrivacyReviewed": true,
     "publicationScope": "anonymous"
+  },
+  {
+    "id": "kostka-sciezka-ogrod",
+    "slug": "mycie-sciezki-z-kostki-w-ogrodzie",
+    "title": "Mycie ścieżki z kostki w ogrodzie",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Ścieżka z kostki brukowej",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie ścieżki w części pokazanej na zdjęciach.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-sciezka-ogrod-przed.webp",
+      "alt": "Mycie ścieżki z kostki w ogrodzie przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-sciezka-ogrod-po.webp",
+      "alt": "Mycie ścieżki z kostki w ogrodzie po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Właściciel potwierdził: własny obiekt, zgoda na publikację zdjęć. Kolaże z PR #35 podzielone na pary."
+      }
+    ],
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
+    "draftText": "Mycie ścieżki z kostki prowadzącej przez ogród do domu.",
+    "summary": "Mycie ścieżki z kostki prowadzącej przez ogród do domu.",
+    "beforeText": "Między kostkami rosną chwasty, a nawierzchnia jest pokryta jasnym nalotem.",
+    "visibleEffect": "Na drugim zdjęciu fugi są czyste, a kostka ma jednolity, ciemniejszy kolor.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": true,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
+  },
+  {
+    "id": "kostka-wjazd-brama",
+    "slug": "mycie-wjazdu-z-kostki-przy-bramie",
+    "title": "Mycie wjazdu z kostki przy bramie",
+    "service": "/uslugi/mycie-kostki-brukowej.html",
+    "category": "nawierzchnie",
+    "objectType": "Wjazd z kostki brukowej",
+    "location": null,
+    "completionDate": null,
+    "scopeOfWork": "Mycie wjazdu w części pokazanej na zdjęciach.",
+    "method": null,
+    "result": null,
+    "beforeImage": {
+      "path": "/images/realizacje/ba/kostka-wjazd-brama-przed.webp",
+      "alt": "Mycie wjazdu z kostki przy bramie przed czyszczeniem",
+      "caption": "Przed czyszczeniem"
+    },
+    "afterImage": {
+      "path": "/images/realizacje/ba/kostka-wjazd-brama-po.webp",
+      "alt": "Mycie wjazdu z kostki przy bramie po czyszczeniu",
+      "caption": "Po czyszczeniu"
+    },
+    "processImages": [],
+    "evidence": [
+      {
+        "source": "index.html#realizacje",
+        "note": "Właściciel potwierdził: własny obiekt, zgoda na publikację zdjęć. Kolaże z PR #35 podzielone na pary."
+      }
+    ],
+    "verificationStatus": "verified",
+    "publicationStatus": "approved",
+    "draftText": "Mycie wjazdu z kostki przy bramie i odwodnieniu liniowym.",
+    "summary": "Mycie wjazdu z kostki przy bramie i odwodnieniu liniowym.",
+    "beforeText": "Na kostce widać chwasty w fugach i jasny, nierówny nalot.",
+    "visibleEffect": "Na drugim zdjęciu nawierzchnia jest czysta, bez roślin w fugach.",
+    "ownerVisualConfirmation": true,
+    "photoPublicationRightsConfirmed": true,
+    "photoAssignmentConfirmed": false,
+    "objectGroup": null,
+    "ownerPhotoAuthorshipConfirmed": true,
+    "photoPrivacyReviewed": true,
+    "publicationScope": "anonymous"
   }
 ]

@@ -204,7 +204,9 @@
       "/realizacje/mycie-podjazdu-przy-domu.html",
       "/realizacje/mycie-podjazdu-z-dekoracyjnym-kolem.html",
       "/realizacje/mycie-sciezki-i-podestu.html",
-      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html"
+      "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
+      "/realizacje/mycie-sciezki-z-kostki-w-ogrodzie.html",
+      "/realizacje/mycie-wjazdu-z-kostki-przy-bramie.html"
     ],
     "relatedB2BPages": [
       "/dla-biznesu/"
@@ -325,7 +327,9 @@
       "/realizacje/czyszczenie-tarasu-z-plyt.html",
       "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
       "/realizacje/mycie-sciezki-i-podestu.html",
-      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "/realizacje/mycie-sciezki-z-kostki-w-ogrodzie.html",
+      "/realizacje/mycie-wjazdu-z-kostki-przy-bramie.html"
     ],
     "pageType": "service",
     "primaryTopic": "Mycie i czyszczenie kostki brukowej Kraków",
@@ -347,7 +351,9 @@
       "/realizacje/czyszczenie-tarasu-z-plyt.html",
       "/realizacje/mycie-sciezki-z-kostki-przy-budynku.html",
       "/realizacje/mycie-sciezki-i-podestu.html",
-      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html"
+      "/realizacje/mycie-chodnika-wzdluz-ogrodzenia.html",
+      "/realizacje/mycie-sciezki-z-kostki-w-ogrodzie.html",
+      "/realizacje/mycie-wjazdu-z-kostki-przy-bramie.html"
     ],
     "relatedB2BPages": [],
     "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania realizacji.",
@@ -2322,6 +2328,82 @@
     ],
     "emptyFieldReason": {
       "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
+  },
+  {
+    "path": "/realizacje/mycie-sciezki-z-kostki-w-ogrodzie.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie ścieżki z kostki w ogrodzie?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie ścieżki z kostki w ogrodzie",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-sciezki-z-kostki-w-ogrodzie.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
+    }
+  },
+  {
+    "path": "/realizacje/mycie-wjazdu-z-kostki-przy-bramie.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "proof",
+    "question": "Co pokazuje dokumentacja: Mycie wjazdu z kostki przy bramie?",
+    "next": [
+      "/uslugi/mycie-kostki-brukowej.html",
+      "/realizacje/"
+    ],
+    "pageType": "case-study",
+    "primaryTopic": "Mycie wjazdu z kostki przy bramie",
+    "secondaryTopics": [
+      "Krótko o realizacji",
+      "Stan przed pracami",
+      "Zakres prac"
+    ],
+    "primarySearchIntent": "proof",
+    "targetAudience": "Osoby szukające udokumentowanego przykładu podobnej pracy.",
+    "evidenceBoundaries": "Zdjęcia i opisy dokumentują stan widoczny przed i po pracach; bez identyfikacji miasta, klienta, parametrów lub gwarancji wyniku.",
+    "relatedServices": [
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Miejsce zlecenia nieustalone w publicznym opisie.",
+    "primaryConversionPath": [
+      "/realizacje/mycie-wjazdu-z-kostki-przy-bramie.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
+      "relatedCaseStudies": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony.",
       "relatedB2BPages": "Brak bezpośrednio przydatnej i udokumentowanej relacji dla głównej intencji tej strony."
     }
   }
