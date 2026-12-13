@@ -323,16 +323,7 @@ try {
   }
   const module = readFileSync('js/consent.js', 'utf8');
   new Script(module, { filename: 'js/consent.js' });
-  // GA4 G-51PNVH2740 is the only approved loader (owner decision 13.12.2026), gated by analytics consent.
-  const moduleWithoutGa4 = module
-    .replace(/'https:\/\/www\.googletagmanager\.com\/gtag\/js\?id='/g, '')
-    .replace(/\bwindow\.gtag\s*\(/g, 'ga4(');
-  if (trackerPattern.test(moduleWithoutGa4)) report('js/consent.js', 'unapproved tracking loader detected');
-  const ids = module.match(/\b(?:G|GT|GTM|AW)-[A-Z0-9]{6,}\b/g) ?? [];
-  if (ids.some(id => id !== 'G-51PNVH2740')) report('js/consent.js', 'unapproved measurement ID');
-  if (!/const allowed = validPreference\(preference\) && preference\.analytics;/.test(module)) {
-    report('js/consent.js', 'GA4 must stay gated by analytics consent');
-  }
+  if (trackerPattern.test(module)) report('js/consent.js', 'optional tracking loader detected');
 } catch (error) {
   report('consent', error.message);
 }
