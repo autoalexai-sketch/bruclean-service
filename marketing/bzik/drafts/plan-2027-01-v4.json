@@ -864,8 +864,8 @@
   "voiceover": {
     "decision": "Alexander, 2026-12-16: voiceover for all reels and Instagram stories, effective 2026-12-16",
     "language": "pl",
-    "voice": "calm low male (avocado_v2:qvd_00325)",
-    "speed": 92,
+    "voice": "low male (avocado_v2:qvd_00325)",
+    "speed": 108,
     "tts_brand_spelling": "Bruklin Serwis",
     "written_brand": "BruClean Service",
     "reels": "voice over original video, original audio ducked to ~15%, voice ends before video ends, caption unchanged",
