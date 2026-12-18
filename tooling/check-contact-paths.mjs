@@ -1,86 +1,195 @@
 // T-019: sprawdza ścieżki kontaktu (tel na pierwszym ekranie, wybór usługi, wysyłka z mockiem).
-// Uruchom: npm run check:contact [katalog-na-zrzuty]. Nie wysyła żadnych prawdziwych zgłoszeń.
+// Uruchom: npm run check:contact [katalog-na-zrzuty]. Nie wysyła żadnych prawdziwych zgłoszeń:
+// żądania do Workera są przechwytywane, a serwer testowy słucha tylko na 127.0.0.1.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import http from 'node:http';
-import { join, extname } from 'node:path';
-import { execSync } from 'node:child_process';
-const root = process.cwd();
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json' };
-const server = http.createServer((req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (p.endsWith('/')) p += 'index.html';
-  const f = join(root, p);
-  if (!f.startsWith(root) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); }
-  res.writeHead(200, { 'content-type': types[extname(f)] || 'application/octet-stream' });
-  fs.createReadStream(f).pipe(res);
-}).listen(0);
-const base = 'http://localhost:' + server.address().port;
+import { extname, isAbsolute, join, relative, resolve } from 'node:path';
+
+const root = resolve(process.cwd());
 const outDir = process.argv[2];
-const target = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html', '/dla-biznesu/zarzadcy-nieruchomosci.html', '/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html', '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html', '/uslugi/naprawa-elewacji.html'];
-let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log('FAIL', m); } };
-  const b = await chromium.launch({ executablePath: process.env.CONTACT_CHROMIUM || process.env.CONSENT_CHROMIUM || undefined });
-  const real = [];
-  for (const [w, h] of [[360, 740], [390, 844], [1440, 900]]) {
-    const ctx = await b.newContext({ viewport: { width: w, height: h } });
-    await ctx.route(/workers\.dev/, r => { real.push(r.request().url()); r.abort(); });
-    await ctx.route(/fonts\.g|google/, r => r.abort());
-    for (const p of target) {
-      const pg = await ctx.newPage();
-      await pg.goto(base + p, { waitUntil: 'domcontentloaded' });
-      const r = await pg.evaluate(() => {
-        const vis = a => { const r = a.getBoundingClientRect(), s = getComputedStyle(a); return r.width > 0 && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight && s.visibility !== 'hidden'; };
-        const tel = [...document.querySelectorAll('a[href^="tel:"]')].filter(vis);
-        return { tel: tel.length, telHref: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, telH: tel.map(a => Math.round(a.getBoundingClientRect().height)) };
-      });
-      ok(r.tel >= 1, `${w} ${p} tel in first screen`);
-      ok(r.telHref.every(x => x === 'tel:+48797584863'), `${w} ${p} tel number`);
-      ok(r.overflow <= 0, `${w} ${p} horizontal overflow ${r.overflow}`);
-      console.log(w, p, 'tel_first_screen=' + r.tel, 'heights=' + r.telH.join(','), 'overflow=' + r.overflow);
-      if (outDir && w !== 1440) await pg.screenshot({ path: `${outDir}/${w}${p.replace(/\W+/g, '_')}.png` });
-      await pg.close();
-    }
-    await ctx.close();
+const phone = 'tel:+48797584863';
+
+// Strony z kluczem usługi, którą formularz ma wybrać po kliknięciu „Wycena” / „Kontakt”.
+const pageKeys = {
+  'uslugi/mycie-kostki-brukowej.html': 'kostka',
+  'uslugi/mycie-elewacji.html': 'elewacje',
+  'uslugi/mycie-dachow.html': 'dachy',
+  'uslugi/prace-wysokosciowe.html': 'wysokosciowe',
+  'uslugi/czyszczenie-rynien.html': 'rynny',
+  'uslugi/czyszczenie-przemyslowe.html': 'przemyslowe',
+  'uslugi/malowanie-impregnacja.html': 'malowanie',
+  'uslugi/sprzatanie-pomieszczen.html': 'sprzatanie',
+  'uslugi/montaz-plotkow-sniegowych.html': 'plotki',
+  'uslugi/odsniezanie-dachow.html': 'odsniezanie',
+  'uslugi/mycie-okien.html': 'okna',
+  'uslugi/lokalizacja-nieszczelnosci-dachow.html': 'nieszczelnosci',
+  'uslugi/naprawa-uszczelnianie-dachow.html': 'naprawa-dachu',
+  'uslugi/naprawa-elewacji.html': 'naprawa-elewacji',
+  'lokalizacje/mycie-dachow-skawina.html': 'dachy',
+  'lokalizacje/mycie-dachow-wieliczka.html': 'dachy',
+  'lokalizacje/mycie-elewacji-skawina.html': 'elewacje',
+  'lokalizacje/mycie-elewacji-wieliczka.html': 'elewacje',
+  'lokalizacje/mycie-kostki-brukowej-skawina.html': 'kostka',
+  'lokalizacje/mycie-kostki-brukowej-wieliczka.html': 'kostka',
+  'dla-biznesu/index.html': 'obsluga',
+  'dla-biznesu/wspolnoty-mieszkaniowe.html': 'obsluga',
+  'dla-biznesu/zarzadcy-nieruchomosci.html': 'obsluga',
+  'dla-biznesu/obiekty-komercyjne-i-przemyslowe.html': 'obsluga',
+};
+
+// Oczekiwana pozycja formularza: [wartość service-type wysyłana do Workera, nazwa usługi].
+// Stare wartości bez zmian; nowe pozycje wysyłają „inne” i nazwę w wiadomości.
+const options = {
+  kostka: ['kostka', 'Mycie i impregnacja kostki brukowej'],
+  elewacje: ['elewacje', 'Mycie elewacji'],
+  dachy: ['dachy', 'Mycie dachów'],
+  okna: ['inne', 'Mycie okien i przeszkleń'],
+  rynny: ['inne', 'Czyszczenie i naprawa rynien'],
+  nieszczelnosci: ['inne', 'Lokalizacja nieszczelności dachu (przeciek)'],
+  'naprawa-dachu': ['inne', 'Naprawa i uszczelnianie dachu'],
+  'naprawa-elewacji': ['inne', 'Drobne naprawy elewacji'],
+  renowacja: ['renowacja', 'Renowacja murów, kamienia, cegły'],
+  wysokosciowe: ['wysokosciowe', 'Prace wysokościowe i alpinizm'],
+  malowanie: ['malowanie', 'Malowanie fasad / obiektów'],
+  piaskowanie: ['piaskowanie', 'Piaskowanie'],
+  przemyslowe: ['inne', 'Czyszczenie przemysłowe / hal'],
+  sprzatanie: ['sprzatanie', 'Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)'],
+  obsluga: ['inne', 'Obsługa budynku (wspólnota, zarządca, firma)'],
+  ptaki: ['inne', 'Zabezpieczenie przed ptakami'],
+  plotki: ['inne', 'Montaż płotków i haków śniegowych'],
+  odsniezanie: ['inne', 'Odśnieżanie dachów i usuwanie sopli'],
+  inne: ['inne', 'Inne / Zlecenie indywidualne'],
+};
+
+// Strony, na których telefon ma być widoczny bez przewijania.
+const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',
+  '/dla-biznesu/zarzadcy-nieruchomosci.html', '/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html',
+  '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
+  '/uslugi/naprawa-elewacji.html'];
+const viewports = [[320, 640], [360, 740], [390, 844], [1024, 768], [1279, 800], [1440, 900]];
+
+let fail = 0;
+const ok = (condition, message) => { if (!condition) { fail++; console.log('FAIL', message); } };
+
+// Statyczne źródła: każda strona z listy linkuje do formularza wyłącznie właściwym kluczem.
+for (const [file, key] of Object.entries(pageKeys)) {
+  const html = fs.readFileSync(join(root, file), 'utf8');
+  const links = [...html.matchAll(/href="([^"]*#kontakt)"/g)].map(m => m[1]);
+  ok(links.length > 0, `${file}: brak linku do formularza`);
+  ok(links.every(href => href === `/?usluga=${key}#kontakt`), `${file}: linki ${[...new Set(links)].join(', ')} zamiast /?usluga=${key}#kontakt`);
+}
+
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
+  '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.json': 'application/json' };
+const server = http.createServer((req, res) => {
+  let path = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
+  if (path.endsWith('/')) path += 'index.html';
+  const file = resolve(root, '.' + path);
+  const inside = relative(root, file);
+  if (!inside || inside.startsWith('..') || isAbsolute(inside) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    res.writeHead(404); return res.end();
   }
-  // Preselect: every ?usluga= link on the site maps to an option
-  const ctx = await b.newContext({ viewport: { width: 390, height: 844 } });
-  const posted = [];
-  await ctx.route(/workers\.dev\/lead/, async r => { posted.push(r.request().postData()); await r.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' }); });
-  await ctx.route(/workers\.dev\/(?!lead)|fonts\.g|google/, r => r.abort());
-  const keys = new Map();
-  for (const f of execSync('git ls-files "*.html"', { cwd: root }).toString().trim().split('\n')) {
-    for (const m of fs.readFileSync(join(root, f), 'utf8').matchAll(/href="\/\?usluga=([^"#]+)#kontakt"/g)) keys.set(m[1], f);
+  res.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream' });
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise(done => server.listen(0, '127.0.0.1', done));
+const base = 'http://127.0.0.1:' + server.address().port;
+
+const browser = await chromium.launch({ executablePath: process.env.CONTACT_CHROMIUM || process.env.CONSENT_CHROMIUM || undefined });
+const realWorker = [];
+const blockExternal = async context => {
+  await context.route(/workers\.dev/, route => { realWorker.push(route.request().url()); route.abort(); });
+  await context.route(/fonts\.g|google/, route => route.abort());
+};
+
+for (const [width, height] of viewports) {
+  const context = await browser.newContext({ viewport: { width, height } });
+  await blockExternal(context);
+  for (const path of firstScreen) {
+    const page = await context.newPage();
+    await page.goto(base + path, { waitUntil: 'domcontentloaded' });
+    const result = await page.evaluate(() => {
+      const visible = a => { const r = a.getBoundingClientRect(), s = getComputedStyle(a);
+        return r.width > 0 && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight && s.visibility !== 'hidden'; };
+      const tel = [...document.querySelectorAll('a[href^="tel:"]')].filter(visible);
+      // Nagłówek (zmieniany w T-019) nie może wychodzić poza ekran ani przewijać się w poziomie.
+      const header = document.querySelector('header');
+      const shown = [...header.querySelectorAll('a, button, img, span')]
+        .filter(e => e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }));
+      const headerOverflow = Math.max(0, ...shown.map(e => Math.round(e.getBoundingClientRect().right - innerWidth)));
+      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow };
+    });
+    ok(result.hrefs.length >= 1, `${width} ${path}: brak telefonu na pierwszym ekranie`);
+    ok(result.hrefs.every(href => href === phone), `${width} ${path}: inny numer ${result.hrefs}`);
+    ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
+    // 320 px: strona główna ma wcześniejsze przewijanie 15 px poza nagłówkiem (jest też na main) — zgłoszone osobno.
+    if (width >= 360) ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
+    console.log(width, path, 'tel=' + result.hrefs.length, 'overflow=' + result.overflow, 'header=' + result.headerOverflow);
+    if (outDir && width <= 390) await page.screenshot({ path: `${outDir}/${width}${path.replace(/\W+/g, '_')}.png` });
+    await page.close();
   }
-  const pg = await ctx.newPage();
-  for (const [k, f] of keys) {
-    await pg.goto(`${base}/?usluga=${k}#kontakt`, { waitUntil: 'domcontentloaded' });
-    const sel = await pg.$eval('#service-type', s => ({ key: s.selectedOptions[0].dataset.usluga, val: s.value, sum: document.getElementById('sum-service').textContent }));
-    ok(sel.key === k, `preselect ${k} (from ${f}) got ${sel.key}`);
-    console.log('preselect', k, '→', sel.val, '|', sel.sum);
-  }
-  await pg.goto(`${base}/?usluga=nieznana#kontakt`); ok(await pg.$eval('#service-type', s => s.selectedIndex) === 0, 'unknown key keeps default');
-  await pg.goto(`${base}/#kontakt`); ok(await pg.$eval('#service-type', s => s.selectedIndex) === 0, 'no key keeps default');
-  // Mocked submission
-  await pg.goto(`${base}/?usluga=rynny#kontakt`);
-  await pg.fill('#name', 'TEST T-019 (mock)'); await pg.fill('#phone', '000000000');
-  await pg.click('#contact-form [type=submit]');
-  await pg.waitForTimeout(500);
-  const body = posted[0] || '';
-  ok(/name="service-type"\r\n\r\ninne\r\n/.test(body), 'service-type stays compatible (inne)');
-  ok(/Usługa: Czyszczenie i naprawa rynien/.test(body), 'message carries service name');
-  ok(await pg.isVisible('#form-success'), 'success message shown on mocked 200');
-  await pg.goto(`${base}/?usluga=dachy#kontakt`);
-  await pg.fill('#name', 'TEST'); await pg.fill('#phone', '000000000'); await pg.click('#contact-form [type=submit]'); await pg.waitForTimeout(400);
-  ok(/name="service-type"\r\n\r\ndachy\r\n/.test(posted[1] || ''), 'legacy value unchanged (dachy)');
-  // honeypot
-  await pg.goto(`${base}/#kontakt`); await pg.evaluate(() => document.getElementById('website').value = 'bot');
-  await pg.fill('#name', 'x'); await pg.fill('#phone', '1'); await pg.click('#contact-form [type=submit]'); await pg.waitForTimeout(300);
-  ok(posted.length === 2, 'honeypot blocks submit');
-  // keyboard: call button reachable by Tab on mobile home
-  await pg.goto(`${base}/`); let found = false;
-  for (let i = 0; i < 6 && !found; i++) { await pg.keyboard.press('Tab'); found = await pg.evaluate(() => document.activeElement?.getAttribute('aria-label') === 'Zadzwoń: +48 797 584 863'); }
-  ok(found, 'call button reachable by keyboard');
-  console.log('mock posts:', posted.length, 'real worker requests:', real.length, 'keys:', keys.size);
-  ok(real.length === 0, 'no real worker requests');
-  console.log(fail ? `${fail} FAILED` : 'ALL PASS');
-  await b.close(); server.close(); process.exit(fail ? 1 : 0);
+  await context.close();
+}
+
+const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+const posted = [];
+await context.route(/workers\.dev\/lead/, async route => {
+  posted.push(route.request().postData() || '');
+  await route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' });
+});
+await context.route(/workers\.dev\/(?!lead)/, route => { realWorker.push(route.request().url()); route.abort(); });
+await context.route(/fonts\.g|google/, route => route.abort());
+const page = await context.newPage();
+const field = (body, name) => body.match(new RegExp(`name="${name}"\\r\\n\\r\\n([\\s\\S]*?)\\r\\n--`))?.[1];
+
+// Formularz zawiera dokładnie oczekiwane pozycje.
+await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+const listed = await page.$$eval('#service-type option', list => list.map(o => [o.dataset.usluga, o.value, o.textContent.trim()]));
+ok(JSON.stringify(listed) === JSON.stringify(Object.entries(options).map(([k, [v, t]]) => [k, v, t])), 'lista pozycji formularza różni się od oczekiwanej');
+
+// Każdy klucz: wybór, podsumowanie i wysłana wiadomość (mock).
+for (const [key, [value, label]] of Object.entries(options)) {
+  await page.goto(`${base}/?usluga=${key}#kontakt`, { waitUntil: 'domcontentloaded' });
+  const state = await page.$eval('#service-type', s => ({ key: s.selectedOptions[0].dataset.usluga, summary: document.getElementById('sum-service').textContent }));
+  ok(state.key === key, `?usluga=${key}: wybrano ${state.key}`);
+  ok(state.summary === label, `?usluga=${key}: podsumowanie „${state.summary}”`);
+  await page.fill('#name', 'TEST T-019 (mock)');
+  await page.fill('#phone', '000000000');
+  const before = posted.length;
+  await page.click('#contact-form [type=submit]');
+  for (let i = 0; i < 20 && posted.length === before; i++) await page.waitForTimeout(50);
+  const body = posted[before] || '';
+  ok(field(body, 'service-type') === value, `?usluga=${key}: service-type=${field(body, 'service-type')} zamiast ${value}`);
+  ok((field(body, 'message') || '').split(/\r?\n/)[0] === 'Usługa: ' + label, `?usluga=${key}: pierwsza linia wiadomości „${(field(body, 'message') || '').split(/\r?\n/)[0]}”`);
+}
+ok(await page.locator('#form-success').waitFor({ state: 'visible', timeout: 3000 }).then(() => true, () => false), 'brak komunikatu sukcesu po odpowiedzi 200 (mock)');
+
+for (const url of ['/?usluga=nieznana#kontakt', '/#kontakt', '/']) {
+  await page.goto(base + url, { waitUntil: 'domcontentloaded' });
+  ok(await page.$eval('#service-type', s => s.selectedIndex) === 0, `${url}: zmieniono pozycję domyślną`);
+}
+
+// Honeypot nadal blokuje wysyłkę.
+const sent = posted.length;
+await page.goto(base + '/#kontakt', { waitUntil: 'domcontentloaded' });
+await page.evaluate(() => { document.getElementById('website').value = 'bot'; });
+await page.fill('#name', 'x'); await page.fill('#phone', '1');
+await page.click('#contact-form [type=submit]'); await page.waitForTimeout(300);
+ok(posted.length === sent, 'honeypot nie zablokował wysyłki');
+
+// Przycisk telefonu dostępny z klawiatury na telefonie.
+await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+let focused = false;
+for (let i = 0; i < 6 && !focused; i++) {
+  await page.keyboard.press('Tab');
+  focused = await page.evaluate(() => document.activeElement?.getAttribute('aria-label') === 'Zadzwoń: +48 797 584 863');
+}
+ok(focused, 'przycisk „Zadzwoń” niedostępny z klawiatury');
+
+ok(realWorker.length === 0, `prawdziwe żądania do Workera: ${realWorker.length}`);
+console.log(`strony: ${Object.keys(pageKeys).length}, pozycje: ${Object.keys(options).length}, wysyłki mock: ${posted.length}, prawdziwe żądania: ${realWorker.length}`);
+console.log(fail ? `${fail} FAILED` : 'ALL PASS');
+await browser.close();
+server.close();
+process.exit(fail ? 1 : 0);
