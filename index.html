@@ -430,6 +430,7 @@
                 </nav>
 
                 <div class="flex items-center gap-4">
+                    <a href="tel:+48797584863" class="lg:hidden inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeDark text-white px-4 py-2.5 rounded-full text-sm font-bold whitespace-nowrap transition-colors" aria-label="Zadzwoń: +48 797 584 863"><i class="fa-solid fa-phone"></i> Zadzwoń</a>
                     <a href="tel:+48797584863" class="hidden xl:flex items-center gap-2 text-sm font-bold text-brand-dark hover:text-brand-orange whitespace-nowrap transition-colors">
                         <i class="fa-solid fa-phone text-brand-orange"></i> +48 797 584 863
                     </a>
@@ -904,15 +905,24 @@
                     <div class="space-y-2">
                         <label for="service-type" class="block text-sm font-bold text-brand-dark">Rodzaj usługi</label>
                         <select id="service-type" name="service-type" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
-                            <option value="kostka">Mycie i impregnacja kostki brukowej</option>
-                            <option value="elewacje">Mycie elewacji</option>
-                            <option value="dachy">Mycie dachów</option>
-                            <option value="renowacja">Renowacja murów, kamienia, cegły</option>
-                            <option value="wysokosciowe">Prace wysokościowe i alpinizm</option>
-                            <option value="malowanie">Malowanie fasad / obiektów</option>
-                            <option value="piaskowanie">Piaskowanie</option>
-                            <option value="sprzatanie">Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)</option>
-                            <option value="inne">Inne / Zlecenie indywidualne</option>
+                            <option value="kostka" data-usluga="kostka">Mycie i impregnacja kostki brukowej</option>
+                            <option value="elewacje" data-usluga="elewacje">Mycie elewacji</option>
+                            <option value="dachy" data-usluga="dachy">Mycie dachów</option>
+                            <option value="inne" data-usluga="okna">Mycie okien i przeszkleń</option>
+                            <option value="inne" data-usluga="rynny">Czyszczenie i naprawa rynien</option>
+                            <option value="inne" data-usluga="nieszczelnosci">Lokalizacja nieszczelności dachu (przeciek)</option>
+                            <option value="inne" data-usluga="naprawa-dachu">Naprawa i uszczelnianie dachu</option>
+                            <option value="inne" data-usluga="naprawa-elewacji">Drobne naprawy elewacji</option>
+                            <option value="renowacja" data-usluga="renowacja">Renowacja murów, kamienia, cegły</option>
+                            <option value="wysokosciowe" data-usluga="wysokosciowe">Prace wysokościowe i alpinizm</option>
+                            <option value="malowanie" data-usluga="malowanie">Malowanie fasad / obiektów</option>
+                            <option value="piaskowanie" data-usluga="piaskowanie">Piaskowanie</option>
+                            <option value="inne" data-usluga="przemyslowe">Czyszczenie przemysłowe / hal</option>
+                            <option value="sprzatanie" data-usluga="sprzatanie">Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)</option>
+                            <option value="inne" data-usluga="obsluga">Obsługa budynku (wspólnota, zarządca, firma)</option>
+                            <option value="inne" data-usluga="plotki">Montaż płotków i haków śniegowych</option>
+                            <option value="inne" data-usluga="odsniezanie">Odśnieżanie dachów</option>
+                            <option value="inne" data-usluga="inne">Inne / Zlecenie indywidualne</option>
                         </select>
                     </div>
 
@@ -1244,6 +1254,10 @@
                 else if (unknown) { priceEl.textContent = 'od ' + r[0] + '–' + r[1] + ' zł/m² netto'; rateEl.textContent = 'metraż ustalimy na miejscu'; }
                 else { priceEl.textContent = 'ok. ' + sp(r[0] * area.value) + ' – ' + sp(r[1] * area.value) + ' zł netto'; rateEl.textContent = r[0] + '–' + r[1] + ' zł/m² × ' + area.value + ' m²'; }
             }
+            // Wybór usługi z linku strony usługi: /?usluga=<klucz>#kontakt
+            const key = new URLSearchParams(location.search).get('usluga');
+            const opt = key && [...document.getElementById('service-type').options].find(o => o.dataset.usluga === key);
+            if (opt) opt.selected = true;
             document.getElementById('contact-form').addEventListener('input', render);
             document.getElementById('contact-form').addEventListener('change', render);
             render();
@@ -1350,7 +1364,7 @@
 
             // Dane z kalkulatora wyceny dopisujemy do treści wiadomości
             const q = quoteSummary();
-            const lines = ['Powierzchnia: ' + q.area, 'Dodatkowo: ' + q.extras];
+            const lines = ['Usługa: ' + q.service, 'Powierzchnia: ' + q.area, 'Dodatkowo: ' + q.extras];
             if (q.location) lines.push('Miejscowość: ' + q.location);
             const msg = (data.get('message') || '').toString().trim();
             data.set('message', lines.join('\n') + (msg ? '\n\n' + msg : ''));
