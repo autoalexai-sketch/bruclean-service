@@ -1,5 +1,5 @@
 {
-  "_info": "APPROVED DIRECTION v7 plan-2027-01, Alexander 2026-12-18: no snow in Krakow and none forecast for about a month, so v6 transitions to v7 for weather reasons and the snow-free rotation may launch already from 2026-12-18. Warm-weather alternatives from v6 become the main captions/messages; original winter captions kept as snow_weather_alternative reserve, to use only if frost/snow returns and Alexander confirms. All services promoted in rotation: rynny, przeglad dachu i naprawy przeciekow, mycie dachow/elewacji/kostki, plotki sniegowe, zabezpieczenia przed ptakami, prace wysokosciowe, audyt dla zarzadcow/wspolnot. Competitor check 2026-12-18: no competitor rebuilt communication for snow-free winter; BruClean narrative: grudzien bez sniegu to najlepszy termin na przeglad dachu i rynien. 101 publication IDs unchanged, voiceover rule unchanged (speed 115, Bruklin Serwis in TTS), captions Polish only, budget 0 zl.",
+  "_info": "APPROVED DIRECTION v7 plan-2027-01, Alexander 2026-12-18: no snow in Krakow and none forecast for about a month, so v6 transitions to v7 for weather reasons and the snow-free rotation may launch already from 2026-12-18. Warm-weather alternatives from v6 become the main captions/messages; original winter captions kept as snow_weather_alternative reserve, to use only if frost/snow returns and Alexander confirms. All services promoted in rotation: rynny, przeglad dachu i naprawy przeciekow, mycie dachow/elewacji/kostki, plotki sniegowe, zabezpieczenia przed ptakami, prace wysokosciowe, audyt dla zarzadcow/wspolnot. Competitor check 2026-12-18: no competitor rebuilt communication for snow-free winter; BruClean narrative: grudzien bez sniegu to najlepszy termin na przeglad dachu i rynien. 101 publication IDs unchanged, voiceover rule unchanged (speed 115, Bruklin Serwis in TTS), captions Polish only, budget 0 zl. Reel captions 2027-01-06 and 2027-01-27 rewritten snow-free 2026-12-18 at Alexander request; originals kept as snow_weather_caption.",
   "version": "v7",
   "fb_page": "1110808025459372",
   "ig_account": "17841409701924977",
@@ -152,7 +152,7 @@
         ],
         "video": "https://brucleanservice.pl/images/social/reels/reel-odsniezanie-hala.mp4",
         "cover": "https://brucleanservice.pl/images/social/reels/reel-odsniezanie-hala-cover.jpg",
-        "caption": "Płaski dach hali i śnieg przy wpustach. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+        "caption": "Płaski dach hali bez śniegu: wpusty i odpływy warto sprawdzić teraz, zanim wróci mróz. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
         "ids": {
           "instagram": "BCS-20270106-IG-REEL-01",
           "facebook": "BCS-20270106-FB-REEL-01"
@@ -164,7 +164,8 @@
             "facebook"
           ],
           "script_status": "prepare_day_before"
-        }
+        },
+        "snow_weather_caption": "Płaski dach hali i śnieg przy wpustach. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/odsniezanie-dachow.html"
       },
       "publication_ids": {
         "fb_story": "BCS-20270106-FB-STORY-01",
@@ -771,7 +772,7 @@
         ],
         "video": "https://brucleanservice.pl/images/social/reels/reel-plotki-montaz.mp4",
         "cover": "https://brucleanservice.pl/images/social/reels/reel-plotki-montaz-cover.jpg",
-        "caption": "Montaż płotków śniegowych. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+        "caption": "Montaż płotków śniegowych na suchej połaci, zanim spadnie pierwszy śnieg. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
         "ids": {
           "instagram": "BCS-20270127-IG-REEL-01",
           "facebook": "BCS-20270127-FB-REEL-01"
@@ -783,7 +784,8 @@
             "facebook"
           ],
           "script_status": "prepare_day_before"
-        }
+        },
+        "snow_weather_caption": "Montaż płotków śniegowych. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html"
       },
       "publication_ids": {
         "fb_story": "BCS-20270127-FB-STORY-01",
