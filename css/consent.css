@@ -86,16 +86,18 @@ footer > [data-cookie-settings]:not([hidden]) {
   .privacy-banner {
     bottom: .5rem;
     left: .5rem;
-    width: calc(100vw - 5rem);
+    /* px, not rem: with enlarged text the banner keeps its width instead of shrinking. */
+    width: calc(100vw - 80px);
     padding: .625rem .75rem;
     font-size: .8125rem;
     line-height: 1.35;
   }
   .privacy-banner h2 { font-size: .9375rem; }
   .privacy-banner p { margin: .2rem 0 .5rem; }
-  .privacy-banner .privacy-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .375rem; }
+  /* Two columns on phones; one column when large text leaves no room for two. */
+  .privacy-banner .privacy-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr)); gap: .375rem; }
   .privacy-banner .privacy-actions button {
-    min-height: 2.5rem;
+    min-height: 2.75rem;
     padding: .375rem .5rem;
     font-size: .8125rem;
     line-height: 1.2;
