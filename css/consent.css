@@ -80,5 +80,27 @@ footer > [data-cookie-settings]:not([hidden]) {
   min-height: 2.75rem;
 }
 
+/* Phones: a compact banner keeps the page header and its call button visible.
+   All four choices stay equally prominent; only spacing and type size shrink. */
+@media (max-width: 40rem) {
+  .privacy-banner {
+    bottom: .5rem;
+    left: .5rem;
+    width: calc(100vw - 5rem);
+    padding: .625rem .75rem;
+    font-size: .8125rem;
+    line-height: 1.35;
+  }
+  .privacy-banner h2 { font-size: .9375rem; }
+  .privacy-banner p { margin: .2rem 0 .5rem; }
+  .privacy-banner .privacy-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .375rem; }
+  .privacy-banner .privacy-actions button {
+    min-height: 2.5rem;
+    padding: .375rem .5rem;
+    font-size: .8125rem;
+    line-height: 1.2;
+  }
+}
+
 /* Keep the chat launcher available while its optional prompt yields to the banner. */
 body:has(.privacy-banner:not([hidden])) #bc-widget-hint { display: none; }
