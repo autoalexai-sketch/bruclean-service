@@ -62,6 +62,55 @@ class AuditTests(unittest.TestCase):
         findings = audit(self.snapshot([self.record(status="blocked")]))
         self.assertEqual(findings[0]["rule"], "F07")
 
+    def test_equal_status_with_conflicting_versions(self):
+        records = [self.record(status="merged", version="sha-a", evidence=[]),
+                   self.record(status="merged", version="sha-b", evidence=[], source="Roadmap")]
+        findings = audit(self.snapshot(records))
+        self.assertEqual([(f["rule"], f["issue"]) for f in findings],
+                         [("F03", "current_version_conflict")])
+
+    def test_same_version_and_out_of_scope_versions_do_not_conflict(self):
+        records = [self.record(), self.record(source="Roadmap"),
+                   self.record(version="sha-old", historical=True),
+                   self.record(dimension="acceptance", version="sha-reviewed",
+                               status="acceptance_pending", evidence=[])]
+        self.assertEqual(audit(self.snapshot(records)), [])
+
+    def test_acceptance_requires_matching_explicit_revision(self):
+        for status in ("verified", "accepted_with_limitations"):
+            for record_version, proof_version, rules in (
+                ("sha-a", "sha-a", set()),
+                ("sha-a", "sha-b", {"F01", "F03"}),
+                ("sha-a", None, {"F01", "F03"}),
+                (None, None, {"F01", "F03"}),
+            ):
+                with self.subTest(status=status, record=record_version, proof=proof_version):
+                    proof = {"kind": "independent_acceptance", "verification": "confirmed",
+                             "version": proof_version, "ref": "synthetic-review"}
+                    record = self.record(dimension="acceptance", status=status,
+                                         version=record_version, evidence=[proof])
+                    self.assertEqual({f["rule"] for f in audit(self.snapshot([record]))}, rules)
+
+    def test_unresolved_tool_failure_requires_blocked_status(self):
+        for outcome in ("failure", "timeout", "unavailable"):
+            with self.subTest(outcome=outcome):
+                record = self.record(status="in_progress", tool_outcome=outcome)
+                findings = audit(self.snapshot([record]))
+                self.assertEqual([(f["rule"], f["issue"]) for f in findings],
+                                 [("F07", "tool_failure_without_blocked_status")])
+
+    def test_tool_timeout_requires_nonblank_reason(self):
+        record = self.record(status="blocked", tool_outcome="timeout", reason="  ")
+        findings = audit(self.snapshot([record]))
+        self.assertEqual([(f["rule"], f["issue"]) for f in findings],
+                         [("F07", "blocked_without_reason")])
+
+    def test_tool_timeout_documented_and_success_need_no_findings(self):
+        records = [self.record(id="T-blocked", status="blocked", tool_outcome="timeout",
+                               reason="Synthetic request timed out"),
+                   self.record(tool_outcome="success")]
+        self.assertEqual(audit(self.snapshot(records)), [])
+
     def test_correct_wiki_page(self):
         self.assertEqual(audit(self.snapshot(wiki_links=[self.link()])), [])
 
