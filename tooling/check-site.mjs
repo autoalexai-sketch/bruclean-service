@@ -85,7 +85,7 @@ function checkPrivacyMarkup(path, source) {
   walk(document, node => {
     const attrs = Object.fromEntries(node.attrs.map(({ name, value }) => [name, value]));
     if (node.tagName === 'script' && attrs.src === '/js/consent.js' && Object.hasOwn(attrs, 'defer')) modules++;
-    if (node.tagName === 'link' && attrs.rel === 'stylesheet' && attrs.href === '/css/consent.css') styles++;
+    if (node.tagName === 'link' && attrs.rel === 'stylesheet' && attrs.href?.split('?')[0] === '/css/consent.css') styles++;
     if (node.tagName === 'button' && Object.hasOwn(attrs, 'data-cookie-settings')) {
       for (let ancestor = node.parentNode; ancestor; ancestor = ancestor.parentNode) {
         if (ancestor.tagName === 'footer') {
@@ -239,6 +239,8 @@ for (const path of htmlFiles('.')) {
 
   checkCommercialClaims(path, source);
   checkPrivacyMarkup(path, source);
+  // Chat widget buttons use SVG icons with labels (Hallmark audit 2026-12-19), not emoji.
+  if (/id="bc-widget-(?:btn|attach)"[^>]*>\s*(?:💬|📷)/u.test(source)) report(path, 'chat widget button uses an emoji icon; use the SVG icon from index.html');
   const page = { ids: new Set(), links: [], anchors: [], canonicals: [], icons: [], titles: 0, descriptions: 0 };
   pages.set(path, page);
   const document = parse(source, {
