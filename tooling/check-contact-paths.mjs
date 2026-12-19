@@ -119,13 +119,27 @@ for (const [width, height] of viewports) {
       const shown = [...header.querySelectorAll('a, button, img, span')]
         .filter(e => e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }));
       const headerOverflow = Math.max(0, ...shown.map(e => Math.round(e.getBoundingClientRect().right - innerWidth)));
-      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow };
+      // Treść wychodząca poza prawą krawędź ekranu (body ma overflow-x: hidden, więc scrollWidth tego nie pokaże).
+      // Pomijamy elementy przycinane celowo przez kontener węższy niż ekran (np. slider).
+      const clippedByContainer = e => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) {
+        if (getComputedStyle(p).overflowX !== 'visible' && p.getBoundingClientRect().right <= innerWidth + 1) return true; } return false; };
+      const outside = [...document.querySelectorAll('main *, section *')]
+        .filter(e => !e.children.length && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }) &&
+          getComputedStyle(e).position !== 'fixed' && e.getBoundingClientRect().right > innerWidth + 1 && !clippedByContainer(e))
+        .map(e => e.tagName + ':' + (e.textContent || e.className || '').trim().slice(0, 30));
+      // Tekst szerszy niż własny blok (np. whitespace-nowrap w wąskiej karcie) — widoczny jako ucięty.
+      for (const e of document.querySelectorAll('main p, main h1, main h2, main h3, section p, section h2, section h3')) {
+        if (e.clientWidth && e.scrollWidth > e.clientWidth + 1 && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) {
+          outside.push(e.tagName + ' szerszy o ' + (e.scrollWidth - e.clientWidth) + 'px: ' + e.textContent.trim().slice(0, 30));
+        }
+      }
+      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow, outside };
     });
     ok(result.hrefs.length >= 1, `${width} ${path}: brak telefonu na pierwszym ekranie`);
     ok(result.hrefs.every(href => href === phone), `${width} ${path}: inny numer ${result.hrefs}`);
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
-    // 320 px: strona główna ma wcześniejsze przewijanie 15 px poza nagłówkiem (jest też na main) — zgłoszone osobno.
-    if (width >= 360) ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
+    ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
+    ok(!result.outside.length, `${width} ${path}: treść poza ekranem: ${result.outside.slice(0, 3).join(' | ')}`);
     console.log(width, path, 'tel=' + result.hrefs.length, 'overflow=' + result.overflow, 'header=' + result.headerOverflow);
     if (outDir && width <= 390) await page.screenshot({ path: `${outDir}/${width}${path.replace(/\W+/g, '_')}.png` });
     await page.close();
