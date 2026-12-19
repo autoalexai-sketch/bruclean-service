@@ -1,3 +1,36 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Hallmark audit 2026-12-19: accessibility and layout guards shared by every page. */
+@layer base {
+  /* Visible keyboard focus on every interactive element (mouse clicks stay unchanged). */
+  a:focus-visible, button:focus-visible, summary:focus-visible, [role="button"]:focus-visible,
+  input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #ff5e14;
+    outline-offset: 2px;
+  }
+  /* Horizontal overflow guard that keeps position: sticky working (hidden breaks it). */
+  html { overflow-x: clip; }
+}
+
+/* overflow-x-hidden on <body> breaks the sticky header; clip keeps the guard without that side effect. */
+@supports (overflow: clip) {
+  body.overflow-x-hidden { overflow-x: clip; }
+}
+
+/* transition-all animates layout properties too; limit it to the ones the pages actually change. */
+.transition-all {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform;
+}
+
+/* Respect the system "reduce motion" setting. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
