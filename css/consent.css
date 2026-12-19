@@ -44,6 +44,33 @@ body:has(#bc-widget-window.open) .privacy-banner {
 
 .privacy-banner .privacy-actions button { flex-basis: 7rem; }
 
+/* Desktop: a low strip along the bottom edge instead of a tall card, so the hero
+   buttons above the fold stay visible. Title and text run as one paragraph on the left,
+   all four choices sit on the right, equally prominent. The right edge leaves room
+   for the WhatsApp and chat buttons. "section." raises specificity over the shared
+   rules further down this file. */
+@media (min-width: 64rem) {
+  section.privacy-banner {
+    width: min(68rem, calc(100vw - 7rem));
+    max-height: none;
+    min-height: 4rem;
+    padding: .625rem 39.5rem .625rem .875rem;
+    font-size: .8125rem;
+    line-height: 1.35;
+  }
+  section.privacy-banner .privacy-actions {
+    position: absolute;
+    top: 50%;
+    right: .875rem;
+    transform: translateY(-50%);
+    flex-wrap: nowrap;
+    gap: .375rem;
+  }
+  section.privacy-banner .privacy-actions button { flex: 0 0 auto; min-height: 2.75rem; padding: .375rem .625rem; font-size: .8125rem; white-space: nowrap; }
+  section.privacy-banner h2 { display: inline; margin-right: .35rem; font: 700 .875rem/1.35 system-ui, sans-serif; }
+  section.privacy-banner p { display: inline; margin: 0; }
+}
+
 .privacy-dialog {
   position: fixed;
   inset: 0;

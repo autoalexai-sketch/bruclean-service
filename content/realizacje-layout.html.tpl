@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{head}}
-  <link rel="stylesheet" href="/css/tailwind.min.css?v=20260722">
+  <link rel="stylesheet" href="/css/tailwind.min.css?v=20261219">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo:wght@600;700;800&amp;family=Rubik:wght@400;500;700&amp;display=swap">
   <style>body{font-family:Rubik,sans-serif}h1,h2,h3{font-family:Exo,sans-serif}main a:not(.inline-flex){text-decoration:underline}</style>
-    <link rel="stylesheet" href="/css/consent.css">
+    <link rel="stylesheet" href="/css/consent.css?v=20261219">
     <script defer src="/js/consent.js"></script>
     <link rel="icon" href="/images/favicon.png" type="image/png" sizes="64x64">
 </head>
