@@ -810,6 +810,52 @@
     }
   },
   {
+    "path": "/uslugi/zabezpieczenie-przed-ptakami.html",
+    "cluster": [
+      "Property Maintenance",
+      "Rope Access"
+    ],
+    "intent": "commercial",
+    "question": "Jak zabezpieczyć parapety przed ptakami w Krakowie?",
+    "next": [
+      "/uslugi/prace-wysokosciowe.html",
+      "/#kontakt"
+    ],
+    "pageType": "service",
+    "primaryTopic": "Zabezpieczenie przed ptakami – Kraków i Małopolska",
+    "secondaryTopics": [
+      "Zakres usług",
+      "Realizacja: parapety na budynku wielorodzinnym",
+      "Jak wygląda współpraca"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Właściciele mieszkań, wspólnoty i zarządcy budynków z ptakami na parapetach i obróbkach.",
+    "evidenceBoundaries": "Zdjęcia jednej realizacji dostarczone i potwierdzone przez właściciela 18.12.2026 (przed, w trakcie, po). Bez adresu, klienta, gwarancji trwałości ani nazw materiałów.",
+    "relatedServices": [
+      "/uslugi/prace-wysokosciowe.html",
+      "/uslugi/mycie-okien.html",
+      "/uslugi/mycie-elewacji.html",
+      "/uslugi/czyszczenie-rynien.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [
+      "/dla-biznesu/",
+      "/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "/dla-biznesu/zarzadcy-nieruchomosci.html"
+    ],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu, bez przypisania adresu realizacji.",
+    "primaryConversionPath": [
+      "/uslugi/zabezpieczenie-przed-ptakami.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak artykułu na blogu o tej usłudze.",
+      "relatedCaseStudies": "Realizacja pokazana bezpośrednio na stronie usługi; brak osobnej strony w katalogu realizacji."
+    }
+  },
+  {
     "path": "/blog/mycie-elewacji-jak-czesto.html",
     "cluster": [
       "Cleaning"

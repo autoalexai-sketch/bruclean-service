@@ -140,7 +140,7 @@ assert(gallery && !/Małopolska|Kraków|Skawina|Wieliczka|Myślenice/.test(galle
 assert.equal((gallery.match(/class="ba-item /g) ?? []).length, 13);
 const urls = [...full.get('/sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
 assert.equal(urls.filter(url => url.includes('/realizacje/')).length, 15);
-assert.equal(urls.length, 59);
+assert.equal(urls.length, 60);
 assert.equal(new Set(urls).size, urls.length);
 const single = buildSection([sample, ...registry.slice(1).map(entry => ({
   ...entry, publicationStatus: 'draft', verificationStatus: 'pending', summary: null,

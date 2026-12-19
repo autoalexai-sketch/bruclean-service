@@ -26,6 +26,7 @@ const pageKeys = {
   'uslugi/lokalizacja-nieszczelnosci-dachow.html': 'nieszczelnosci',
   'uslugi/naprawa-uszczelnianie-dachow.html': 'naprawa-dachu',
   'uslugi/naprawa-elewacji.html': 'naprawa-elewacji',
+  'uslugi/zabezpieczenie-przed-ptakami.html': 'ptaki',
   'lokalizacje/mycie-dachow-skawina.html': 'dachy',
   'lokalizacje/mycie-dachow-wieliczka.html': 'dachy',
   'lokalizacje/mycie-elewacji-skawina.html': 'elewacje',

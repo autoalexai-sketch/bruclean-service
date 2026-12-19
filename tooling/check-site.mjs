@@ -317,7 +317,7 @@ try {
 } catch (error) {
   report('favicon.ico', error.message);
 }
-if (pages.size !== 59) report('site', 'expected 59 canonical pages');
+if (pages.size !== 60) report('site', 'expected 60 canonical pages');
 try {
   const sha = createHash('sha256').update(readFileSync('analytics.txt')).digest('hex');
   if (sha !== '287c0cf583b9a13764befa634b4062db2c74a43ad615224952d14066a1f8f0c2') {
