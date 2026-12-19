@@ -110,11 +110,16 @@ footer > [data-cookie-settings]:not([hidden]) {
 /* Phones: a compact banner keeps the page header and its call button visible.
    All four choices stay equally prominent; only spacing and type size shrink. */
 @media (max-width: 40rem) {
+  /* Phones: the banner sits at the top, just under the sticky header (81px tall),
+     so the hero buttons, WhatsApp and the chat button at the bottom stay visible.
+     A bottom banner low enough to clear the hero buttons (~85px at 360x800) cannot
+     hold the consent text and four equal choices. */
   .privacy-banner {
-    bottom: .5rem;
+    top: 5.25rem;
+    bottom: auto;
     left: .5rem;
-    /* px, not rem: with enlarged text the banner keeps its width instead of shrinking. */
-    width: calc(100vw - 80px);
+    right: .5rem;
+    width: auto;
     padding: .625rem .75rem;
     font-size: .8125rem;
     line-height: 1.35;
@@ -122,7 +127,7 @@ footer > [data-cookie-settings]:not([hidden]) {
   .privacy-banner h2 { font-size: .9375rem; }
   .privacy-banner p { margin: .2rem 0 .5rem; }
   /* Two columns on phones; one column when large text leaves no room for two. */
-  .privacy-banner .privacy-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr)); gap: .375rem; }
+  .privacy-banner .privacy-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .375rem; }
   .privacy-banner .privacy-actions button {
     min-height: 2.75rem;
     padding: .375rem .5rem;
