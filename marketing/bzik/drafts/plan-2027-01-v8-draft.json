@@ -1,0 +1,926 @@
+{
+  "_info": "APPROVED DIRECTION v7 plan-2027-01, Alexander 2026-12-18: no snow in Krakow and none forecast for about a month, so v6 transitions to v7 for weather reasons and the snow-free rotation may launch already from 2026-12-18. Warm-weather alternatives from v6 become the main captions/messages; original winter captions kept as snow_weather_alternative reserve, to use only if frost/snow returns and Alexander confirms. All services promoted in rotation: rynny, przeglad dachu i naprawy przeciekow, mycie dachow/elewacji/kostki, plotki sniegowe, zabezpieczenia przed ptakami, prace wysokosciowe, audyt dla zarzadcow/wspolnot. Competitor check 2026-12-18: no competitor rebuilt communication for snow-free winter; BruClean narrative: grudzien bez sniegu to najlepszy termin na przeglad dachu i rynien. 101 publication IDs unchanged, voiceover rule unchanged (speed 115, Bruklin Serwis in TTS), captions Polish only, budget 0 zl. Reel captions 2027-01-06 and 2027-01-27 rewritten snow-free 2026-12-18 at Alexander request; originals kept as snow_weather_caption. | v8 DRAFT 2026-12-20 per Scout QA follow-up (inbox 2026-12-19-scout-v7-qa-follow-up.md): 06.01, 20.01, 28.01 main snow-free items aligned (topic/target_url/media/question/hashtags); snow alternatives kept separate; IDs/dates/rotation unchanged. NOT approved for publication until Alexander + Scout review. Media blocker: no verified snow-free flat-roof wpust photo/video on site; interim drainage visuals from existing plan + kosz-dachowy candidate in media library pending rights/upload confirmation.",
+  "version": "v8-draft-qa",
+  "fb_page": "1110808025459372",
+  "ig_account": "17841409701924977",
+  "days": {
+    "2027-01-01": {
+      "id": "BCS-20270101-FB-POST-01",
+      "topic": "sople",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-przed.jpg"
+        ],
+        "message": "Nowy rok bez mrozu? Zamiast soplek warto sprawdzić, czy krawędź dachu i rynna nad wejściem są czyste i drożne. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy przy Waszym budynku widać już sople nad chodnikiem?\n\n#sople #usuwaniesopli #Kraków #BruCleanService"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270101-FB-STORY-01",
+        "ig_story": "BCS-20270101-IG-STORY-01",
+        "post": "BCS-20270101-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Sople nad wejściem warto usuwać, zanim zaczną spadać przy odwilży. Pracujemy z liny, także przy trudnym dostępie.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy przy Waszym budynku widać już sople nad chodnikiem?\n\n#sople #usuwaniesopli #Kraków #BruCleanService",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-02": {
+      "id": "BCS-20270102-IG-POST-01",
+      "topic": "rynny",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-przed.jpg"
+        ],
+        "caption": "Rynna, która jesienią zbierała liście, w styczniowej odwilży potrafi przelać wodę prosto na elewację. Sprawdzamy drożność rur spustowych, zanim wróci mróz. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nKiedy ostatnio sprawdzali Państwo rynny w swoim budynku?\n\n#rynny #czyszczenierynien #Kraków #BruCleanService"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270102-FB-STORY-01",
+        "ig_story": "BCS-20270102-IG-STORY-01",
+        "post": "BCS-20270102-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Po odwilży woda z zapchanej rynny może przelewać się na elewację. Sprawdzamy i czyścimy rynny także na wysokości.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nKiedy ostatnio sprawdzali Państwo rynny w swoim budynku?\n\n#rynny #czyszczenierynien #Kraków #BruCleanService",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-03": {
+      "id": "BCS-20270103-FB-POST-01",
+      "topic": "plotki",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/dachy-plotki-sniegowe-1.jpg"
+        ],
+        "message": "Śnieg jeszcze nie pada, ale miejsca nad chodnikiem i parkingiem można ocenić już teraz i zaplanować płotki śniegowe bez pośpiechu. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nMacie płotki nad wejściem i miejscami parkingowymi?\n\n#płotkiśniegowe #dach #zima #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270103-FB-STORY-01",
+        "ig_story": "BCS-20270103-IG-STORY-01",
+        "post": "BCS-20270103-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Płotki śniegowe pomagają zatrzymać śnieg na dachu, aby topniał stopniowo. Rodzaj mocowania dobieramy do pokrycia.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nMacie płotki nad wejściem i miejscami parkingowymi?\n\n#płotkiśniegowe #dach #zima #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-04": {
+      "id": "BCS-20270104-IG-POST-01",
+      "topic": "zarzadca",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-dach-plaski.jpg"
+        ],
+        "caption": "Zarządcy nieruchomości: odwilż to dobry moment na obchód budynku i listę miejsc, gdzie woda stoi albo cieknie nie tam, gdzie powinna. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy wspólnota ma ustalony plan na zimowe opady?\n\n#zarządcanieruchomości #wspólnotamieszkaniowa #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270104-FB-STORY-01",
+        "ig_story": "BCS-20270104-IG-STORY-01",
+        "post": "BCS-20270104-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Zarządco, styczniowy przegląd dachu po opadach może ograniczyć pilne zgłoszenia mieszkańców. Pomagamy przy śniegu, soplach i rynnach.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy wspólnota ma ustalony plan na zimowe opady?\n\n#zarządcanieruchomości #wspólnotamieszkaniowa #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-05": {
+      "id": "BCS-20270105-FB-POST-01",
+      "topic": "sople-owner",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-przed.jpg"
+        ],
+        "message": "Nad wejściem do budynku nie ma soplek, za to widać zacieki? To znak, że warto obejrzeć okap i rynnę z bliska. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\n❄️ Sople nad wejściem do budynku?\n\n#BruCleanService #Kraków #UsuwanieSopli #PraceWysokościowe"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270105-FB-STORY-01",
+        "ig_story": "BCS-20270105-IG-STORY-01",
+        "post": "BCS-20270105-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "❄️ Sople nad wejściem do budynku?\n\nPodczas odwilży i ponownych przymrozków na krawędziach dachów mogą tworzyć się niebezpieczne nawisy lodowe.\n\nBruClean Service wykonuje prace wysokościowe z wykorzystaniem technik dostępu linowego, również w miejscach trudno dostępnych.\n\nObsługujemy wspólnoty mieszkaniowe, zarządców nieruchomości, firmy i klientów indywidualnych.\n\n📍 Kraków i okolice\n📞 797 584 863\n\nCzy zauważyli Państwo problem z soplami przy swoim budynku?\n\n#BruCleanService #Kraków #UsuwanieSopli #PraceWysokościowe\n\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-06": {
+      "id": "BCS-20270106-IG-POST-01",
+      "topic": "wpusty-odwodnienie-zarzadcy",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-siatka-kontrola.jpg"
+        ],
+        "caption": "Drożne wpusty i odpływy na płaskim dachu to mniej zalegającej wody po deszczu i mniejsze ryzyko przecieków. Dla zarządców: warto sprawdzić odwodnienie, zanim problem pokaże się wewnątrz budynku. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy wpusty na dachu Waszego budynku są drożne?\n\n#wpustydachowe #odwodnienie #zarządcy #Kraków #Małopolska"
+      },
+      "reel": {
+        "id": "BCS-20270106-REEL-01",
+        "networks": [
+          "instagram",
+          "facebook"
+        ],
+        "video": "https://brucleanservice.pl/images/social/reels/reel-rynny-przed-po.mp4",
+        "cover": "https://brucleanservice.pl/images/social/reels/reel-rynny-przed-po-cover.jpg",
+        "caption": "Wpusty i odpływy warto sprawdzić teraz — drożne odwodnienie chroni dach i wnętrze budynku. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+        "ids": {
+          "instagram": "BCS-20270106-IG-REEL-01",
+          "facebook": "BCS-20270106-FB-REEL-01"
+        },
+        "voiceover": {
+          "required": true,
+          "networks": [
+            "instagram",
+            "facebook"
+          ],
+          "script_status": "prepare_day_before"
+        },
+        "snow_weather_caption": "Płaski dach hali i śnieg przy wpustach. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+        "snow_weather_video": "https://brucleanservice.pl/images/social/reels/reel-odsniezanie-hala.mp4",
+        "snow_weather_cover": "https://brucleanservice.pl/images/social/reels/reel-odsniezanie-hala-cover.jpg"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270106-FB-STORY-01",
+        "ig_story": "BCS-20270106-IG-STORY-01",
+        "post": "BCS-20270106-IG-POST-01",
+        "ig_reel": "BCS-20270106-IG-REEL-01",
+        "fb_reel": "BCS-20270106-FB-REEL-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Na płaskim dachu śnieg nie zsuwa się sam. Mokry i ubity może obciążać konstrukcję oraz blokować odpływy.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy na dachu hali zalega śnieg przy wpustach?\n\n#odśnieżaniedachów #hale #Kraków #Małopolska",
+      "weather_mode": "snow_free_main",
+      "media_status": "BLOCKER: interim drainage visuals (rynny przed/po, siatka-kontrola) reused from existing plan; no verified snow-free flat-roof wpust photo/video on site found 2026-12-20. Candidate: media-library processed/kosz-dachowy (2 img + 1 video) — rights + site upload to confirm before approval. Do not publish 06.01 main item until Alexander/Scout accept visual."
+    },
+    "2027-01-07": {
+      "id": "BCS-20270107-FB-POST-01",
+      "topic": "rynny-case",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-realizacja-siatka.jpg"
+        ],
+        "message": "Z rynny kapie mimo braku deszczu? Często winny jest zator z liści i osadu, który trzyma wodę w środku. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html\n\nMacie siatki na rynnach i pamiętacie o ich przeglądzie?\n\n#rynny #realizacja #Kraków #BruCleanService"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270107-FB-STORY-01",
+        "ig_story": "BCS-20270107-IG-STORY-01",
+        "post": "BCS-20270107-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Realizacja: rynny pod siatką też wymagają kontroli, bo drobne zanieczyszczenia mogą ograniczać przepływ wody.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html\n\nMacie siatki na rynnach i pamiętacie o ich przeglądzie?\n\n#rynny #realizacja #Kraków #BruCleanService",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-08": {
+      "id": "BCS-20270108-IG-POST-01",
+      "topic": "lina",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/prace-wysokosciowe.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/wysokosciowe-realizacja-lina.jpg"
+        ],
+        "caption": "Bez śniegu łatwiej zaplanować prace na linie: przegląd elewacji, rynien i miejsc, do których nie sięga drabina. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/prace-wysokosciowe.html\n\nGdzie rusztowanie byłoby u Was największym problemem?\n\n#pracewysokościowe #alpinizmprzemysłowy #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270108-FB-STORY-01",
+        "ig_story": "BCS-20270108-IG-STORY-01",
+        "post": "BCS-20270108-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Wąskie przejście i brak miejsca na rusztowanie nie muszą zatrzymywać prac. Dostęp linowy pozwala działać punktowo.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/prace-wysokosciowe.html\n\nGdzie rusztowanie byłoby u Was największym problemem?\n\n#pracewysokościowe #alpinizmprzemysłowy #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-09": {
+      "id": "BCS-20270109-FB-POST-01",
+      "topic": "plotki-case",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/plotki-montaz-praca.jpg"
+        ],
+        "message": "Płotki śniegowe montuje się nie dla wyglądu, tylko tam, gdzie zsuwający się śnieg zagraża ludziom i autom. Takie miejsca widać najlepiej przed opadami. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nWiecie, jaki typ płotków pasuje do Waszego dachu?\n\n#płotkiśniegowe #montaż #dach #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270109-FB-STORY-01",
+        "ig_story": "BCS-20270109-IG-STORY-01",
+        "post": "BCS-20270109-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Montaż płotków śniegowych: mocowania dobieramy do konstrukcji i rodzaju pokrycia, a nie tylko do wyglądu.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nWiecie, jaki typ płotków pasuje do Waszego dachu?\n\n#płotkiśniegowe #montaż #dach #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-10": {
+      "id": "BCS-20270110-IG-POST-01",
+      "topic": "wspolnota",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-po.jpg"
+        ],
+        "caption": "Wspólnoty mieszkaniowe mogą wykorzystać ciepły styczeń na przegląd dachu i rynien, zamiast czekać na pierwszą awarię przy mrozie. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html\n\nKtóry zimowy problem najczęściej zgłaszają mieszkańcy?\n\n#wspólnotamieszkaniowa #zarządca #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270110-FB-STORY-01",
+        "ig_story": "BCS-20270110-IG-STORY-01",
+        "post": "BCS-20270110-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Wspólnoto mieszkaniowa: sople nad wejściem, śnieg nad parkingiem i przelewające się rynny warto zgłaszać jednym pakietem.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/dla-biznesu/wspolnoty-mieszkaniowe.html\n\nKtóry zimowy problem najczęściej zgłaszają mieszkańcy?\n\n#wspólnotamieszkaniowa #zarządca #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-11": {
+      "id": "BCS-20270111-FB-POST-01",
+      "topic": "odwilz",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-przed.jpg"
+        ],
+        "message": "Odwilż w środku zimy to test dla całego budynku: rynny, wpusty i spadki pokazują, gdzie woda ma problem z odpływem. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy po ciepłym dniu sprawdzacie rano wejście do budynku?\n\n#odwilż #sople #zima #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270111-FB-STORY-01",
+        "ig_story": "BCS-20270111-IG-STORY-01",
+        "post": "BCS-20270111-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Odwilż w dzień i przymrozek w nocy to typowy scenariusz powstawania sopli i oblodzeń przy krawędzi dachu.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy po ciepłym dniu sprawdzacie rano wejście do budynku?\n\n#odwilż #sople #zima #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-12": {
+      "id": "BCS-20270112-IG-POST-01",
+      "topic": "rynny-owner",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-hero.jpg"
+        ],
+        "caption": "Właścicielu domu, zajrzyj do rury spustowej przy ziemi. Jeśli woda ledwo płynie, wyżej w rynnie prawdopodobnie czeka zator. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nKiedy ostatnio sprawdzali Państwo stan rynien w swoim budynku?\n\n#BruCleanService #CzyszczenieRynien #Kraków #ZarządzanieNieruchomościami"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270112-FB-STORY-01",
+        "ig_story": "BCS-20270112-IG-STORY-01",
+        "post": "BCS-20270112-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "🌧️ Odwilż to dobry moment, aby zwrócić uwagę na stan rynien.\n\nNiedrożne rynny i rury spustowe mogą powodować przelewanie się wody, zawilgocenie elewacji oraz powstawanie oblodzeń.\n\nW BruClean Service zajmujemy się czyszczeniem i diagnostyką systemów rynnowych, również na wysokości.\n\n📍 Kraków i okolice\n📞 797 584 863\n\nKiedy ostatnio sprawdzali Państwo stan rynien w swoim budynku?\n\n#BruCleanService #CzyszczenieRynien #Kraków #ZarządzanieNieruchomościami\n\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-13": {
+      "id": "BCS-20270113-FB-POST-01",
+      "topic": "haki",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "target_url": "https://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/plotki-haki-kolaz.jpg"
+        ],
+        "message": "Haki rynnowe po latach potrafią się odkształcić i zmienić spadek rynny. Ciepły dzień sprzyja ich kontroli bez lodu pod ręką. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html\n\nMacie na dachu haki, płotki, czy nic?\n\n#hakiprzeciwśniegowe #płotkiśniegowe #dach"
+      },
+      "reel": {
+        "id": "BCS-20270113-REEL-01",
+        "networks": [
+          "instagram",
+          "facebook"
+        ],
+        "video": "https://brucleanservice.pl/images/social/reels/reel-plotki-czy-haki.mp4",
+        "cover": "https://brucleanservice.pl/images/social/reels/reel-plotki-czy-haki-cover.jpg",
+        "caption": "Haki czy płotki śniegowe. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html",
+        "ids": {
+          "instagram": "BCS-20270113-IG-REEL-01",
+          "facebook": "BCS-20270113-FB-REEL-01"
+        },
+        "voiceover": {
+          "required": true,
+          "networks": [
+            "instagram",
+            "facebook"
+          ],
+          "script_status": "prepare_day_before"
+        }
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270113-FB-STORY-01",
+        "ig_story": "BCS-20270113-IG-STORY-01",
+        "post": "BCS-20270113-FB-POST-01",
+        "ig_reel": "BCS-20270113-IG-REEL-01",
+        "fb_reel": "BCS-20270113-FB-REEL-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Haki przeciwśniegowe czy płotki kratowe? Wybór zależy od pokrycia, nachylenia i miejsca nad ciągami pieszymi.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/blog/plotki-sniegowe-na-dachu.html\n\nMacie na dachu haki, płotki, czy nic?\n\n#hakiprzeciwśniegowe #płotkiśniegowe #dach",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-14": {
+      "id": "BCS-20270114-IG-POST-01",
+      "topic": "elewacja",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-po.jpg"
+        ],
+        "caption": "Na elewacji widać świeże, ciemne smugi pod rynną? Zanim zamówisz mycie ściany, warto usunąć przyczynę, czyli przelewającą się wodę. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/mycie-elewacji.html\n\nCzy na ścianie pojawiły się nowe zacieki?\n\n#elewacja #rynny #Kraków #BruCleanService"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270114-FB-STORY-01",
+        "ig_story": "BCS-20270114-IG-STORY-01",
+        "post": "BCS-20270114-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Zimą na elewacji szybciej widać zacieki spod rynien. Ich źródłem bywa niedrożny system odprowadzania wody.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/mycie-elewacji.html\n\nCzy na ścianie pojawiły się nowe zacieki?\n\n#elewacja #rynny #Kraków #BruCleanService",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-15": {
+      "id": "BCS-20270115-FB-POST-01",
+      "topic": "dach-dom",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/odsniezanie-dachow.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-po.jpg"
+        ],
+        "message": "Dach domu jednorodzinnego po zimowych opadach warto obejrzeć z ziemi: przesunięte dachówki i mech widać nawet w styczniu. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nJak wygląda dziś okap Waszego domu?\n\n#odśnieżanie #dach #dom #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270115-FB-STORY-01",
+        "ig_story": "BCS-20270115-IG-STORY-01",
+        "post": "BCS-20270115-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Śnieg na dachu domu warto ocenić z ziemi: grubość, nawisy przy okapie i sople nad wejściem.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nJak wygląda dziś okap Waszego domu?\n\n#odśnieżanie #dach #dom #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-16": {
+      "id": "BCS-20270116-IG-POST-01",
+      "topic": "rynny-blacha",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-blacha-przed-po.jpg"
+        ],
+        "caption": "Przy dachu z blachy rynna zbiera nie tylko liście, ale i osad z połaci. Kontrola drożności po odwilży chroni elewację przed zaciekami. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nMacie dach blaszany czy dachówkę?\n\n#rynny #dachblaszany #czyszczenie #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270116-FB-STORY-01",
+        "ig_story": "BCS-20270116-IG-STORY-01",
+        "post": "BCS-20270116-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Przy dachu blaszanym woda spływa szybko. Zapchana rynna może przelewać się już przy krótkiej odwilży.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nMacie dach blaszany czy dachówkę?\n\n#rynny #dachblaszany #czyszczenie #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-17": {
+      "id": "BCS-20270117-FB-POST-01",
+      "topic": "biznes",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-dach-plaski.jpg"
+        ],
+        "message": "Hale i pawilony handlowe: ciepły styczeń to czas na przegląd wpustów dachowych, zanim wiosenne deszcze przetestują je na serio. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html\n\nCzy wejście do Waszej firmy jest bezpieczne po opadach?\n\n#obiektykomercyjne #zarządca #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270117-FB-STORY-01",
+        "ig_story": "BCS-20270117-IG-STORY-01",
+        "post": "BCS-20270117-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Obiekty komercyjne: śnieg i sople nad wejściem dla klientów to kwestia bezpieczeństwa i wizerunku firmy.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html\n\nCzy wejście do Waszej firmy jest bezpieczne po opadach?\n\n#obiektykomercyjne #zarządca #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-18": {
+      "id": "BCS-20270118-IG-POST-01",
+      "topic": "plotki-krawedz",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/plotki-montaz-krawedz.jpg"
+        ],
+        "caption": "Brak śniegu nie zwalnia z planowania zabezpieczeń dachu. Miejsca nad wejściem i parkingiem warto ocenić, zanim połać znów się obciąży. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nGdzie śnieg z Waszego dachu spada najczęściej?\n\n#płotkiśniegowe #bezpieczeństwo #zima"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270118-FB-STORY-01",
+        "ig_story": "BCS-20270118-IG-STORY-01",
+        "post": "BCS-20270118-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Rozmieszczenie płotków śniegowych dobieramy do konstrukcji dachu, rodzaju pokrycia, nachylenia połaci oraz przewidywanych obciążeń śniegiem. Szczególnej uwagi wymagają miejsca nad wejściami, chodnikami i parkingami.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nGdzie śnieg z Waszego dachu spada najczęściej?\n\n#płotkiśniegowe #bezpieczeństwo #zima",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-19": {
+      "id": "BCS-20270119-FB-POST-01",
+      "topic": "okna",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/mycie-okien.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/wysokosciowe-realizacja-lina.jpg"
+        ],
+        "message": "Okna w biurach i lokalach usługowych po zimie tracą przejrzystość od soli i kurzu z ulicy. Mycie na wysokości planujemy także zimą, gdy pogoda pozwala. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/mycie-okien.html\n\nCzy okna w biurze czekają na wiosenne mycie?\n\n#mycieokien #pracewysokościowe #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270119-FB-STORY-01",
+        "ig_story": "BCS-20270119-IG-STORY-01",
+        "post": "BCS-20270119-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Okna na wysokości zimą brudzą się od soli i wilgoci. Planujemy mycie, gdy warunki pozwalają pracować bezpiecznie.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/mycie-okien.html\n\nCzy okna w biurze czekają na wiosenne mycie?\n\n#mycieokien #pracewysokościowe #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-20": {
+      "id": "BCS-20270120-IG-POST-01",
+      "topic": "rynny-check",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-zapchane.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-przed-zima-checklista.jpg"
+        ],
+        "caption": "Po deszczu obejrzyj rynny z poziomu gruntu: zacieki na elewacji, przelewanie wody lub widoczne uszkodzenia mogą wskazywać, że potrzebna jest kontrola. Nie wchodź na dach ani na drabinę, żeby samodzielnie sprawdzić odpływ. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nKtóry z tych objawów widzicie u siebie?\n\n#rynny #kontrola #dom #Kraków"
+      },
+      "reel": {
+        "id": "BCS-20270120-REEL-01",
+        "networks": [
+          "instagram",
+          "facebook"
+        ],
+        "video": "https://brucleanservice.pl/images/social/reels/reel-rynny-przed-po.mp4",
+        "cover": "https://brucleanservice.pl/images/social/reels/reel-rynny-przed-po-cover.jpg",
+        "caption": "Rynny przed i po czyszczeniu. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+        "ids": {
+          "instagram": "BCS-20270120-IG-REEL-01",
+          "facebook": "BCS-20270120-FB-REEL-01"
+        },
+        "voiceover": {
+          "required": true,
+          "networks": [
+            "instagram",
+            "facebook"
+          ],
+          "script_status": "prepare_day_before"
+        }
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270120-FB-STORY-01",
+        "ig_story": "BCS-20270120-IG-STORY-01",
+        "post": "BCS-20270120-IG-POST-01",
+        "ig_reel": "BCS-20270120-IG-REEL-01",
+        "fb_reel": "BCS-20270120-FB-REEL-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Krótka checklista rynien: przelewanie przy deszczu, sople przy okapie, zacieki, luźne obejmy i zapchane rury spustowe.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/blog/czyszczenie-rynien-jesienia.html\n\nKtóry z tych objawów widzicie u siebie?\n\n#rynny #checklista #dom #Kraków",
+      "weather_mode": "snow_free_main",
+      "media_status": "OK: story-rynny-zapchane / rynny-przed-zima-checklista / reel-rynny-przed-po match safe ground-level check + gutter service; no hose-at-eaves advice in main caption."
+    },
+    "2027-01-21": {
+      "id": "BCS-20270121-FB-POST-01",
+      "topic": "sople-kamienica",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-przed.jpg"
+        ],
+        "message": "Kamienice w centrum Krakowa mają wysokie okapy nad chodnikami. Ciepły dzień to okazja, by sprawdzić ich stan bez presji mrozu. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy przy Waszej kamienicy chodnik jest pod okapem?\n\n#sople #kamienica #Kraków #zarządca"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270121-FB-STORY-01",
+        "ig_story": "BCS-20270121-IG-STORY-01",
+        "post": "BCS-20270121-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "W kamienicy sople nad chodnikiem dotyczą przechodniów, a nie tylko mieszkańców. Warto reagować przed odwilżą.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy przy Waszej kamienicy chodnik jest pod okapem?\n\n#sople #kamienica #Kraków #zarządca",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-22": {
+      "id": "BCS-20270122-IG-POST-01",
+      "topic": "dach-mycie",
+      "fb_story": "https://brucleanservice.pl/images/uslugi/dachy/galeria-1.webp",
+      "ig_story": "https://brucleanservice.pl/images/uslugi/dachy/galeria-1.webp",
+      "target_url": "https://brucleanservice.pl/uslugi/mycie-dachow.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/uslugi/dachy/hero.webp"
+        ],
+        "caption": "Mech na północnej połaci dachu nie zniknie sam do wiosny. Styczniowa odwilż pozwala ocenić zakres mycia i zaplanować termin. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/mycie-dachow.html\n\nCzy na dachu widać mech od strony północnej?\n\n#myciedachu #wiosna #Kraków #BruCleanService"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270122-FB-STORY-01",
+        "ig_story": "BCS-20270122-IG-STORY-01",
+        "post": "BCS-20270122-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "story_format": {
+        "source_size": "1200x630",
+        "required_size": "1080x1920 (9:16)",
+        "method": "blurred_background_fill_contain_no_stretch",
+        "note": "Do not stretch or crop out the subject. Render the full real photo centered on a blurred fill of the same frame for FB story photo and IG voiced story video. Preferred final: vertical 9:16 version of the same frame uploaded to the site by Claude (tech request in outbox 2026-12-16-T-MKT-003); then replace fb_story/ig_story URLs, IDs unchanged."
+      },
+      "snow_weather_alternative": "Koniec stycznia to dobry moment, aby zaplanować wiosenne mycie dachu z mchu i osadów.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/mycie-dachow.html\n\nCzy na dachu widać mech od strony północnej?\n\n#myciedachu #wiosna #Kraków #BruCleanService",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-23": {
+      "id": "BCS-20270123-FB-POST-01",
+      "topic": "kostka",
+      "fb_story": "https://brucleanservice.pl/images/uslugi/kostka/galeria-1.webp",
+      "ig_story": "https://brucleanservice.pl/images/uslugi/kostka/galeria-1.webp",
+      "target_url": "https://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/uslugi/kostka/hero.webp"
+        ],
+        "message": "Kostka brukowa po zimie trzyma sól, piasek i ciemne osady w fugach. Podjazd warto obejrzeć teraz i zaplanować mycie na cieplejsze tygodnie. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html\n\nJak wygląda podjazd po zimowych opadach?\n\n#kostkabrukowa #mycie #Kraków #wiosna"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270123-FB-STORY-01",
+        "ig_story": "BCS-20270123-IG-STORY-01",
+        "post": "BCS-20270123-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "story_format": {
+        "source_size": "1200x630",
+        "required_size": "1080x1920 (9:16)",
+        "method": "blurred_background_fill_contain_no_stretch",
+        "note": "Do not stretch or crop out the subject. Render the full real photo centered on a blurred fill of the same frame for FB story photo and IG voiced story video. Preferred final: vertical 9:16 version of the same frame uploaded to the site by Claude (tech request in outbox 2026-12-16-T-MKT-003); then replace fb_story/ig_story URLs, IDs unchanged."
+      },
+      "snow_weather_alternative": "Kostka brukowa po zimie często wymaga mycia z soli, piasku i osadów. Termin wiosenny warto rezerwować wcześniej.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/mycie-kostki-brukowej.html\n\nJak wygląda podjazd po zimowych opadach?\n\n#kostkabrukowa #mycie #Kraków #wiosna",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-24": {
+      "id": "BCS-20270124-IG-POST-01",
+      "topic": "rynny-dachowka",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/czyszczenie-rynien.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-dachowka-przed-po.jpg"
+        ],
+        "caption": "Pod dachówką rynna zbiera drobny gruz i igliwie. Gdy woda przelewa się bokiem, cierpi elewacja i fundament przy ścianie. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nSprawdzaliście rynny po jesiennych liściach?\n\n#rynny #przedipo #dachówka #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270124-FB-STORY-01",
+        "ig_story": "BCS-20270124-IG-STORY-01",
+        "post": "BCS-20270124-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Rynna przy dachówce przed i po czyszczeniu. Różnicę widać dopiero, gdy woda znów płynie swobodnie.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/czyszczenie-rynien.html\n\nSprawdzaliście rynny po jesiennych liściach?\n\n#rynny #przedipo #dachówka #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-25": {
+      "id": "BCS-20270125-FB-POST-01",
+      "topic": "zarzadca-plan",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/plotki-montaz-dach.jpg"
+        ],
+        "message": "Plan przeglądów na cały rok zaczyna się od jednego obchodu: dach, rynny, elewacja i miejsca nad ciągami pieszymi. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy macie listę budynków do zimowego przeglądu?\n\n#zarządcanieruchomości #wspólnota #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270125-FB-STORY-01",
+        "ig_story": "BCS-20270125-IG-STORY-01",
+        "post": "BCS-20270125-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Zarządco: jeden przegląd zimą może połączyć dach, rynny i sople w jednym zgłoszeniu dla wspólnoty.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/dla-biznesu/zarzadcy-nieruchomosci.html\n\nCzy macie listę budynków do zimowego przeglądu?\n\n#zarządcanieruchomości #wspólnota #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-26": {
+      "id": "BCS-20270126-IG-POST-01",
+      "topic": "elewacja-wiosna",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-sucha-elewacja.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/mycie-elewacji.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/wysokosciowe-realizacja-lina.jpg"
+        ],
+        "caption": "Wiosenne mycie elewacji planuje się zimą: najpierw diagnoza zacieków i przyczyn, potem dobór metody do tynku lub kamienia. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/mycie-elewacji.html\n\nKtóra elewacja najbardziej potrzebuje odświeżenia?\n\n#mycieelewacji #wiosna #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270126-FB-STORY-01",
+        "ig_story": "BCS-20270126-IG-STORY-01",
+        "post": "BCS-20270126-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Planowanie wiosennego mycia elewacji zaczyna się od zdjęć ścian i oceny zabrudzeń.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/mycie-elewacji.html\n\nKtóra elewacja najbardziej potrzebuje odświeżenia?\n\n#mycieelewacji #wiosna #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-27": {
+      "id": "BCS-20270127-FB-POST-01",
+      "topic": "plotki-snieg",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-1.jpg",
+      "target_url": "https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/plotki-haki-snieg.jpg"
+        ],
+        "message": "Śnieg na dachu nie rozkłada się równo. Najgroźniejsze są nawisy przy krawędzi, dlatego zabezpieczenia dobiera się do konkretnej połaci. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nCzy po opadach śnieg zsuwa się z dachu warstwami?\n\n#płotkiśniegowe #śnieg #dach #zima"
+      },
+      "reel": {
+        "id": "BCS-20270127-REEL-01",
+        "networks": [
+          "instagram",
+          "facebook"
+        ],
+        "video": "https://brucleanservice.pl/images/social/reels/reel-plotki-montaz.mp4",
+        "cover": "https://brucleanservice.pl/images/social/reels/reel-plotki-montaz-cover.jpg",
+        "caption": "Montaż płotków śniegowych na suchej połaci, zanim spadnie pierwszy śnieg. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html",
+        "ids": {
+          "instagram": "BCS-20270127-IG-REEL-01",
+          "facebook": "BCS-20270127-FB-REEL-01"
+        },
+        "voiceover": {
+          "required": true,
+          "networks": [
+            "instagram",
+            "facebook"
+          ],
+          "script_status": "prepare_day_before"
+        },
+        "snow_weather_caption": "Montaż płotków śniegowych. Kraków i Małopolska, 797 584 863. https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270127-FB-STORY-01",
+        "ig_story": "BCS-20270127-IG-STORY-01",
+        "post": "BCS-20270127-FB-POST-01",
+        "ig_reel": "BCS-20270127-IG-REEL-01",
+        "fb_reel": "BCS-20270127-FB-REEL-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Śnieg zatrzymany przez płotki topnieje stopniowo. To rozwiązanie wspierające, a nie zastępujące odśnieżanie przy dużych opadach.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html\n\nCzy po opadach śnieg zsuwa się z dachu warstwami?\n\n#płotkiśniegowe #śnieg #dach #zima",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-28": {
+      "id": "BCS-20270128-IG-POST-01",
+      "topic": "przemysl-wpusty-odwodnienie",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-siatka-kontrola.jpg"
+        ],
+        "caption": "W magazynach i halach produkcyjnych drożne wpusty dachowe i sprawne odwodnienie to mniej ryzyka zalania towaru po intensywnym deszczu. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html\n\nCzy wpusty na dachu hali są drożne?\n\n#hale #magazyny #wpustydachowe #odwodnienie #Małopolska"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270128-FB-STORY-01",
+        "ig_story": "BCS-20270128-IG-STORY-01",
+        "post": "BCS-20270128-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Hale i magazyny: drożne wpusty dachowe i kontrola śniegu pomagają ograniczyć zalania przy odwilży.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/uslugi/odsniezanie-dachow.html\n\nCzy wpusty na dachu hali są drożne?\n\n#hale #magazyny #odśnieżanie #Małopolska",
+      "weather_mode": "snow_free_main",
+      "media_status": "BLOCKER: same as 06.01 — interim drainage visuals reused; no verified snow-free hall-roof wpust photo on site found 2026-12-20; kosz-dachowy candidate pending rights/upload. Do not publish until visual accepted."
+    },
+    "2027-01-29": {
+      "id": "BCS-20270129-FB-POST-01",
+      "topic": "rynny-siatka",
+      "fb_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-rynny-przed-po.jpg",
+      "target_url": "https://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/rynny-siatka-kontrola.jpg"
+        ],
+        "message": "Siatki i osłony na rynnach pomagają tylko wtedy, gdy rynna pod nimi jest czysta. Kontrola po odwilży pokazuje, czy system działa. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html\n\nMacie siatki i pamiętacie datę ostatniego przeglądu?\n\n#rynny #siatka #przegląd #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270129-FB-STORY-01",
+        "ig_story": "BCS-20270129-IG-STORY-01",
+        "post": "BCS-20270129-FB-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Siatka na rynnie nie zwalnia z kontroli. Sprawdzamy, czy woda przepływa i czy mocowania trzymają.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/realizacje/czyszczenie-rynien-pod-siatka.html\n\nMacie siatki i pamiętacie datę ostatniego przeglądu?\n\n#rynny #siatka #przegląd #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-30": {
+      "id": "BCS-20270130-IG-POST-01",
+      "topic": "wiosna-plan",
+      "fb_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-dachy-plotki-2.jpg",
+      "target_url": "https://brucleanservice.pl/jak-pracujemy.html",
+      "ig_post": {
+        "type": "image",
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/dachy-plotki-sniegowe-3.jpg"
+        ],
+        "caption": "Zimowy przegląd budynku to lista prac na wiosnę bez zgadywania: dach, rynny, elewacja, kostka i okna w jednym planie. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/jak-pracujemy.html\n\nCo planujecie odświeżyć wiosną jako pierwsze?\n\n#wiosna #elewacja #dach #kostka #Kraków"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270130-FB-STORY-01",
+        "ig_story": "BCS-20270130-IG-STORY-01",
+        "post": "BCS-20270130-IG-POST-01"
+      },
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Luty i marzec to czas planowania elewacji, dachów i kostki. Styczniowa wycena pozwala spokojnie wybrać termin.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/jak-pracujemy.html\n\nCo planujecie odświeżyć wiosną jako pierwsze?\n\n#wiosna #elewacja #dach #kostka #Kraków",
+      "weather_mode": "snow_free_main"
+    },
+    "2027-01-31": {
+      "id": "BCS-20270131-FB-POST-01",
+      "topic": "podsumowanie",
+      "fb_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "ig_story": "https://brucleanservice.pl/images/social/story-odsniezanie-sople.jpg",
+      "target_url": "https://brucleanservice.pl/o-firmie.html",
+      "fb_post": {
+        "images": [
+          "https://brucleanservice.pl/images/social/feed/odsniezanie-po.jpg"
+        ],
+        "message": "Koniec stycznia bez mrozu to dobry moment, by podsumować stan budynku po zimie i ustalić priorytety na najbliższe miesiące. Kraków i Małopolska, bezpłatna wycena: 797 584 863.\nhttps://brucleanservice.pl/o-firmie.html\n\nKtóry temat mamy rozwinąć w lutym?\n\n#BruCleanService #Kraków #zima #dach"
+      },
+      "publication_ids": {
+        "fb_story": "BCS-20270131-FB-STORY-01",
+        "ig_story": "BCS-20270131-IG-STORY-01",
+        "post": "BCS-20270131-FB-POST-01"
+      },
+      "note": "Adapt 31.01 text to actual January results before publication. Do not thank in advance for enquiries not yet received.",
+      "ig_story_voiceover": {
+        "required": true,
+        "format": "1080x1920 mp4 (H.264+AAC)",
+        "script_status": "prepare_day_before"
+      },
+      "snow_weather_alternative": "Styczeń to dla dachów czas śniegu, odwilży i ponownych przymrozków. Sprawdzamy sople, rynny i płotki śniegowe oraz planujemy prace wiosenne.\n\n📍 Kraków i Małopolska\n📞 797 584 863\nhttps://brucleanservice.pl/o-firmie.html\n\nKtóry temat mamy rozwinąć w lutym: rynny, elewacje, dachy czy kostkę brukową?\n\n#BruCleanService #Kraków #zima #dach",
+      "weather_mode": "snow_free_main"
+    }
+  },
+  "voiceover": {
+    "decision": "Alexander, 2026-12-16: voiceover for all reels and Instagram stories, effective 2026-12-16",
+    "language": "pl",
+    "voice": "deep energetic male (avocado_v2:qvd_00059)",
+    "speed": 115,
+    "tts_brand_spelling": "Bruklin Serwis",
+    "written_brand": "BruClean Service",
+    "reels": "voice over original video, original audio ducked to ~15%, voice ends before video ends, caption unchanged",
+    "ig_stories": "plan image rendered to 1080x1920 video, duration follows 7-12 s voice script from the day topic",
+    "fb_stories": "photo only, no voice: Facebook Page story tool does not support video",
+    "script_rule": "short Polish script from day topic/caption, no new promises or prices; prepare and save script with the day media before publishing"
+  }
+}
