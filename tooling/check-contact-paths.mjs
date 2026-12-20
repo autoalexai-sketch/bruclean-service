@@ -40,28 +40,9 @@ const pageKeys = {
 };
 
 // Oczekiwana pozycja formularza: [wartość service-type wysyłana do Workera, nazwa usługi].
-// Stare wartości bez zmian; nowe pozycje wysyłają „inne” i nazwę w wiadomości.
-const options = {
-  kostka: ['kostka', 'Mycie i impregnacja kostki brukowej'],
-  elewacje: ['elewacje', 'Mycie elewacji'],
-  dachy: ['dachy', 'Mycie dachów'],
-  okna: ['inne', 'Mycie okien i przeszkleń'],
-  rynny: ['inne', 'Czyszczenie i naprawa rynien'],
-  nieszczelnosci: ['inne', 'Lokalizacja nieszczelności dachu (przeciek)'],
-  'naprawa-dachu': ['inne', 'Naprawa i uszczelnianie dachu'],
-  'naprawa-elewacji': ['inne', 'Drobne naprawy elewacji'],
-  renowacja: ['renowacja', 'Renowacja murów, kamienia, cegły'],
-  wysokosciowe: ['wysokosciowe', 'Prace wysokościowe i alpinizm'],
-  malowanie: ['malowanie', 'Malowanie fasad / obiektów'],
-  piaskowanie: ['piaskowanie', 'Piaskowanie'],
-  przemyslowe: ['inne', 'Czyszczenie przemysłowe / hal'],
-  sprzatanie: ['sprzatanie', 'Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)'],
-  obsluga: ['inne', 'Obsługa budynku (wspólnota, zarządca, firma)'],
-  ptaki: ['inne', 'Zabezpieczenie przed ptakami'],
-  plotki: ['inne', 'Montaż płotków i haków śniegowych'],
-  odsniezanie: ['inne', 'Odśnieżanie dachów i usuwanie sopli'],
-  inne: ['inne', 'Inne / Zlecenie indywidualne'],
-};
+// Źródło: content/services.json (jedyny katalog usług).
+const options = Object.fromEntries(JSON.parse(fs.readFileSync(join(root, 'content/services.json'), 'utf8'))
+  .map(s => [s.id, [s.formValue, s.name]]));
 
 // Strony, na których telefon ma być widoczny bez przewijania.
 const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',

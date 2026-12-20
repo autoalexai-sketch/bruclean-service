@@ -7,14 +7,15 @@
     "build:css": "node tooling/build-css.mjs",
     "check:css": "node tooling/build-css.mjs --check",
     "check:site": "node tooling/check-site.mjs",
-    "check": "npm run check:site && npm run check:nav && npm run check:realizacje && npm run check:css",
+    "check": "npm run check:site && npm run check:nav && npm run check:services && npm run check:realizacje && npm run check:css",
     "build:realizacje": "node tooling/build-realizacje.mjs",
     "preview:realizacje": "node tooling/build-realizacje.mjs --review",
     "check:realizacje": "node tooling/check-realizacje.mjs",
     "serve:realizacje": "node tooling/serve-realizacje.mjs",
     "check:consent": "node tooling/check-consent-browser.mjs",
     "check:contact": "node tooling/check-contact-paths.mjs",
-    "check:nav": "node tooling/check-nav-active.mjs"
+    "check:nav": "node tooling/check-nav-active.mjs",
+    "check:services": "node tooling/check-services.mjs"
   },
   "devDependencies": {
     "@xmldom/xmldom": "0.9.12",
