@@ -188,3 +188,10 @@ Open Graph используется логотип. Sitemap содержит 57 
 - 12–13.12. Вышли исправления цен и формулировок, FAQ по водостокам, калькулятор, видео, кейсы и страницы услуг. GA4 из #90 откачен #91, T-010 остаётся PAUSED. За усилением страницы фасадов в #92 последовало снятие неподтверждённых обещаний в #93. [Релизы](https://github.com/autoalexai-sketch/bruclean-service/pulls?q=is%3Apr+merged%3A2026-12-12..2026-12-13) · [Откат #91](https://github.com/autoalexai-sketch/bruclean-service/pull/91) · [PR #93](https://github.com/autoalexai-sketch/bruclean-service/pull/93)
 - 15.12. T-018, PR #94, опубликован: Pages SUCCESS для `75f47022ceb3484aaaabc4d9e61c38ceb64d8f64`. Деплой подтверждён в документах сверки 18.12. Независимая приёмка остаётся открытой. [Деплой](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/49584403287)
 - 18.12. Согласованы статусы Wiki и Roadmap, исправлены переходы к страницам координации. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68) · [AI-Task-Queue](https://github.com/autoalexai-sketch/bruclean-service/wiki/AI%E2%80%90Task%E2%80%90Queue) · [Decision Timeline](https://github.com/autoalexai-sketch/bruclean-service/wiki/Decision-Timeline)
+
+
+## 2026-12-20 — Stage 7 WebMCP read-only pilot (DRAFT)
+
+- Four browser-native tools, 19 static offer options, real source and quote links; no personal data, network calls, bookings or submissions.
+- Five offline tests passed. Native Chrome 159.0.8154.59 isolated smoke passed with flag enabled; the ordinary browser retained the form with flag disabled. Existing Windows check-site baseline reproduces the same path/line-ending failures; Linux CI and independent review remain required.
+- See content/stage-7-webmcp-pilot.md for the scope, limitations, and next acceptance steps. No deployment or production change.
