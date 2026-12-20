@@ -58,12 +58,14 @@ test('contact and area match reviewed public company metadata', async () => {
   const entity = JSON.parse(readFileSync(join(root, 'content/company-entity.json'), 'utf8'));
   const contact = clone(await tools.bruclean_get_contact.execute({}));
   assert.equal(contact.telephone, entity.telephone.value);
+  assert.equal(contact.source_url, "https://brucleanservice.pl/");
   assert.equal(contact.email, entity.email.value);
   assert.equal(contact.telephone_hours.opens, entity.contactHours.value.opens);
   assert.equal(contact.telephone_hours.closes, entity.contactHours.value.closes);
   assert.deepEqual(contact.telephone_hours.days, entity.contactHours.value.dayOfWeek);
   const area = clone(await tools.bruclean_get_service_area.execute({}));
   assert.deepEqual(area.named_areas, entity.areaServed.value.map(x => x.name));
+  assert.equal(area.source_url, "https://brucleanservice.pl/");
   assert.match(area.description, /100 km/);
 });
 test('invalid, unknown or personal-data inputs rejected; results not mutable', async () => {
@@ -86,3 +88,44 @@ test('legacy API supported; unsupported browsers and stale catalogs fail closed'
   assert.equal(Object.keys(await setup({metadata:[]})).length, 0);
   assert.equal(Object.keys(await setup({reject:true})).length, 4);
 });
+
+function metadataWithChange(change) {
+  return scripts.map(script => {
+    const data = JSON.parse(script.textContent);
+    const business = data["@graph"]?.find(node => node["@id"] === "https://brucleanservice.pl/#business");
+    if (business) change(business);
+    return { textContent: JSON.stringify(data) };
+  });
+}
+const malformedMetadata = [
+  ["missing company name", business => delete business.name],
+  ["blank company name", business => { business.name = " "; }],
+  ["missing telephone", business => delete business.telephone],
+  ["empty telephone", business => { business.telephone = ""; }],
+  ["invalid telephone", business => { business.telephone = "not-a-phone"; }],
+  ["empty email", business => { business.email = " "; }],
+  ["invalid email", business => { business.email = "not-an-email"; }],
+  ["blank description", business => { business.description = " "; }],
+  ["empty service area", business => { business.areaServed = []; }],
+  ["null service area item", business => { business.areaServed = [null]; }],
+  ["missing service area name", business => { business.areaServed = [{}]; }],
+  ["blank service area name", business => { business.areaServed[0].name = " "; }],
+  ["nonstring service area name", business => { business.areaServed[0].name = 123; }],
+  ["missing contact hours", business => delete business.contactPoint.hoursAvailable],
+  ["empty hours object", business => { business.contactPoint.hoursAvailable = {}; }],
+  ["missing days", business => delete business.contactPoint.hoursAvailable.dayOfWeek],
+  ["empty days", business => { business.contactPoint.hoursAvailable.dayOfWeek = []; }],
+  ["invalid day", business => { business.contactPoint.hoursAvailable.dayOfWeek = ["Monday", "Funday"]; }],
+  ["duplicate day", business => { business.contactPoint.hoursAvailable.dayOfWeek = ["Monday", "Monday"]; }],
+  ["missing opening", business => delete business.contactPoint.hoursAvailable.opens],
+  ["invalid time", business => { business.contactPoint.hoursAvailable.opens = "25:00"; }],
+  ["missing closing", business => delete business.contactPoint.hoursAvailable.closes],
+  ["invalid closing", business => { business.contactPoint.hoursAvailable.closes = "20:99"; }],
+  ["reversed same-day hours", business => { business.contactPoint.hoursAvailable.opens = "22:00"; }]
+];
+for (const [label, change] of malformedMetadata) {
+  test("invalid public metadata prevents all registrations: " + label, async () => {
+    const tools = await setup({ metadata: metadataWithChange(change) });
+    assert.equal(Object.keys(tools).length, 0);
+  });
+}

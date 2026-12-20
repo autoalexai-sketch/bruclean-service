@@ -30,6 +30,28 @@
   const noArgs = { type: "object", properties: {}, additionalProperties: false };
   const error = message => ({ error: message });
 
+  // Validate the actual shape we consume; incomplete public metadata must not expose any tools.
+  const isRecord = value => value !== null && typeof value === "object" && !Array.isArray(value);
+  const nonBlank = value => typeof value === "string" && value.trim().length > 0;
+  const validPhone = value => nonBlank(value) && /^\+[1-9]\d{6,14}$/.test(value);
+  const validEmail = value => nonBlank(value) && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  const validTime = value => typeof value === "string" && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value);
+  const validDays = new Set(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]);
+
+  function validBusinessMetadata(business) {
+    if (!isRecord(business) || !nonBlank(business.name) || !nonBlank(business.description) ||
+        !validPhone(business.telephone) || !validEmail(business.email) ||
+        !Array.isArray(business.areaServed) || !business.areaServed.length ||
+        !business.areaServed.every(area => isRecord(area) && nonBlank(area.name))) return false;
+    const hours = business.contactPoint?.hoursAvailable;
+    // The published telephone schedule uses one same-day interval for the listed weekdays.
+    // Reject unsupported schedules rather than implying inaccurate availability.
+    return isRecord(hours) && Array.isArray(hours.dayOfWeek) && hours.dayOfWeek.length > 0 &&
+      hours.dayOfWeek.every(day => validDays.has(day)) &&
+      new Set(hours.dayOfWeek).size === hours.dayOfWeek.length &&
+      validTime(hours.opens) && validTime(hours.closes) && hours.opens < hours.closes;
+  }
+
   async function register() {
     // Current API is on Document; older preview browsers used Navigator.
     const context = document.modelContext || navigator.modelContext;
@@ -55,9 +77,7 @@
     });
     const hours = business?.contactPoint?.hoursAvailable;
     // Fail closed on catalog drift or missing public contact metadata.
-    if (!business || !hours || !Array.isArray(business.areaServed) ||
-        typeof business.telephone !== "string" || typeof business.email !== "string" ||
-        typeof business.description !== "string" || services.some(s => !s || !s.name) ||
+    if (!validBusinessMetadata(business) || services.some(s => !s || !s.name) ||
         services.length !== Object.keys(paths).length ||
         new Set(services.map(s => s.service_id)).size !== services.length) return;
     const ids = services.map(s => s.service_id);
@@ -67,7 +87,7 @@
       named_areas: business.areaServed.map(item => item.name),
       description: business.description,
       availability: assessment,
-      source_url: origin + "/o-firmie.html"
+      source_url: origin + "/"
     };
     const contact = {
       company: business.name,
@@ -76,7 +96,7 @@
       telephone_hours: { days: hours.dayOfWeek, opens: hours.opens, closes: hours.closes, time_zone: "Europe/Warsaw" },
       note: "Godziny kontaktu telefonicznego nie oznaczają dostępności ekip. Bezpłatna wycena po indywidualnym uzgodnieniu.",
       quote_url: origin + "/#kontakt",
-      source_url: origin + "/o-firmie.html"
+      source_url: origin + "/"
     };
     const tools = [
       {

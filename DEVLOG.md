@@ -195,3 +195,5 @@ Open Graph используется логотип. Sitemap содержит 57 
 - Four browser-native tools, 19 static offer options, real source and quote links; no personal data, network calls, bookings or submissions.
 - Five offline tests passed. Native Chrome 159.0.8154.59 isolated smoke passed with flag enabled; the ordinary browser retained the form with flag disabled. Existing Windows check-site baseline reproduces the same path/line-ending failures; Linux CI and independent review remain required.
 - See content/stage-7-webmcp-pilot.md for the scope, limitations, and next acceptance steps. No deployment or production change.
+
+- Follow-up 2026-12-20: Scout found incomplete public metadata accepted by the pilot. 24 negative cases added, 21 reproduced failures before fix; all 29 offline tests pass after strict public metadata validation. Native Chrome 159 smoke passes again. Source links corrected to the actual homepage JSON-LD. Repeat independent QA pending; no deployment.
