@@ -1,0 +1,47 @@
+{
+  "videos": [
+    {
+      "title": "Mycie dachu",
+      "service": "/uslugi/mycie-dachow.html",
+      "src": "/video/mycie-dachu-krakow.mp4",
+      "poster": "/video/mycie-dachu-krakow.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "title": "Mycie elewacji",
+      "service": "/uslugi/mycie-elewacji.html",
+      "src": "/video/mycie-elewacji-krakow.mp4",
+      "poster": "/video/mycie-elewacji-krakow.webp",
+      "width": 540,
+      "height": 960
+    }
+  ],
+  "photoShowcase": {
+    "title": "Zabezpieczenie przed ptakami",
+    "service": "/uslugi/zabezpieczenie-przed-ptakami.html",
+    "photos": [
+      {
+        "path": "/images/uslugi/ptaki/kolce-przed.webp",
+        "width": 1200,
+        "height": 603,
+        "alt": "Parapety okienne zabrudzone ptasimi odchodami przed czyszczeniem",
+        "caption": "Przed: zabrudzone parapety"
+      },
+      {
+        "path": "/images/uslugi/ptaki/kolce-praca.webp",
+        "width": 900,
+        "height": 735,
+        "alt": "Pracownik przy oknie na elewacji, z dostępem linowym",
+        "caption": "W trakcie: praca na wysokości"
+      },
+      {
+        "path": "/images/uslugi/ptaki/kolce-po.webp",
+        "width": 1200,
+        "height": 654,
+        "alt": "Oczyszczony parapet z zamontowanymi kolcami przeciw ptakom",
+        "caption": "Po: oczyszczony parapet i kolce"
+      }
+    ]
+  }
+}

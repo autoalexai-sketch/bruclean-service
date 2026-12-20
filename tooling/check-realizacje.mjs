@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { parse } from 'parse5';
 import { buildSection } from './realizacje-integration.mjs';
-import { pathOf, registry, renderSite, section } from './realizacje.mjs';
+import { existingMedia, pathOf, registry, renderSite, section } from './realizacje.mjs';
 
 const origin = 'https://brucleanservice.pl';
 const review = renderSite(undefined, { review: true });
@@ -111,6 +111,24 @@ function inspect(pages, reviewMode) {
 }
 inspect(review, true);
 inspect(release, false);
+if (release.size) {
+  const html = release.get(section);
+  const comparisons = registry.filter(entry => entry.publicationStatus === 'approved' && entry.beforeImage && entry.afterImage);
+  assert.equal((html.match(/aria-label="Porównanie zdjęć przed i po"/g) ?? []).length, comparisons.length);
+  for (const entry of comparisons) {
+    assert(html.includes('src="' + entry.beforeImage.path + '"'));
+    assert(html.includes('src="' + entry.afterImage.path + '"'));
+  }
+  const videos = [...html.matchAll(/<video\b[^>]*>/g)].map(match => match[0]);
+  assert.equal(videos.length, existingMedia.videos.length);
+  for (const video of videos) {
+    assert.match(video, /\bcontrols\b/);
+    assert.match(video, /\bpreload="none"/);
+    assert.doesNotMatch(video, /\bautoplay\b/);
+  }
+  for (const video of existingMedia.videos) assert(html.includes('src="' + video.src + '"'));
+  for (const photo of existingMedia.photoShowcase.photos) assert(html.includes('src="' + photo.path + '"'));
+}
 for (const [path, html] of release) {
   const file = '.' + (path.endsWith('/') ? path + 'index.html' : path);
   assert.equal(readFileSync(file, 'utf8'), html, 'Stale release file: ' + file);
