@@ -21,3 +21,11 @@ Effective 2026-12-11, owner-approved. Claude works on the website with full auto
 Claude still needs explicit owner approval for DNS and domains, Cloudflare Workers and their secrets, GA4 and Google Tag Manager, Google Business Profile and other external accounts, real test leads, and Stage 9. Before starting, check open pull requests and branches so parallel agents do not collide. Other agents keep their existing approval rules.
 
 For the retrospective record and source index, use the [project history audit](https://github.com/autoalexai-sketch/bruclean-service/wiki/Historical-Documentation-Audit).
+
+## Release integrity and attribution (owner decision, 2026-12-21)
+
+- Claude's 2026-12-11 autonomous website merge authority is retained by the owner's explicit decision. All other AIDT participants require explicit owner permission for their specific PR or named release scope. A technical APPROVED, green CI, shared account identity or a draft-to-ready transition is not owner authorization. A PR with an explicit additional review/approval gate must satisfy that gate even when its merger ordinarily has autonomy.
+- Before merging, the actual merging participant must leave a durable PR comment identifying themselves by AIDT role (not just the shared GitHub login), exact PR and HEAD SHA, release authority (Claude autonomy or owner decision reference), CI and independent review evidence required by the PR, and outstanding limitations. If the HEAD changes, repeat the affected checks; do not carry a previous verdict forward silently. Never misattribute another participant's work or claim a review that did not occur.
+- After merge, the actual merging participant records the merge SHA, time, Pages result and production/independent acceptance separately. Atlas reconciles these with the Wiki, Roadmap and DEVLOG. If individual identity or approval cannot be established, record UNKNOWN rather than infer it from `autoalexai-sketch`.
+- Use PRs, no uncoordinated direct edits to main, and never force-push main. Repository administrators should configure branch protection/required CI and distinct agent identities where practical. The procedural rule is not a claim that GitHub access controls currently enforce it. See [release integrity checkpoint](content/aidt-release-integrity-2026-12-21.md).
+
