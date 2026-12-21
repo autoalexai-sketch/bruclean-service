@@ -1,5 +1,20 @@
 # DevLog — brucleanservice.pl
 
+## 2026-12-21 — VideoObject: uploadDate с часовым поясом
+
+На uslugi/mycie-dachow.html и uslugi/mycie-elewacji.html `uploadDate` был датой без времени и часового пояса (`2026-12-13`). Теперь `2026-12-13T08:54:17+01:00` — время первого успешного деплоя GitHub Pages с этими видео (main `69a8b38`, deployment 8509230856, статус success 2026-12-13T07:54:17Z). check-site теперь требует у VideoObject дату-время ISO 8601 с часовым поясом; без исправления падает (exit 1). Остальные поля не менялись.
+
+
+## 2026-12-20 — T-028 · продолжение #105, 16 статей
+
+Общая форма без параметра выбирала kostka даже при запросе мойки крыши. В статьях теперь явно задан ключ услуги и доступна телефонная ссылка. В сравнении методов для брусчатки кнопка звонка раньше открывала форму. Теперь есть звонок и две отдельные ссылки на расчёт. Сохранены ссылки на страницы услуг. Chrome 390/1440, локальные HTML/CSS/JS, внешние запросы отключены. Проверка клавиатурой 66/66, tel: 32/32 без набора. Результаты касаются ветки, не заказов. До публикации сверить HEAD и CI, после повторить проверку на сайте.
+
+
+## 2026-12-20 — T-028 · контакт из статьи о снегозадержателях
+
+Ветка для проверки. Две ссылки из blog/plotki-sniegowe-na-dachu.html передают usluga=plotki в существующую форму. Добавлена ссылка для звонка. Статически сверены ключ и номер. Перед выпуском проверить выбор услуги на мобильном и ПК без отправки и звонка. После выпуска отдельно сравнить обращения и клики за сопоставимые периоды. Результат по заказам пока неизвестен.
+
+
 ## 2026-07-22 — Баг мобильного меню («вместо меню высвечивается номер телефона»)
 
 ### Симптом
@@ -197,3 +212,7 @@ Open Graph используется логотип. Sitemap содержит 57 
 - See content/stage-7-webmcp-pilot.md for the scope, limitations, and next acceptance steps. No deployment or production change.
 
 - Follow-up 2026-12-20: Scout found incomplete public metadata accepted by the pilot. 24 negative cases added, 21 reproduced failures before fix; all 29 offline tests pass after strict public metadata validation. Native Chrome 159 smoke passes again. Source links corrected to the actual homepage JSON-LD. Repeat independent QA pending; no deployment.
+
+- 2026-12-21: PR #103 reconciled with merged service catalog #104 and latest main. Generated browser route mapping from `content/services.json`, with staleness check in npm/CI, exact tool output parity, catalog-driven native test and Oferta fallback for services without a dedicated page. Owner requested fix and necessary releases; fresh QA and CI on the exact new HEAD still required before acceptance. No production change in this draft.
+
+- Candidate author verification: generated route check PASS; offline WebMCP tests 30/30; adding a catalog entry or changing a route without generation fails the CLI check. Both mutations restored. This does not substitute for independent QA or full CI.

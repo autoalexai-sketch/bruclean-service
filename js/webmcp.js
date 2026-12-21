@@ -2,27 +2,29 @@
 (() => {
   "use strict";
   const origin = "https://brucleanservice.pl";
+  // BEGIN GENERATED SERVICE PATHS (content/services.json)
   const paths = Object.freeze({
-    kostka: "/uslugi/mycie-kostki-brukowej.html",
-    elewacje: "/uslugi/mycie-elewacji.html",
-    dachy: "/uslugi/mycie-dachow.html",
-    okna: "/uslugi/mycie-okien.html",
-    rynny: "/uslugi/czyszczenie-rynien.html",
-    nieszczelnosci: "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
+    "kostka": "/uslugi/mycie-kostki-brukowej.html",
+    "elewacje": "/uslugi/mycie-elewacji.html",
+    "dachy": "/uslugi/mycie-dachow.html",
+    "okna": "/uslugi/mycie-okien.html",
+    "rynny": "/uslugi/czyszczenie-rynien.html",
+    "nieszczelnosci": "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
     "naprawa-dachu": "/uslugi/naprawa-uszczelnianie-dachow.html",
     "naprawa-elewacji": "/uslugi/naprawa-elewacji.html",
-    renowacja: "/",
-    wysokosciowe: "/uslugi/prace-wysokosciowe.html",
-    malowanie: "/uslugi/malowanie-impregnacja.html",
-    piaskowanie: "/",
-    przemyslowe: "/uslugi/czyszczenie-przemyslowe.html",
-    sprzatanie: "/uslugi/sprzatanie-pomieszczen.html",
-    obsluga: "/dla-biznesu/",
-    ptaki: "/uslugi/zabezpieczenie-przed-ptakami.html",
-    plotki: "/uslugi/montaz-plotkow-sniegowych.html",
-    odsniezanie: "/uslugi/odsniezanie-dachow.html",
-    inne: "/"
+    "renowacja": "/#oferta",
+    "wysokosciowe": "/uslugi/prace-wysokosciowe.html",
+    "malowanie": "/uslugi/malowanie-impregnacja.html",
+    "piaskowanie": "/#oferta",
+    "przemyslowe": "/uslugi/czyszczenie-przemyslowe.html",
+    "sprzatanie": "/uslugi/sprzatanie-pomieszczen.html",
+    "obsluga": "/dla-biznesu/",
+    "ptaki": "/uslugi/zabezpieczenie-przed-ptakami.html",
+    "plotki": "/uslugi/montaz-plotkow-sniegowych.html",
+    "odsniezanie": "/uslugi/odsniezanie-dachow.html",
+    "inne": "/#oferta"
   });
+  // END GENERATED SERVICE PATHS
   const assessment = "Zakres, cena, dojazd i termin wymagają indywidualnego uzgodnienia. Nie jest to rezerwacja ani potwierdzenie dostępności.";
   const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   const objectArgs = (args, keys) => args !== null && typeof args === "object" &&

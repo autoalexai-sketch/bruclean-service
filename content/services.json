@@ -1,0 +1,21 @@
+[
+  { "id": "kostka", "name": "Mycie i impregnacja kostki brukowej", "formValue": "kostka", "url": "/uslugi/mycie-kostki-brukowej.html" },
+  { "id": "elewacje", "name": "Mycie elewacji", "formValue": "elewacje", "url": "/uslugi/mycie-elewacji.html" },
+  { "id": "dachy", "name": "Mycie dachów", "formValue": "dachy", "url": "/uslugi/mycie-dachow.html" },
+  { "id": "okna", "name": "Mycie okien i przeszkleń", "formValue": "inne", "url": "/uslugi/mycie-okien.html" },
+  { "id": "rynny", "name": "Czyszczenie i naprawa rynien", "formValue": "inne", "url": "/uslugi/czyszczenie-rynien.html" },
+  { "id": "nieszczelnosci", "name": "Lokalizacja nieszczelności dachu (przeciek)", "formValue": "inne", "url": "/uslugi/lokalizacja-nieszczelnosci-dachow.html" },
+  { "id": "naprawa-dachu", "name": "Naprawa i uszczelnianie dachu", "formValue": "inne", "url": "/uslugi/naprawa-uszczelnianie-dachow.html" },
+  { "id": "naprawa-elewacji", "name": "Drobne naprawy elewacji", "formValue": "inne", "url": "/uslugi/naprawa-elewacji.html" },
+  { "id": "renowacja", "name": "Renowacja murów, kamienia, cegły", "formValue": "renowacja", "url": null },
+  { "id": "wysokosciowe", "name": "Prace wysokościowe i alpinizm", "formValue": "wysokosciowe", "url": "/uslugi/prace-wysokosciowe.html" },
+  { "id": "malowanie", "name": "Malowanie fasad / obiektów", "formValue": "malowanie", "url": "/uslugi/malowanie-impregnacja.html" },
+  { "id": "piaskowanie", "name": "Piaskowanie", "formValue": "piaskowanie", "url": null },
+  { "id": "przemyslowe", "name": "Czyszczenie przemysłowe / hal", "formValue": "inne", "url": "/uslugi/czyszczenie-przemyslowe.html" },
+  { "id": "sprzatanie", "name": "Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)", "formValue": "sprzatanie", "url": "/uslugi/sprzatanie-pomieszczen.html" },
+  { "id": "obsluga", "name": "Obsługa budynku (wspólnota, zarządca, firma)", "formValue": "inne", "url": "/dla-biznesu/" },
+  { "id": "ptaki", "name": "Zabezpieczenie przed ptakami", "formValue": "inne", "url": "/uslugi/zabezpieczenie-przed-ptakami.html" },
+  { "id": "plotki", "name": "Montaż płotków i haków śniegowych", "formValue": "inne", "url": "/uslugi/montaz-plotkow-sniegowych.html" },
+  { "id": "odsniezanie", "name": "Odśnieżanie dachów i usuwanie sopli", "formValue": "inne", "url": "/uslugi/odsniezanie-dachow.html" },
+  { "id": "inne", "name": "Inne / Zlecenie indywidualne", "formValue": "inne", "url": null }
+]

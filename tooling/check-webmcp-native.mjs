@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, sep } from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://brucleanservice.pl';
+const catalog = JSON.parse(readFileSync(resolve(root, 'content/services.json'), 'utf8'));
 const headers = { 'content-type': 'text/html; charset=utf-8' };
 async function run(enabled) {
   const browser = await chromium.launch({
@@ -59,7 +60,8 @@ async function run(enabled) {
       return { names, list, service, area, contact };
     });
     assert.deepEqual(result.names, ['bruclean_get_contact','bruclean_get_service','bruclean_get_service_area','bruclean_list_services']);
-    assert.equal(result.list.services.length, 19);
+    assert.deepEqual(result.list.services.map(s => [s.service_id, s.name, s.information_url]),
+      catalog.map(s => [s.id, s.name, origin + (s.url ?? '/#oferta')]));
     assert.equal(result.service.quote_url, origin + '/?usluga=ptaki#kontakt');
     assert.ok(result.area.named_areas.includes('Kraków'));
     assert.equal(result.contact.telephone,'+48797584863');

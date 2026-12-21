@@ -4,10 +4,12 @@ import { readFileSync, existsSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { renderServicePaths, syncServicePaths } from './build-webmcp-catalog.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const html = readFileSync(join(root, 'index.html'), 'utf8');
 const code = readFileSync(join(root, 'js/webmcp.js'), 'utf8');
+const catalog = JSON.parse(readFileSync(join(root, 'content/services.json'), 'utf8'));
 const scripts = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => ({ textContent: m[1] }));
 const options = [...html.matchAll(/<option[^>]*data-usluga="([^"]+)"[^>]*>([^<]+)<\/option>/g)]
   .map(m => ({ dataset: { usluga: m[1] }, textContent: m[2] }));
@@ -41,6 +43,9 @@ test('current API exposes exactly four read-only tools and all current service o
   assert.equal(list.services.length, options.length);
   assert.deepEqual(list.services.map(x => x.service_id), options.map(x => x.dataset.usluga));
   assert.equal(new Set(list.services.map(x => x.service_id)).size, options.length);
+  assert.deepEqual(list.services.map(s => [s.service_id, s.name, s.information_url]),
+    catalog.map(s => [s.id, s.name, 'https://brucleanservice.pl' + (s.url ?? '/#oferta')]));
+  assert.match(html, /id="oferta"/);
   for (const service of list.services) {
     const dest = new URL(service.information_url);
     assert.equal(dest.origin, 'https://brucleanservice.pl');
@@ -129,3 +134,19 @@ for (const [label, change] of malformedMetadata) {
     assert.equal(Object.keys(tools).length, 0);
   });
 }
+
+
+test('generated browser routes exactly match the canonical catalog', () => {
+  assert.equal(syncServicePaths(code, catalog), code);
+  const expanded = [...catalog, { id: 'new-service', name: 'Test only', formValue: 'inne', url: null }];
+  const regenerated = syncServicePaths(code, expanded);
+  assert.notEqual(regenerated, code);
+  assert.ok(regenerated.includes('"new-service": "/#oferta"'));
+  assert.equal(syncServicePaths(regenerated, expanded), regenerated);
+  const changedRoute = catalog.map((s, i) => i === 0 ? { ...s, url: '/uslugi/other.html' } : s);
+  assert.notEqual(syncServicePaths(code, changedRoute), code);
+  assert.throws(() => renderServicePaths([...catalog, catalog[0]]), /duplicate/);
+  assert.throws(() => renderServicePaths([{id: '__proto__', url: null}]), /Invalid/);
+  assert.throws(() => renderServicePaths([{id: 'bad-link', url: '//example.com/'}]), /Invalid/);
+  assert.throws(() => syncServicePaths('missing markers', catalog), /exactly one/);
+});
