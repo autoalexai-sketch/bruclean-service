@@ -50,7 +50,7 @@ const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.
   '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
   '/uslugi/naprawa-elewacji.html',
   ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file)];
-const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 1100], [1023, 768], [1024, 768], [1279, 800], [1440, 900]];
+const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 768], [800, 800], [1023, 768], [1024, 768], [1279, 800], [1440, 900]];
 
 let fail = 0;
 const ok = (condition, message) => { if (!condition) { fail++; console.log('FAIL', message); } };
@@ -128,12 +128,23 @@ for (const [width, height] of viewports) {
     ok(result.hrefs.every(href => href === phone), `${width} ${path}: inny numer ${result.hrefs}`);
     ok(result.banner, `${width} ${path}: brak banera prywatności, sprawdzenie zasłaniania nic nie znaczy`);
     ok(result.telOnTop, `${width} ${path}: telefon w nagłówku zasłonięty`);
-    if (path.startsWith('/dla-biznesu/') && width <= 800 && height >= 740) ok(result.formOnTop, `${width} ${path}: przycisk wyceny niewidoczny na pierwszym ekranie`);
+    if (path.startsWith('/dla-biznesu/') && width < 1024 && height >= 740) ok(result.formOnTop, `${width} ${path}: przycisk wyceny niewidoczny na pierwszym ekranie`);
     ok(result.headerTel === 1, `${width} ${path}: przycisków telefonu w nagłówku: ${result.headerTel}, ma być 1`);
     ok(result.logoRatio > 2, `${width} ${path}: ściśnięte logo (proporcja ${result.logoRatio.toFixed(2)})`);
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
     ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
     ok(!result.outside.length, `${width} ${path}: treść poza ekranem: ${result.outside.slice(0, 3).join(' | ')}`);
+    // Otwarte menu mobilne: każdy link musi być klikalny, także przy otwartym banerze prywatności.
+    if (width < 1024 && await page.locator('#mobile-menu-btn').count()) {
+      await page.click('#mobile-menu-btn');
+      const covered = await page.evaluate(() => [...document.querySelectorAll('#mobile-menu a')]
+        .filter(a => a.checkVisibility()).filter(a => {
+          a.scrollIntoView({ block: 'nearest' });
+          const r = a.getBoundingClientRect();
+          return !a.contains(document.elementFromPoint(r.left + Math.min(r.width / 2, 60), r.top + r.height / 2));
+        }).map(a => a.textContent.trim().slice(0, 25)));
+      ok(!covered.length, `${width} ${path}: zasłonięte linki w menu: ${covered.join(' | ')}`);
+    }
     console.log(width, path, 'tel=' + result.hrefs.length, 'overflow=' + result.overflow, 'header=' + result.headerOverflow);
     if (outDir && width <= 390) await page.screenshot({ path: `${outDir}/${width}${path.replace(/\W+/g, '_')}.png` });
     await page.close();

@@ -28,7 +28,7 @@
 
 .privacy-banner {
   position: fixed;
-  z-index: 60;
+  z-index: 55; /* above the sticky header (50), below the open mobile menu (60) */
   bottom: .75rem;
   left: .75rem;
   width: min(29rem, calc(100vw - 5.5rem));
@@ -43,6 +43,21 @@ body:has(#bc-widget-window.open) .privacy-banner {
 }
 
 .privacy-banner .privacy-actions button { flex-basis: 7rem; }
+
+/* Tablets: a low, wide card with all four choices in one row, so the hero buttons
+   above it stay visible. The right edge leaves room for WhatsApp and chat. */
+@media (min-width: 40.0625rem) and (max-width: 63.9375rem) {
+  section.privacy-banner {
+    width: calc(100vw - 7rem);
+    padding: .625rem .875rem;
+    font-size: .8125rem;
+    line-height: 1.35;
+  }
+  section.privacy-banner h2 { font-size: .9375rem; }
+  section.privacy-banner p { margin: .2rem 0 .5rem; }
+  section.privacy-banner .privacy-actions { gap: .375rem; }
+  section.privacy-banner .privacy-actions button { padding: .375rem .5rem; font-size: .8125rem; line-height: 1.2; }
+}
 
 /* Desktop: a low strip along the bottom edge instead of a tall card, so the hero
    buttons above the fold stay visible. Title and text run as one paragraph on the left,
