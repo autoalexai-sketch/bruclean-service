@@ -19,6 +19,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: node --test tooling/check-webmcp.mjs
       - name: Build GitHub Pages without deploying
         uses: actions/jekyll-build-pages@v1
         with:
@@ -38,6 +39,8 @@ jobs:
           cmp css/tailwind.min.css .build/pages/css/tailwind.min.css
           cd .build/pages
           node ../../tooling/check-site.mjs
+      - name: AIDT knowledge-integrity regression tests
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tooling/knowledge-integrity -v
       - name: Install Chromium for consent tests
         run: npx playwright install --with-deps chromium
       - name: Verify consent on the generated site in Chromium

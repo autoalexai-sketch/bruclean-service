@@ -1,5 +1,10 @@
 # DevLog — brucleanservice.pl
 
+## 2026-12-21 — VideoObject: uploadDate с часовым поясом
+
+На uslugi/mycie-dachow.html и uslugi/mycie-elewacji.html `uploadDate` был датой без времени и часового пояса (`2026-12-13`). Теперь `2026-12-13T08:54:17+01:00` — время первого успешного деплоя GitHub Pages с этими видео (main `69a8b38`, deployment 8509230856, статус success 2026-12-13T07:54:17Z). check-site теперь требует у VideoObject дату-время ISO 8601 с часовым поясом; без исправления падает (exit 1). Остальные поля не менялись.
+
+
 ## 2026-12-20 — T-028 · продолжение #105, 16 статей
 
 Общая форма без параметра выбирала kostka даже при запросе мойки крыши. В статьях теперь явно задан ключ услуги и доступна телефонная ссылка. В сравнении методов для брусчатки кнопка звонка раньше открывала форму. Теперь есть звонок и две отдельные ссылки на расчёт. Сохранены ссылки на страницы услуг. Chrome 390/1440, локальные HTML/CSS/JS, внешние запросы отключены. Проверка клавиатурой 66/66, tel: 32/32 без набора. Результаты касаются ветки, не заказов. До публикации сверить HEAD и CI, после повторить проверку на сайте.
@@ -199,9 +204,24 @@ Open Graph используется логотип. Sitemap содержит 57 
 - 15.12. T-018, PR #94, опубликован: Pages SUCCESS для `75f47022ceb3484aaaabc4d9e61c38ceb64d8f64`. Деплой подтверждён в документах сверки 18.12. Независимая приёмка остаётся открытой. [Деплой](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/49584403287)
 - 18.12. Согласованы статусы Wiki и Roadmap, исправлены переходы к страницам координации. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68) · [AI-Task-Queue](https://github.com/autoalexai-sketch/bruclean-service/wiki/AI%E2%80%90Task%E2%80%90Queue) · [Decision Timeline](https://github.com/autoalexai-sketch/bruclean-service/wiki/Decision-Timeline)
 
-## 2026-12-20 — Realizacje: stronger visual catalogue (draft)
+## 2026-12-20 — Realizacje: stronger visual catalogue (PR #106)
 
 - Owner requested using Bzik's media archive to strengthen website photos and video. Current catalogue had 14 approved cases, one cover per card and no films.
 - Phase 1: the generated catalogue presents 13 existing approved before/after pairs, 30 photographs including three anonymous bird-protection photos already published in PR #99, and two already-published service films (roof and facade). No new media binaries, client identities, case URLs or sitemap entries. Video controls, poster, preload=none; no autoplay. Published source pages are checked via content/realizacje-media.json.
 - Tests: check:realizacje passed (14 registry entries, 15 review/release pages), check:css passed. Isolated local Chrome at 320/390/1440: 30/30 photos loaded, 13 pairs, correct CTA, no document overflow, no script errors, zero video requests before playback. Both videos played locally at 390. Windows full check: site checker reports the existing separator/canonical issue (8 errors); Linux CI required. No test weakened.
-- Phase 2: Bzik inbox request `marketing/bzik/inbox/2026-12-20-realizacje-website-media.md` requests 8–12 distinct verified cases and a private export. Media rights, sequence and assignment per new case still require confirmation; no raw archive will be placed in public GitHub. Claude and Scout review before release. Main/production unchanged during this development.
+- Phase 2: Bzik inbox request `marketing/bzik/inbox/2026-12-20-realizacje-website-media.md` requests 8–12 distinct verified cases and a private export. Media rights, sequence and assignment per new case still require confirmation; no raw archive will be placed in public GitHub. Bzik's new media will come in a separate PR.
+- Release 2026-12-22: Claude technical review and Scout QA (PASS WITH LIMITATIONS) on `e1225d0`; the owner approved the release. Merge SHA, Pages and production checks are recorded in PR #106 and Roadmap #68.
+
+## 2026-12-20 — Stage 7 WebMCP read-only pilot (PR #103)
+
+- Four browser-native tools, 19 static offer options, real source and quote links; no personal data, network calls, bookings or submissions.
+- Five offline tests passed. Native Chrome 159.0.8154.59 isolated smoke passed with flag enabled; the ordinary browser retained the form with flag disabled. Existing Windows check-site baseline reproduces the same path/line-ending failures; Linux CI and independent review remain required.
+- See content/stage-7-webmcp-pilot.md for the scope, limitations, and next acceptance steps. No deployment or production change.
+
+- Follow-up 2026-12-20: Scout found incomplete public metadata accepted by the pilot. 24 negative cases added, 21 reproduced failures before fix; all 29 offline tests pass after strict public metadata validation. Native Chrome 159 smoke passes again. Source links corrected to the actual homepage JSON-LD. Repeat independent QA pending; no deployment.
+
+- 2026-12-21: PR #103 reconciled with merged service catalog #104 and latest main. Generated browser route mapping from `content/services.json`, with staleness check in npm/CI, exact tool output parity, catalog-driven native test and Oferta fallback for services without a dedicated page. Owner requested fix and necessary releases; fresh QA and CI on the exact new HEAD still required before acceptance. No production change in this draft.
+
+- Candidate author verification: generated route check PASS; offline WebMCP tests 30/30; adding a catalog entry or changing a route without generation fails the CLI check. Both mutations restored. This does not substitute for independent QA or full CI.
+
+- Release 2026-12-22: Scout QA PASS on `c9f57cd`, owner approved. Merged to main `9178e53`, Pages success. Production smoke in Chromium 158: 4 tools and 19 services with the flag on, unchanged page with it off, 0 requests during tool calls.

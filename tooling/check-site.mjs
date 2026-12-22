@@ -136,6 +136,10 @@ function checkEntityReferences(path, data) {
       data.publisher?.['@id'] !== entityIds.organization) {
     report(path, 'publisher must reference ' + entityIds.organization);
   }
+  if (data['@type'] === 'VideoObject' &&
+      !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/.test(data.uploadDate ?? '')) {
+    report(path, 'VideoObject.uploadDate must be an ISO 8601 date-time with a time zone');
+  }
 
   for (const value of Object.values(data)) checkEntityReferences(path, value);
 }
