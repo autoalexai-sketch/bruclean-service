@@ -100,6 +100,11 @@ for (const [width, height] of viewports) {
       const header = document.querySelector('header');
       const shown = [...header.querySelectorAll('a, button, img, span')]
         .filter(e => e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }));
+      // Pierwsza wizyta: baner prywatności jest otwarty i nie może zasłaniać kontaktu.
+      const onTop = a => { const r = a.getBoundingClientRect(); return a.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)); };
+      const banner = !!document.querySelector('.privacy-banner')?.checkVisibility();
+      const telOnTop = shown.some(e => e.matches('a[href^="tel:"]') && onTop(e));
+      const formOnTop = [...document.querySelectorAll('main a[href*="#kontakt"]')].filter(visible).some(onTop);
       const headerTel = shown.filter(e => e.matches('a[href^="tel:"]')).length;
       const logo = header.querySelector('img').getBoundingClientRect();
       const headerOverflow = Math.max(0, ...shown.map(e => Math.round(e.getBoundingClientRect().right - innerWidth)));
@@ -117,10 +122,13 @@ for (const [width, height] of viewports) {
           outside.push(e.tagName + ' szerszy o ' + (e.scrollWidth - e.clientWidth) + 'px: ' + e.textContent.trim().slice(0, 30));
         }
       }
-      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow, headerTel, logoRatio: logo.width / logo.height, outside };
+      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow, banner, telOnTop, formOnTop, headerTel, logoRatio: logo.width / logo.height, outside };
     });
     ok(result.hrefs.length >= 1, `${width} ${path}: brak telefonu na pierwszym ekranie`);
     ok(result.hrefs.every(href => href === phone), `${width} ${path}: inny numer ${result.hrefs}`);
+    ok(result.banner, `${width} ${path}: brak banera prywatności, sprawdzenie zasłaniania nic nie znaczy`);
+    ok(result.telOnTop, `${width} ${path}: telefon w nagłówku zasłonięty`);
+    if (path.startsWith('/dla-biznesu/') && width <= 800 && height >= 740) ok(result.formOnTop, `${width} ${path}: przycisk wyceny niewidoczny na pierwszym ekranie`);
     ok(result.headerTel === 1, `${width} ${path}: przycisków telefonu w nagłówku: ${result.headerTel}, ma być 1`);
     ok(result.logoRatio > 2, `${width} ${path}: ściśnięte logo (proporcja ${result.logoRatio.toFixed(2)})`);
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
