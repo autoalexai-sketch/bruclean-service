@@ -48,7 +48,8 @@ const options = Object.fromEntries(JSON.parse(fs.readFileSync(join(root, 'conten
 const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',
   '/dla-biznesu/zarzadcy-nieruchomosci.html', '/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html',
   '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
-  '/uslugi/naprawa-elewacji.html'];
+  '/uslugi/naprawa-elewacji.html',
+  ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file)];
 const viewports = [[320, 640], [360, 740], [390, 844], [1024, 768], [1279, 800], [1440, 900]];
 
 let fail = 0;
