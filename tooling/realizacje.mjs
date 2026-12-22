@@ -19,6 +19,10 @@ const services = {
 const layout = readFileSync(new URL('../content/realizacje-layout.html.tpl', import.meta.url), 'utf8');
 export const registry = JSON.parse(readFileSync(new URL('../content/realizacje.json', import.meta.url), 'utf8'));
 
+// Reuse only media that already appears on a published service page.
+// New material from the marketing archive must pass the case publication gate first.
+export const existingMedia = JSON.parse(readFileSync(new URL('../content/realizacje-media.json', import.meta.url), 'utf8'));
+
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const imagePath = /^\/images\/[a-z0-9/_-]+\.(?:webp|jpg|png)$/;
 const fields = ['objectType', 'location', 'completionDate', 'scopeOfWork', 'method', 'result'];
@@ -131,6 +135,70 @@ function descriptionOf(entry) {
   return entry.publicationStatus === 'approved' ? entry.summary : entry.draftText;
 }
 
+function validateExistingMedia() {
+  const sources = new Set();
+  function approvedService(service) {
+    assert(/^\/uslugi\/[a-z0-9-]+\.html$/.test(service) && existsSync('.' + service));
+    return readFileSync('.' + service, 'utf8');
+  }
+  function checkAsset(path, source, pattern) {
+    assert(typeof path === 'string' && pattern.test(path) && existsSync('.' + path), 'Missing gallery asset: ' + path);
+    assert(source.includes(path) || source.includes(path.slice(1)), 'Gallery asset is not on its published service page: ' + path);
+    assert(!sources.has(path), 'Duplicate gallery asset: ' + path);
+    sources.add(path);
+  }
+  for (const video of existingMedia.videos) {
+    const source = approvedService(video.service);
+    assert(nonempty(video.title) && Number.isInteger(video.width) && video.width > 0 && Number.isInteger(video.height) && video.height > 0);
+    checkAsset(video.src, source, /^\/video\/[a-z0-9-]+\.mp4$/);
+    checkAsset(video.poster, source, /^\/video\/[a-z0-9-]+\.webp$/);
+  }
+  const gallery = existingMedia.photoShowcase;
+  assert(nonempty(gallery.title) && gallery.photos.length > 0);
+  const source = approvedService(gallery.service);
+  for (const photo of gallery.photos) {
+    assert(nonempty(photo.alt) && nonempty(photo.caption) && Number.isInteger(photo.width) && photo.width > 0 && Number.isInteger(photo.height) && photo.height > 0);
+    checkAsset(photo.path, source, imagePath);
+  }
+}
+
+function cardPhotos(entry) {
+  if (!entry.beforeImage || !entry.afterImage) return image(coverOf(entry));
+  return `<div class="grid grid-cols-2 gap-2" aria-label="Porównanie zdjęć przed i po">
+            ${[entry.beforeImage, entry.afterImage].map((photo, index) => `<figure class="space-y-2">${image(photo)}
+              <figcaption class="text-sm font-bold text-brand-gray">${index === 0 ? 'Przed' : 'Po'}</figcaption>
+            </figure>`).join('\n')}
+          </div>`;
+}
+
+function mediaSections() {
+  const gallery = existingMedia.photoShowcase;
+  return `<section id="filmy" class="space-y-4">
+      <h2 class="text-2xl font-bold">Filmy z realizacji</h2>
+      <div class="grid gap-6 sm:grid-cols-2">
+        ${existingMedia.videos.map(video => `<article class="bg-white rounded-2xl border border-gray-200 p-4 space-y-3">
+          <h3 class="text-xl font-bold">${escape(video.title)}</h3>
+          <video controls playsinline preload="none" poster="${video.poster}" width="${video.width}" height="${video.height}" class="block w-full rounded-xl bg-brand-dark" style="height:360px;max-height:65vh;object-fit:contain" aria-label="${escape(video.title)} – film z realizacji">
+            <source src="${video.src}" type="video/mp4">
+            <p>Film jest dostępny na <a href="${video.service}">stronie usługi</a>.</p>
+          </video>
+          <a class="block font-bold" href="${video.service}">Zobacz usługę: ${escape(video.title)}</a>
+        </article>`).join('\n')}
+      </div>
+    </section>
+    <section id="zabezpieczenia" class="space-y-4">
+      <h2 class="text-2xl font-bold">${escape(gallery.title)}</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        ${gallery.photos.map(photo => `<figure class="bg-white rounded-2xl border border-gray-200 p-4 space-y-2">
+          <img src="${photo.path}" width="${photo.width}" height="${photo.height}" alt="${escape(photo.alt)}" class="block w-full rounded-xl" loading="lazy" decoding="async">
+          <figcaption class="text-sm font-bold text-brand-gray">${escape(photo.caption)}</figcaption>
+        </figure>`).join('\n')}
+      </div>
+      <a class="block font-bold" href="${gallery.service}">Zobacz usługę zabezpieczenia przed ptakami</a>
+      <a class="inline-flex bg-brand-dark text-white rounded-xl px-6 py-3 font-bold" href="/?usluga=ptaki#kontakt">Zapytaj o wycenę zabezpieczenia</a>
+    </section>`;
+}
+
 function cards(entries) {
   return Object.entries(categories).flatMap(([id, label]) => {
     const group = entries.filter(entry => entry.category === id);
@@ -139,7 +207,7 @@ function cards(entries) {
       <h2 class="text-2xl font-bold">${label}</h2>
       <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         ${group.map(entry => `<li class="bg-white rounded-2xl border border-gray-200 p-6 space-y-3">
-          ${image(coverOf(entry))}
+          ${cardPhotos(entry)}
           <p class="text-sm text-brand-gray">${label}${entry.objectGroup ? ' · ' + objectGroups[entry.objectGroup] : ''}</p>
           <h3 class="text-xl font-bold">${escape(entry.title)}</h3>
           <p class="text-brand-gray">${escape(descriptionOf(entry))}</p>
@@ -152,7 +220,7 @@ function cards(entries) {
 
 function catalog(entries, review) {
   const title = 'Realizacje';
-  const description = 'Zobacz wykonane prace BruClean Service, zdjęcia oraz zakres usług dla poszczególnych obiektów.';
+  const description = 'Zobacz zdjęcia przed i po, filmy z realizacji oraz zakres prac BruClean Service przy dachach, elewacjach, kostce brukowej i innych usługach.';
   const crumbs = [{ name: 'Strona główna', path: '/' }, { name: title, path: section }];
   const ordered = Object.keys(categories).flatMap(category => entries.filter(entry => entry.category === category));
   const graph = [{
@@ -170,11 +238,14 @@ function catalog(entries, review) {
     ${review ? '<p class="text-sm text-brand-gray">Podgląd do akceptacji.</p>' : ''}
     <p class="text-lg text-brand-gray">${description}</p>
     <nav aria-label="Kategorie realizacji" class="flex flex-wrap gap-4 text-sm">
+      <a href="#filmy">Filmy z realizacji</a>
+      <a href="#zabezpieczenia">Zabezpieczenie przed ptakami</a>
       ${currentCategories.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('\n')}
     </nav>
   </div>
+  ${mediaSections()}
   ${cards(ordered)}
-  <a href="/#kontakt">Zapytaj o wycenę</a>`;
+  <a class="inline-flex bg-brand-dark text-white rounded-xl px-6 py-3 font-bold" href="/#kontakt">Zapytaj o wycenę</a>`;
   return renderPage({ title, description, path: section, cover: coverOf(entries[0]), graph, review }, crumbs, body);
 }
 
@@ -246,6 +317,7 @@ function casePage(entry, review) {
 
 export function renderSite(entries = registry, { review = false } = {}) {
   validateRegistry(entries);
+  validateExistingMedia();
   const selected = entries.filter(entry => entry.publicationStatus === 'approved' ||
     (review && entry.publicationStatus === 'draft'));
   if (!selected.length) return new Map();
