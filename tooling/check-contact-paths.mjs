@@ -50,7 +50,7 @@ const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.
   '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
   '/uslugi/naprawa-elewacji.html',
   ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file)];
-const viewports = [[320, 640], [360, 740], [390, 844], [1024, 768], [1279, 800], [1440, 900]];
+const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 1100], [1023, 768], [1024, 768], [1279, 800], [1440, 900]];
 
 let fail = 0;
 const ok = (condition, message) => { if (!condition) { fail++; console.log('FAIL', message); } };
@@ -100,6 +100,8 @@ for (const [width, height] of viewports) {
       const header = document.querySelector('header');
       const shown = [...header.querySelectorAll('a, button, img, span')]
         .filter(e => e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }));
+      const headerTel = shown.filter(e => e.matches('a[href^="tel:"]')).length;
+      const logo = header.querySelector('img').getBoundingClientRect();
       const headerOverflow = Math.max(0, ...shown.map(e => Math.round(e.getBoundingClientRect().right - innerWidth)));
       // Treść wychodząca poza prawą krawędź ekranu (body ma overflow-x: hidden, więc scrollWidth tego nie pokaże).
       // Pomijamy elementy przycinane celowo przez kontener węższy niż ekran (np. slider).
@@ -115,10 +117,12 @@ for (const [width, height] of viewports) {
           outside.push(e.tagName + ' szerszy o ' + (e.scrollWidth - e.clientWidth) + 'px: ' + e.textContent.trim().slice(0, 30));
         }
       }
-      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow, outside };
+      return { hrefs: tel.map(a => a.getAttribute('href')), overflow: document.documentElement.scrollWidth - innerWidth, headerOverflow, headerTel, logoRatio: logo.width / logo.height, outside };
     });
     ok(result.hrefs.length >= 1, `${width} ${path}: brak telefonu na pierwszym ekranie`);
     ok(result.hrefs.every(href => href === phone), `${width} ${path}: inny numer ${result.hrefs}`);
+    ok(result.headerTel === 1, `${width} ${path}: przycisków telefonu w nagłówku: ${result.headerTel}, ma być 1`);
+    ok(result.logoRatio > 2, `${width} ${path}: ściśnięte logo (proporcja ${result.logoRatio.toFixed(2)})`);
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
     ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
     ok(!result.outside.length, `${width} ${path}: treść poza ekranem: ${result.outside.slice(0, 3).join(' | ')}`);
