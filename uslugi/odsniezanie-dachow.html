@@ -21,7 +21,7 @@
     <meta name="twitter:description" content="Odśnieżanie dachów i sopli w Krakowie i Małopolsce: dachy płaskie, strome, hale. Prace z liny z udziałem certyfikowanych alpinistów przemysłowych IRATA.">
     <meta name="twitter:image" content="https://brucleanservice.pl/images/uslugi/odsniezanie/hero.jpg">
     <link rel="icon" href="/images/favicon.png" type="image/png" sizes="64x64">
-    <link rel="stylesheet" href="../css/tailwind.min.css?v=20261222">
+    <link rel="stylesheet" href="../css/tailwind.min.css?v=20261224">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" href="https://fonts.gstatic.com/s/rubik/v31/iJWKBXyIfDnIV7nBrXyw023e.woff2" as="font" type="font/woff2" crossorigin>
@@ -223,8 +223,8 @@
                         <i class="fa-solid fa-phone"></i>
                         <span>+48 797 584 863</span>
                     </a>
-                    <button id="mobile-menu-btn" class="lg:hidden text-brand-dark hover:text-brand-orange focus:outline-none p-2" aria-label="Menu">
-                        <i class="fa-solid fa-bars text-2xl"></i>
+                    <button id="mobile-menu-btn" class="lg:hidden text-brand-dark hover:text-brand-orange focus:outline-none p-2" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <span class="menu-icon" aria-hidden="true"></span>
                     </button>
                 </div>
             </div>
@@ -573,10 +573,12 @@
 
         function openMobileMenu() {
             mobileMenu.classList.remove('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
             document.body.style.overflow = 'hidden';
         }
         function closeMobileMenu() {
             mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
             document.body.style.overflow = '';
         }
 
