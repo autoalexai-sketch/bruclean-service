@@ -288,6 +288,7 @@ try {
     const leads = await setup(browser, width);
     const form = await leads.context.newPage();
     await visit(form, '/');
+    await form.locator('#form-details summary').click();
     for (const [selector, value] of [['#name', 'Privacy Fixture'], ['#phone', '000000000'],
       ['#email', 'privacy-fixture@example.invalid'], ['#message', 'privacy-fixture-lead']]) {
       await form.locator(selector).fill(value);
