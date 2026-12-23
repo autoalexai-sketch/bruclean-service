@@ -29,7 +29,7 @@
     <meta name="twitter:image" content="https://brucleanservice.pl/images/logo-bruclean-og.png">
     <link rel="icon" href="/images/favicon.png" type="image/png" sizes="64x64">
 
-    <link rel="stylesheet" href="css/home.css?v=20261219">
+    <link rel="stylesheet" href="css/home.css?v=20261224">
     <!-- Подключение Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -439,8 +439,8 @@
                     <a href="#kontakt" class="hidden sm:inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeDark text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-md shadow-brand-orange/20 whitespace-nowrap transition-colors">
                         Zamów wycenę <i class="fa-solid fa-arrow-right-long text-xs"></i>
                     </a>
-                    <button id="mobile-menu-btn" class="lg:hidden text-brand-dark hover:text-brand-orange focus:outline-none p-2" aria-label="Menu">
-                        <i class="fa-solid fa-bars text-2xl"></i>
+                    <button id="mobile-menu-btn" class="lg:hidden text-brand-dark hover:text-brand-orange focus:outline-none p-2" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <span class="menu-icon" aria-hidden="true"></span>
                     </button>
                 </div>
             </div>
@@ -502,7 +502,7 @@
                     Usuwamy brud, mech, glony i plamy z kostki brukowej, elewacji i dachów. Ciśnienie i temperaturę wody ustawiamy pod konkretną powierzchnię, a po myciu możemy ją zaimpregnować. Pracujemy u klientów w Krakowie i Małopolsce. Dalsze wyjazdy uzgadniamy indywidualnie.
                 </p>
 
-                <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+                <div class="hero-actions flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
                     <a href="#kontakt" class="inline-flex items-center justify-center gap-3 bg-brand-orange hover:bg-brand-orangeDark text-white px-7 py-4 rounded-2xl font-bold shadow-lg shadow-brand-orange/25 whitespace-nowrap transition-colors">
                         Darmowa wycena <i class="fa-solid fa-arrow-right-long text-sm"></i>
                     </a>
@@ -1343,10 +1343,12 @@
 
         function openMobileMenu() {
             mobileMenu.classList.remove('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
             document.body.style.overflow = 'hidden';
         }
         function closeMobileMenu() {
             mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
             document.body.style.overflow = '';
         }
 

@@ -49,7 +49,8 @@ const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.
   '/dla-biznesu/zarzadcy-nieruchomosci.html', '/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html',
   '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
   '/uslugi/naprawa-elewacji.html',
-  ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file)];
+  ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file),
+  ...fs.readdirSync(join(root, 'blog')).filter(file => file.endsWith('.html')).map(file => '/blog/' + file)];
 const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 768], [800, 800], [1023, 768], [1024, 768], [1279, 800], [1440, 900]];
 
 let fail = 0;
@@ -134,6 +135,12 @@ for (const [width, height] of viewports) {
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
     ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);
     ok(!result.outside.length, `${width} ${path}: treść poza ekranem: ${result.outside.slice(0, 3).join(' | ')}`);
+    // T-035: blog ma w nagłówku telefon i wycenę obok siebie.
+    if (path.startsWith('/blog/')) {
+      const row = await page.$$eval('header a[href^="tel:"], header a[href*="#kontakt"]', list => list.map(a => { const b = a.getBoundingClientRect();
+        return { top: b.top + b.height / 2, height: b.height, onTop: a.contains(document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)) }; }));
+      ok(row.length === 2 && row.every(b => b.onTop && b.height >= 40) && Math.abs(row[0].top - row[1].top) <= 1, `${width} ${path}: telefon i wycena nie stoją w jednym rzędzie nagłówka`);
+    }
     // Otwarte menu mobilne: każdy link musi być klikalny, także przy otwartym banerze prywatności.
     if (width < 1024 && await page.locator('#mobile-menu-btn').count()) {
       await page.click('#mobile-menu-btn');
@@ -144,6 +151,14 @@ for (const [width, height] of viewports) {
           return !a.contains(document.elementFromPoint(r.left + Math.min(r.width / 2, 60), r.top + r.height / 2));
         }).map(a => a.textContent.trim().slice(0, 25)));
       ok(!covered.length, `${width} ${path}: zasłonięte linki w menu: ${covered.join(' | ')}`);
+      // T-035: ikona składa się w krzyżyk i wraca; stan zna też czytnik ekranu.
+      const icon = () => page.$eval('#mobile-menu-btn', b => { const s = b.querySelector('.menu-icon');
+        if (!s) return 'brak ikony';
+        return [b.getAttribute('aria-expanded'), getComputedStyle(s).backgroundColor === 'rgba(0, 0, 0, 0)', getComputedStyle(s, '::before').transform.startsWith('matrix(0.707')].join(); });
+      await page.waitForTimeout(250);
+      const opened = await icon();
+      await page.click('#mobile-menu-btn'); await page.waitForTimeout(250);
+      ok(opened === 'true,true,true' && await icon() === 'false,false,false', `${width} ${path}: ikona menu ${opened} / ${await icon()}`);
     }
     console.log(width, path, 'tel=' + result.hrefs.length, 'overflow=' + result.overflow, 'header=' + result.headerOverflow);
     if (outDir && width <= 390) await page.screenshot({ path: `${outDir}/${width}${path.replace(/\W+/g, '_')}.png` });
@@ -264,6 +279,20 @@ await page.evaluate(() => { document.getElementById('website').value = 'bot'; })
 await page.fill('#name', 'x'); await page.fill('#phone', '1');
 await page.click('#contact-form [type=submit]'); await page.waitForTimeout(300);
 ok(posted.length === sent, 'honeypot nie zablokował wysyłki');
+
+// T-035: pływające przyciski WhatsApp i czatu nie zasłaniają przycisków pierwszego ekranu strony głównej.
+for (const [width, height] of [[320, 568], [320, 720], [360, 640], [360, 740], [390, 664], [390, 740], [390, 844], [430, 740], [430, 932], [639, 740]]) {
+  await page.setViewportSize({ width, height });
+  await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+  const hit = await page.evaluate(() => {
+    const floating = [...document.querySelectorAll('#bc-widget-btn, a[aria-label="Napisz do nas na WhatsApp"]')].map(e => e.getBoundingClientRect());
+    const left = Math.min(...floating.map(b => b.left));
+    return { floating: floating.length, covered: [...document.querySelectorAll('#hero a')].filter(a => a.getBoundingClientRect().right > left).map(a => a.textContent.trim()),
+      overflow: [...document.querySelectorAll('#hero a')].filter(a => a.scrollWidth > a.clientWidth + 1).length };
+  });
+  ok(hit.floating === 2 && !hit.covered.length && !hit.overflow, `${width}x${height}: pływające przyciski ${hit.floating}, zasłonięte: ${hit.covered.join(' | ')}, ucięte: ${hit.overflow}`);
+}
+await page.setViewportSize({ width: 390, height: 844 });
 
 // Przycisk telefonu dostępny z klawiatury na telefonie.
 await page.goto(base + '/', { waitUntil: 'domcontentloaded' });

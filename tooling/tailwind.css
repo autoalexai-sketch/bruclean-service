@@ -24,6 +24,38 @@
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform;
 }
 
+/* T-035: the menu icon folds into a cross; aria-expanded on the button is the only switch. */
+.menu-icon, .menu-icon::before, .menu-icon::after {
+  display: block; width: 1.375rem; height: 3px; border-radius: 2px;
+  background: currentColor; transition: transform .2s ease, background-color .2s ease;
+}
+.menu-icon { position: relative; margin: .8rem .2rem; }
+.menu-icon::before, .menu-icon::after { content: ""; position: absolute; left: 0; }
+.menu-icon::before { transform: translateY(-7px); }
+.menu-icon::after { transform: translateY(7px); }
+[aria-expanded="true"] > .menu-icon { background: transparent; }
+[aria-expanded="true"] > .menu-icon::before { background: #1f242e; transform: rotate(45deg); }
+[aria-expanded="true"] > .menu-icon::after { background: #1f242e; transform: rotate(-45deg); }
+
+/* T-035: on phones the hero buttons end before the floating WhatsApp and chat buttons. */
+@media (max-width: 639px) {
+  .hero-actions { padding-right: 4.75rem; }
+  .hero-actions > a { padding-left: 1rem; padding-right: 1rem; }
+}
+
+/* T-035: blog header keeps the logo, the call button and the quote button in one row from 320px. */
+.blog-quote { white-space: nowrap; }
+.blog-call > span { display: none; }
+@media (min-width: 640px) {
+  .blog-call { width: auto; padding-left: 1rem; padding-right: 1rem; }
+  .blog-call > span { display: inline; }
+}
+@media (max-width: 399px) { .blog-quote { padding-left: .875rem; padding-right: .875rem; } }
+@media (max-width: 359px) {
+  .blog-quote { padding-left: .75rem; padding-right: .75rem; font-size: .8125rem; }
+  .blog-logo { height: 2rem; }
+}
+
 /* Respect the system "reduce motion" setting. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
