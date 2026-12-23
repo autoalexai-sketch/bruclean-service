@@ -190,6 +190,73 @@ for (const url of ['/?usluga=nieznana#kontakt', '/#kontakt', '/']) {
   ok(await page.$eval('#service-type', s => s.selectedIndex) === 0, `${url}: zmieniono pozycję domyślną`);
 }
 
+// T-033: krótki formularz. Oczekiwane dodatki i metraż dla każdej usługi, niezależnie od data-uslugi w HTML.
+const I = 'Impregnacja', O = 'Usuwanie plam z oleju', B = 'Preparat biobójczy', W = 'Prace na wysokości';
+const expectedExtras = { kostka: [I, O, B], elewacje: [I, B, W], dachy: [I, B, W], okna: [W], rynny: [W], nieszczelnosci: [W],
+  'naprawa-dachu': [W], 'naprawa-elewacji': [W], renowacja: [I, B, W], wysokosciowe: [], malowanie: [I, B, W], piaskowanie: [I, W],
+  przemyslowe: [O, W], sprzatanie: [], obsluga: [I, O, B, W], ptaki: [W], plotki: [W], odsniezanie: [W], inne: [I, O, B, W] };
+const withoutArea = ['rynny', 'nieszczelnosci', 'ptaki', 'plotki'];
+const setSlider = value => page.$eval('#area', (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, value);
+const submit = async () => {
+  const count = posted.length;
+  await page.click('#contact-form [type=submit]');
+  for (let i = 0; i < 20 && posted.length === count; i++) await page.waitForTimeout(50);
+  return posted.length > count ? (field(posted[count], 'message') || '').split(/\r?\n/) : null;
+};
+for (const width of [320, 390, 768, 800, 1024, 1440]) {
+  await page.setViewportSize({ width, height: 844 });
+  await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+  const box = await page.evaluate(() => {
+    const form = document.getElementById('contact-form');
+    return { open: document.getElementById('form-details').open, overflow: document.documentElement.scrollWidth - innerWidth,
+      height: form.querySelector('[type=submit]').getBoundingClientRect().bottom - form.getBoundingClientRect().top };
+  });
+  ok(!box.open, `${width}: szczegóły powinny być zwinięte`);
+  ok(box.height <= 700, `${width}: do końca przycisku ${Math.round(box.height)} px zamiast najwyżej 700`);
+  await page.focus('#form-details summary'); await page.keyboard.press('Enter');
+  ok(await page.locator('#message').isVisible(), `${width}: szczegóły nie otwierają się z klawiatury`);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  ok(box.overflow <= 0 && overflow <= 0, `${width}: poziome przewijanie`);
+}
+await page.setViewportSize({ width: 390, height: 844 });
+for (const key of Object.keys(options)) {
+  await page.goto(`${base}/?usluga=${key}#kontakt`, { waitUntil: 'domcontentloaded' });
+  await page.click('#form-details summary');
+  const shown = await page.$$eval('input[name="extras"]', list => list.filter(e => e.checkVisibility()).map(e => e.value));
+  ok(JSON.stringify(shown) === JSON.stringify(expectedExtras[key]), `?usluga=${key}: dodatki ${shown.join(', ')}`);
+  ok(await page.locator('#area').isVisible() === !withoutArea.includes(key), `?usluga=${key}: widoczność metrażu`);
+}
+
+// Metraż trafia do wiadomości tylko wtedy, gdy podał go klient.
+await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+ok(await page.textContent('#sum-area') === 'nie podano' && !(await page.textContent('#sum-price')).includes('ok.'), 'podsumowanie zakłada metraż, którego klient nie podał');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+let lines = await submit();
+ok(lines?.[1] === 'Powierzchnia: nie podano', `bez suwaka: „${lines?.[1]}”`);
+await page.click('#form-details summary');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await setSlider(200);
+await page.check('input[value="Usuwanie plam z oleju"]'); await page.check('input[value="Preparat biobójczy"]');
+ok((await page.textContent('#sum-price')).startsWith('ok. '), 'brak kwoty po podaniu metrażu');
+await page.selectOption('#service-type', { index: Object.keys(options).indexOf('dachy') });
+lines = await submit();
+ok(lines?.[1] === 'Powierzchnia: ok. 200 m²', `suwak 200: „${lines?.[1]}”`);
+ok(lines?.[2] === 'Dodatkowo: Preparat biobójczy', `niepasujący dodatek po zmianie usługi: „${lines?.[2]}”`);
+await page.waitForTimeout(100);
+ok(await page.textContent('#sum-area') === 'nie podano' && await page.textContent('#area-out') === 'nie podano', 'podsumowanie nie wróciło do stanu początkowego po wysłaniu');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.check('#area-unknown');
+lines = await submit();
+ok(lines?.[1] === 'Powierzchnia: do oceny na miejscu', `„nie wiem”: „${lines?.[1]}”`);
+
+// Błędny e-mail w zwiniętych szczegółach: blok się otwiera, pole dostaje fokus, nic nie wychodzi.
+await page.goto(base + '/?usluga=dachy#kontakt', { waitUntil: 'domcontentloaded' });
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.click('#form-details summary'); await page.fill('#email', 'zly'); await page.click('#form-details summary');
+ok(!await page.$eval('#form-details', d => d.open), 'szczegóły nie zwinęły się przed testem e-maila');
+ok(await submit() === null, 'wysłano formularz z błędnym e-mailem');
+ok(await page.evaluate(() => document.getElementById('form-details').open && document.activeElement.id === 'email'), 'błąd e-maila w zwiniętym bloku jest niewidoczny');
+
 // Honeypot nadal blokuje wysyłkę.
 const sent = posted.length;
 await page.goto(base + '/#kontakt', { waitUntil: 'domcontentloaded' });

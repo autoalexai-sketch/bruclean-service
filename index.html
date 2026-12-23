@@ -928,31 +928,11 @@
                         </select>
                     </div>
 
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between gap-3">
-                            <label for="area" class="block text-sm font-bold text-brand-dark">Przybliżona powierzchnia</label>
-                            <span id="area-out" class="font-mono text-sm font-bold text-brand-orange bg-brand-orange/10 px-3 py-1 rounded-full">150 m²</span>
-                        </div>
-                        <input id="area" name="area" type="range" min="10" max="1000" step="10" value="150" class="w-full accent-brand-orange">
-                        <div class="flex justify-between text-[11px] text-brand-gray"><span>10 m²</span><span>500 m²</span><span>1000+ m²</span></div>
-                        <label class="inline-flex items-center gap-2 text-sm text-brand-gray"><input id="area-unknown" type="checkbox" class="accent-brand-orange w-4 h-4"> Nie wiem, ocenicie na miejscu</label>
-                    </div>
-
-                    <fieldset class="space-y-3">
-                        <legend class="text-sm font-bold text-brand-dark mb-3">Dodatkowo interesuje mnie</legend>
-                        <div class="grid sm:grid-cols-2 gap-3">
-                            <label class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Impregnacja" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Impregnacja</span><span class="block text-xs text-brand-gray">Wolniej wraca mech i brud</span></span></label>
-                            <label class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Usuwanie plam z oleju" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Plamy z oleju</span><span class="block text-xs text-brand-gray">Na podjeździe lub garażu</span></span></label>
-                            <label class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Preparat biobójczy" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Preparat biobójczy</span><span class="block text-xs text-brand-gray">Na porosty, glony i grzyb</span></span></label>
-                            <label class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Prace na wysokości" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Praca na wysokości</span><span class="block text-xs text-brand-gray">Wysoki budynek lub stromy dach</span></span></label>
-                        </div>
-                    </fieldset>
-
                     <div class="pt-6 border-t border-gray-200 space-y-5">
                         <p class="text-sm font-bold text-brand-dark">Twoje dane do kontaktu</p>
                         <div class="grid sm:grid-cols-2 gap-4">
                             <div class="space-y-1.5">
-                                <label for="name" class="block text-xs font-bold text-brand-dark">Imię i nazwisko / firma *</label>
+                                <label for="name" class="block text-xs font-bold text-brand-dark">Imię lub nazwa firmy *</label>
                                 <input type="text" id="name" name="name" required placeholder="np. Jan Kowalski" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
                             </div>
                             <div class="space-y-1.5">
@@ -960,18 +940,45 @@
                                 <input type="tel" id="phone" name="phone" required placeholder="np. 600 000 000" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
                             </div>
                             <div class="space-y-1.5">
-                                <label for="email" class="block text-xs font-bold text-brand-dark">Adres e-mail</label>
-                                <input type="email" id="email" name="email" placeholder="opcjonalnie" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
-                            </div>
-                            <div class="space-y-1.5">
-                                <label for="location" class="block text-xs font-bold text-brand-dark">Miejscowość</label>
+                                <label for="location" class="block text-xs font-bold text-brand-dark">Miejscowość (opcjonalnie)</label>
                                 <input type="text" id="location" name="location" placeholder="np. Kraków, Wieliczka" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
                             </div>
                         </div>
-                        <div class="space-y-1.5">
-                            <label for="message" class="block text-xs font-bold text-brand-dark">Dodatkowe informacje</label>
-                            <textarea id="message" name="message" rows="3" placeholder="Adres, termin, rodzaj zabrudzenia — możesz też zostawić puste." class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange"></textarea>
-                        </div>
+
+                        <details id="form-details" class="bg-white border border-gray-200 rounded-2xl p-4">
+                            <summary class="flex items-center justify-between gap-4 text-sm font-bold text-brand-dark">
+                                <span>Dodaj szczegóły (opcjonalnie)</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-brand-orange faq-chevron transition-transform"></i>
+                            </summary>
+                            <div class="space-y-5 pt-5">
+                                <div id="area-field" class="space-y-3">
+                                    <div class="flex items-center justify-between gap-3">
+                                        <label for="area" class="block text-sm font-bold text-brand-dark">Przybliżona powierzchnia</label>
+                                        <span id="area-out" class="whitespace-nowrap font-mono text-sm font-bold text-brand-orange bg-brand-orange/10 px-3 py-1 rounded-full">nie podano</span>
+                                    </div>
+                                    <input id="area" name="area" type="range" min="10" max="1000" step="10" value="150" class="w-full accent-brand-orange">
+                                    <div class="flex justify-between text-[11px] text-brand-gray"><span>10 m²</span><span>500 m²</span><span>1000+ m²</span></div>
+                                    <label class="inline-flex items-center gap-2 text-sm text-brand-gray"><input id="area-unknown" type="checkbox" class="accent-brand-orange w-4 h-4"> Nie wiem, ocenicie na miejscu</label>
+                                </div>
+                                <fieldset id="extras-field" class="space-y-3">
+                                    <legend class="text-sm font-bold text-brand-dark mb-3">Dodatkowo interesuje mnie</legend>
+                                    <div class="grid sm:grid-cols-2 gap-3">
+                                        <label data-uslugi="kostka elewacje dachy renowacja malowanie piaskowanie obsluga inne" class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Impregnacja" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Impregnacja</span><span class="block text-xs text-brand-gray">Wolniej wraca mech i brud</span></span></label>
+                                        <label data-uslugi="kostka przemyslowe obsluga inne" class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Usuwanie plam z oleju" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Plamy z oleju</span><span class="block text-xs text-brand-gray">Na podjeździe lub garażu</span></span></label>
+                                        <label data-uslugi="kostka elewacje dachy renowacja malowanie obsluga inne" class="flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Preparat biobójczy" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Preparat biobójczy</span><span class="block text-xs text-brand-gray">Na porosty, glony i grzyb</span></span></label>
+                                        <label data-uslugi="elewacje dachy okna rynny nieszczelnosci naprawa-dachu naprawa-elewacji renowacja malowanie piaskowanie przemyslowe obsluga ptaki plotki odsniezanie inne" class="hidden flex items-start gap-3 bg-white border border-gray-200 rounded-2xl p-4 cursor-pointer hover:border-brand-orange/60"><input type="checkbox" name="extras" value="Prace na wysokości" class="accent-brand-orange w-4 h-4 mt-0.5"><span><span class="block text-sm font-bold text-brand-dark">Praca na wysokości</span><span class="block text-xs text-brand-gray">Wysoki budynek lub stromy dach</span></span></label>
+                                    </div>
+                                </fieldset>
+                                <div class="space-y-1.5">
+                                    <label for="email" class="block text-xs font-bold text-brand-dark">Adres e-mail (opcjonalnie)</label>
+                                    <input type="email" id="email" name="email" placeholder="np. jan@example.pl" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label for="message" class="block text-xs font-bold text-brand-dark">Dodatkowe informacje</label>
+                                    <textarea id="message" name="message" rows="3" placeholder="Adres, termin, rodzaj zabrudzenia — możesz też zostawić puste." class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange"></textarea>
+                                </div>
+                            </div>
+                        </details>
 
                         <div id="form-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-4 rounded-xl flex items-center gap-3">
                             <i class="fa-solid fa-circle-check text-xl text-emerald-500"></i>
@@ -994,13 +1001,13 @@
                     </div>
                     <dl class="bg-brand-lightBg rounded-2xl p-5 space-y-3 text-sm">
                         <div class="flex justify-between gap-4"><dt class="text-brand-gray">Usługa</dt><dd id="sum-service" class="font-bold text-brand-dark text-right">Mycie i impregnacja kostki brukowej</dd></div>
-                        <div class="flex justify-between gap-4"><dt class="text-brand-gray">Powierzchnia</dt><dd id="sum-area" class="font-bold text-brand-dark text-right">ok. 150 m²</dd></div>
+                        <div class="flex justify-between gap-4"><dt class="text-brand-gray">Powierzchnia</dt><dd id="sum-area" class="font-bold text-brand-dark text-right">nie podano</dd></div>
                         <div class="flex justify-between gap-4"><dt class="text-brand-gray">Dodatkowo</dt><dd id="sum-extras" class="font-bold text-brand-dark text-right">—</dd></div>
                     </dl>
                     <div class="space-y-1">
                         <p class="text-xs text-brand-gray">Orientacyjny koszt</p>
-                        <p id="sum-price" class="text-3xl font-extrabold text-brand-dark tracking-tight">ok. 1 200 – 2 400 zł netto</p>
-                        <p id="sum-rate" class="text-sm font-semibold text-brand-orange">8–16 zł/m² × 150 m²</p>
+                        <p id="sum-price" class="text-3xl font-extrabold text-brand-dark tracking-tight">od 8–16 zł/m² netto</p>
+                        <p id="sum-rate" class="text-sm font-semibold text-brand-orange">metraż ustalimy na miejscu</p>
                         <p class="text-xs text-brand-gray leading-relaxed pt-1">To tylko orientacja. Ostateczną cenę podajemy po oględzinach, bo zależy od zabrudzenia i dostępu do powierzchni. Dodatki wyceniamy osobno.</p>
                     </div>
                     <ul class="space-y-3 text-sm font-semibold text-brand-dark">
@@ -1220,15 +1227,20 @@
             });
         })();
 
+        // Metraż liczymy tylko wtedy, gdy klient sam przesunął suwak (domyślne 150 m² to nie odpowiedź)
+        let areaTouched = false;
+        // Usługi, przy których metraż w m² nic nie mówi o zleceniu
+        const NO_AREA = ['rynny', 'nieszczelnosci', 'ptaki', 'plotki'];
+
         // Podsumowanie zapytania w formularzu wyceny
         function quoteSummary() {
             const sel = document.getElementById('service-type');
             const area = document.getElementById('area');
             const unknown = document.getElementById('area-unknown');
-            const extras = [...document.querySelectorAll('input[name="extras"]:checked')].map(e => e.value);
+            const extras = [...document.querySelectorAll('input[name="extras"]:checked:not(:disabled)')].map(e => e.value);
             return {
                 service: sel.options[sel.selectedIndex].text,
-                area: unknown.checked ? 'do oceny na miejscu' : 'ok. ' + area.value + (area.value == 1000 ? '+' : '') + ' m²',
+                area: area.disabled || (!areaTouched && !unknown.checked) ? 'nie podano' : unknown.checked ? 'do oceny na miejscu' : 'ok. ' + area.value + (area.value == 1000 ? '+' : '') + ' m²',
                 extras: extras.length ? extras.join(', ') : '—',
                 location: document.getElementById('location').value.trim()
             };
@@ -1236,16 +1248,37 @@
         (function () {
             const area = document.getElementById('area');
             if (!area) return;
+            const form = document.getElementById('contact-form');
+            const select = document.getElementById('service-type');
+            const unknownBox = document.getElementById('area-unknown');
+            // Pokazujemy tylko pola pasujące do wybranej usługi; niepasujące odznaczamy
+            function syncFields() {
+                const usluga = select.options[select.selectedIndex].dataset.usluga;
+                let any = false;
+                document.querySelectorAll('#extras-field [data-uslugi]').forEach(label => {
+                    const fits = label.dataset.uslugi.split(' ').includes(usluga);
+                    const box = label.querySelector('input');
+                    label.classList.toggle('hidden', !fits);
+                    box.disabled = !fits;
+                    if (!fits) box.checked = false;
+                    any = any || fits;
+                });
+                document.getElementById('extras-field').classList.toggle('hidden', !any);
+                const noArea = NO_AREA.includes(usluga);
+                document.getElementById('area-field').classList.toggle('hidden', noArea);
+                area.disabled = unknownBox.disabled = noArea;
+            }
             function render() {
+                syncFields();
                 const s = quoteSummary();
-                document.getElementById('area-out').textContent = document.getElementById('area-unknown').checked ? '?' : area.value + (area.value == 1000 ? '+' : '') + ' m²';
+                document.getElementById('area-out').textContent = unknownBox.checked ? '?' : !areaTouched ? 'nie podano' : area.value + (area.value == 1000 ? '+' : '') + ' m²';
                 document.getElementById('sum-service').textContent = s.service;
                 document.getElementById('sum-area').textContent = s.area;
                 document.getElementById('sum-extras').textContent = s.extras;
                 // Orientacyjne stawki zł/m² netto (właściciel 12.12.2026: elewacje 10–20, dachy 15–40, kostka 8–16)
                 const rates = { kostka: [8, 16], elewacje: [10, 20], dachy: [15, 40] };
                 const r = rates[document.getElementById('service-type').value];
-                const unknown = document.getElementById('area-unknown').checked;
+                const unknown = unknownBox.checked || !areaTouched;
                 const fmt = n => Math.round(n / 50) * 50 + '';
                 const sp = n => fmt(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
                 const priceEl = document.getElementById('sum-price');
@@ -1256,10 +1289,16 @@
             }
             // Wybór usługi z linku strony usługi: /?usluga=<klucz>#kontakt
             const key = new URLSearchParams(location.search).get('usluga');
-            const opt = key && [...document.getElementById('service-type').options].find(o => o.dataset.usluga === key);
+            const opt = key && [...select.options].find(o => o.dataset.usluga === key);
             if (opt) opt.selected = true;
-            document.getElementById('contact-form').addEventListener('input', render);
-            document.getElementById('contact-form').addEventListener('change', render);
+            area.addEventListener('input', () => { areaTouched = true; });
+            form.addEventListener('input', render);
+            form.addEventListener('change', render);
+            // Po wysłaniu formularz wraca do stanu początkowego, razem z podsumowaniem
+            form.addEventListener('reset', () => { areaTouched = false; setTimeout(render); });
+            // Błąd w zwiniętym bloku (np. w e-mailu) byłby niewidoczny, więc blok się otwiera
+            const details = document.getElementById('form-details');
+            details.addEventListener('invalid', () => { details.open = true; }, true);
             render();
         })();
     </script>
