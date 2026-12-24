@@ -289,7 +289,7 @@ try {
     const form = await leads.context.newPage();
     await visit(form, '/');
     await form.locator('#form-details summary').click();
-    for (const [selector, value] of [['#name', 'Privacy Fixture'], ['#phone', '000000000'],
+    for (const [selector, value] of [['#name', 'Privacy Fixture'], ['#phone', '000000000'], ['#location', 'Kraków'],
       ['#email', 'privacy-fixture@example.invalid'], ['#message', 'privacy-fixture-lead']]) {
       await form.locator(selector).fill(value);
     }
@@ -299,6 +299,7 @@ try {
     leads.setFailure();
     await form.locator('#name').fill('Privacy Fixture');
     await form.locator('#phone').fill('000000000');
+    await form.locator('#location').fill('Kraków');
     await form.locator('#message').fill('privacy-fixture-lead');
     const handledAlert = form.waitForEvent('dialog').then(async alert => {
       assert.match(alert.message(), /Nie udało się/);
