@@ -190,7 +190,7 @@ for (const [key, [value, label]] of Object.entries(options)) {
   ok(state.key === key, `?usluga=${key}: wybrano ${state.key}`);
   ok(state.summary === label, `?usluga=${key}: podsumowanie „${state.summary}”`);
   await page.fill('#name', 'TEST T-019 (mock)');
-  await page.fill('#phone', '000000000');
+  await page.fill('#phone', '000000000'); await page.fill('#location', 'Zabierzów');
   const before = posted.length;
   await page.click('#contact-form [type=submit]');
   for (let i = 0; i < 20 && posted.length === before; i++) await page.waitForTimeout(50);
@@ -245,11 +245,11 @@ for (const key of Object.keys(options)) {
 // Metraż trafia do wiadomości tylko wtedy, gdy podał go klient.
 await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
 ok(await page.textContent('#sum-area') === 'nie podano' && !(await page.textContent('#sum-price')).includes('ok.'), 'podsumowanie zakłada metraż, którego klient nie podał');
-await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000'); await page.fill('#location', 'Zabierzów');
 let lines = await submit();
 ok(lines?.[1] === 'Powierzchnia: nie podano', `bez suwaka: „${lines?.[1]}”`);
 await page.click('#form-details summary');
-await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000'); await page.fill('#location', 'Zabierzów');
 await setSlider(200);
 await page.check('input[value="Usuwanie plam z oleju"]'); await page.check('input[value="Preparat biobójczy"]');
 ok((await page.textContent('#sum-price')).startsWith('ok. '), 'brak kwoty po podaniu metrażu');
@@ -259,24 +259,37 @@ ok(lines?.[1] === 'Powierzchnia: ok. 200 m²', `suwak 200: „${lines?.[1]}”`)
 ok(lines?.[2] === 'Dodatkowo: Preparat biobójczy', `niepasujący dodatek po zmianie usługi: „${lines?.[2]}”`);
 await page.waitForTimeout(100);
 ok(await page.textContent('#sum-area') === 'nie podano' && await page.textContent('#area-out') === 'nie podano', 'podsumowanie nie wróciło do stanu początkowego po wysłaniu');
-await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000'); await page.fill('#location', 'Zabierzów');
 await page.check('#area-unknown');
 lines = await submit();
 ok(lines?.[1] === 'Powierzchnia: do oceny na miejscu', `„nie wiem”: „${lines?.[1]}”`);
 
 // Błędny e-mail w zwiniętych szczegółach: blok się otwiera, pole dostaje fokus, nic nie wychodzi.
 await page.goto(base + '/?usluga=dachy#kontakt', { waitUntil: 'domcontentloaded' });
-await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000');
+await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000'); await page.fill('#location', 'Zabierzów');
 await page.click('#form-details summary'); await page.fill('#email', 'zly'); await page.click('#form-details summary');
 ok(!await page.$eval('#form-details', d => d.open), 'szczegóły nie zwinęły się przed testem e-maila');
 ok(await submit() === null, 'wysłano formularz z błędnym e-mailem');
 ok(await page.evaluate(() => document.getElementById('form-details').open && document.activeElement.id === 'email'), 'błąd e-maila w zwiniętym bloku jest niewidoczny');
 
+// Miejscowość jest obowiązkowa: puste pole i same spacje nie przechodzą, podana trafia do wiadomości.
+for (const value of ['', '   ']) {
+  await page.goto(base + '/#kontakt', { waitUntil: 'domcontentloaded' });
+  await page.fill('#name', 'TEST'); await page.fill('#phone', '000000000'); await page.fill('#location', value);
+  ok(await submit() === null, `wysłano formularz bez miejscowości („${value}”)`);
+  ok(await page.evaluate(() => document.activeElement.id) === 'location', `brak fokusu na miejscowości („${value}”)`);
+}
+await page.fill('#location', ' Zabierzów ');
+ok((await submit())?.includes('Miejscowość: Zabierzów'), 'miejscowość nie trafiła do wiadomości');
+
+// Opinie są tekstem w HTML, a nie obrazkami.
+ok(await page.locator('#opinie blockquote').count() === 6 && await page.locator('#opinie img').count() === 0, 'opinie nie są tekstem');
+
 // Honeypot nadal blokuje wysyłkę.
 const sent = posted.length;
 await page.goto(base + '/#kontakt', { waitUntil: 'domcontentloaded' });
 await page.evaluate(() => { document.getElementById('website').value = 'bot'; });
-await page.fill('#name', 'x'); await page.fill('#phone', '1');
+await page.fill('#name', 'x'); await page.fill('#phone', '1'); await page.fill('#location', 'Zabierzów');
 await page.click('#contact-form [type=submit]'); await page.waitForTimeout(300);
 ok(posted.length === sent, 'honeypot nie zablokował wysyłki');
 

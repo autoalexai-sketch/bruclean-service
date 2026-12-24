@@ -232,3 +232,11 @@ Open Graph используется логотип. Sitemap содержит 57 
 - Candidate author verification: generated route check PASS; offline WebMCP tests 30/30; adding a catalog entry or changing a route without generation fails the CLI check. Both mutations restored. This does not substitute for independent QA or full CI.
 
 - Release 2026-12-22: Scout QA PASS on `c9f57cd`, owner approved. Merged to main `9178e53`, Pages success. Production smoke in Chromium 158: 4 tools and 19 services with the flag on, unchanged page with it off, 0 requests during tool calls.
+
+## 2026-12-24 — Главная: отзывы текстом, обязательная miejscowość в форме
+
+- Слайдер с картинками заменён шестью текстовыми отзывами. Тексты дословно перенесены с прежних изображений. Оценка 5,0 и число 15 сверены с карточкой Google 24.12.2026. Дат отзывов нет: Google без входа показывает не все.
+- Поле «Miasto lub wieś» обязательно, одни пробелы не принимаются. Значение уходит в прежней строке «Miejscowość» сообщения. Worker не менялся.
+- Проверки: `npm run check`, WebMCP 30/30, `npm run check:contact` ALL PASS с mock, реальных заявок 0. Без `required` новый тест падает.
+- Разметка Review/AggregateRating не добавлена намеренно: отзывы о себе на своём сайте не дают звёзд в Google.
+- Следующий шаг: решение владельца о публикации.
