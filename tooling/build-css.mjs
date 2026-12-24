@@ -55,8 +55,7 @@ for (const bundle of bundles) {
       assert(rules.get(selector)?.nodes.some(node => node.prop === property && node.value === value),
         bundle.name + ' is missing ' + selector + ' / ' + property);
     }
-    const breakpoint = bundle.name === 'home.css' ? ['lg', 1024] : ['md', 768];
-    const desktop = rules.get('.' + breakpoint[0] + '\\:hidden');
-    assert.equal(desktop?.parent.params.replace(/\s/g, ''), '(min-width:' + breakpoint[1] + 'px)');
+    // Every mobile menu switches to the desktop one at 1024px (T-036).
+    assert.equal(rules.get('.lg\\:hidden')?.parent.params.replace(/\s/g, ''), '(min-width:1024px)');
   }
 }
