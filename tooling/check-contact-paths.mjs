@@ -45,7 +45,7 @@ const options = Object.fromEntries(JSON.parse(fs.readFileSync(join(root, 'conten
   .map(s => [s.id, [s.formValue, s.name]]));
 
 // Strony, na których telefon ma być widoczny bez przewijania.
-const firstScreen = ['/', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',
+const firstScreen = ['/', '/o-firmie.html', '/jak-pracujemy.html', '/dla-biznesu/', '/dla-biznesu/wspolnoty-mieszkaniowe.html',
   '/dla-biznesu/zarzadcy-nieruchomosci.html', '/dla-biznesu/obiekty-komercyjne-i-przemyslowe.html',
   '/uslugi/lokalizacja-nieszczelnosci-dachow.html', '/uslugi/naprawa-uszczelnianie-dachow.html',
   '/uslugi/naprawa-elewacji.html',
