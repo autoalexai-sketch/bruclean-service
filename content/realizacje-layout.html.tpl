@@ -9,6 +9,7 @@
   <style>body{font-family:Rubik,sans-serif}h1,h2,h3{font-family:Exo,sans-serif}main a:not(.inline-flex){text-decoration:underline}</style>
     <link rel="stylesheet" href="/css/consent.css?v=20261219">
     <script defer src="/js/consent.js"></script>
+    <script defer src="/js/stats.js"></script>
     <link rel="icon" href="/images/favicon.png" type="image/png" sizes="64x64">
 </head>
 <body class="bg-brand-lightBg text-brand-dark">
