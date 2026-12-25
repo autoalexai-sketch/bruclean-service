@@ -47,6 +47,8 @@ jobs:
         env:
           CONSENT_SITE_ROOT: .build/pages
         run: npm run check:consent
+      - name: Verify anonymous counters with intercepted traffic
+        run: npm run check:stats
       - name: Upload consent test evidence
         if: always()
         uses: actions/upload-artifact@v4
