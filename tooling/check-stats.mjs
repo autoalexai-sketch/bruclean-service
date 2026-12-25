@@ -38,7 +38,7 @@ await s.page.evaluate(() => {
 await s.page.fill('#name', 'TEST'); await s.page.fill('#phone', '000000000'); await s.page.fill('#location', 'Kraków');
 await s.page.evaluate(() => document.querySelector('#contact-form').requestSubmit());
 await s.page.waitForTimeout(300);
-assert.deepEqual(s.kinds().slice(2), ['tel', 'email', 'whatsapp', 'chat_open', 'form_sent']);
+assert.deepEqual(s.kinds().slice(2).filter(t => !['section', 'form_seen'].includes(t)), ['tel', 'email', 'whatsapp', 'chat_open', 'form_start', 'form_sent']);
 assert(!/TEST|000000000|Kraków/.test(JSON.stringify(s.sent.map(x => x.body))), 'dane klienta w statystyce');
 await s.context.close();
 
@@ -51,5 +51,27 @@ s = await open('/', { statsDown: true });
 await s.page.fill('#name', 'TEST'); await s.page.fill('#phone', '000000000'); await s.page.fill('#location', 'Kraków');
 await s.page.evaluate(() => document.querySelector('#contact-form').requestSubmit());
 await s.page.locator('#form-success').waitFor({ state: 'visible', timeout: 3000 });
+await s.context.close();
+
+// Obejrzane części: tylko po sekundzie na ekranie, raz na otwarcie, bez treści formularza.
+s = await open('/');
+const parts = () => s.sent.filter(x => x.body.t === 'section').map(x => x.body.s);
+const show = selector => s.page.evaluate(q => document.querySelector(q).scrollIntoView({ behavior: 'instant' }), selector);
+await s.page.waitForTimeout(1300);
+assert.deepEqual(s.kinds(), ['view', 'visit'], 'bez przewijania nic nie jest obejrzane');
+await show('#opinie'); await s.page.waitForTimeout(300); await show('#hero'); await s.page.waitForTimeout(1200);
+assert.deepEqual(parts(), [], 'szybkie przewinięcie się nie liczy');
+for (const id of ['#opinie', '#faq', '#opinie', '#kontakt']) { await show(id); await s.page.waitForTimeout(1300); }
+assert.deepEqual([...new Set(parts())].length, parts().length, 'część liczona raz');
+assert(parts().includes('opinie') && parts().includes('pytania'));
+assert.equal(s.kinds().filter(t => t === 'form_seen').length, 1); assert(!s.kinds().includes('form_start'));
+await s.page.locator('#name').pressSequentially('Tajne'); await s.page.locator('#phone').pressSequentially('600');
+await s.page.waitForTimeout(100);
+assert.equal(s.kinds().filter(t => t === 'form_start').length, 1);
+assert(s.sent.every(x => Object.keys(x.body).every(k => ['t', 'p', 'd', 'r', 's'].includes(k))) && !JSON.stringify(s.sent.map(x => x.body)).includes('Tajne'));
+await s.context.close();
+s = await open('/uslugi/mycie-dachow.html');
+await s.page.evaluate(() => [...document.querySelectorAll('h2')].find(h => h.textContent.includes('Ile kosztuje')).scrollIntoView({ behavior: 'instant' }));
+await s.page.waitForTimeout(1300); assert(parts().includes('cena')); await s.context.close();
 await browser.close();
 console.log('ALL PASS');
