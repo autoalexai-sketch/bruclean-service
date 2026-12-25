@@ -205,7 +205,8 @@ try {
     const module = await page.addScriptTag({ url: site + '/js/consent.js' });
     await module.evaluate(element => element.remove());
     await assertState(page, { stored: false });
-    await choose(banner(page), 'Zamknij bez zapisu');
+    await choose(banner(page), 'Ustawienia cookies');
+    await choose(dialog(page), 'Zamknij bez zapisu');
     await assertState(page, { stored: false });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await banner(page).waitFor({ state: 'visible' });
@@ -277,7 +278,8 @@ try {
     });
     await visit(restricted, '/');
     await banner(restricted).waitFor({ state: 'visible' });
-    await accept(banner(restricted));
+    await choose(banner(restricted), 'Ustawienia cookies');
+    await accept(dialog(restricted));
     assert.equal(await restricted.evaluate(() => window.brucleanConsent.getConsentMode().analytics_storage), 'granted');
     await restricted.reload({ waitUntil: 'domcontentloaded' });
     await banner(restricted).waitFor({ state: 'visible' });
