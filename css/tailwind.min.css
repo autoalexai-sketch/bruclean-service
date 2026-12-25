@@ -46,6 +46,14 @@ html { overflow-x: clip; }
   .blog-logo { height: 2rem; }
 }
 
+/* T-036: from 1024 to 1199px the full menu, the logo and the phone number fit in one row. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  header nav.gap-8 { gap: 1rem; }
+  header nav.gap-8 > a, header nav.gap-8 > div > button { font-size: .8125rem; white-space: nowrap; }
+  header nav.gap-8 ~ * a[href^="tel:"] { padding-left: 1rem; padding-right: 1rem; white-space: nowrap; }
+  header nav.gap-8 ~ * a[href^="tel:"] > i { display: none; }
+}
+
 /* Respect the system "reduce motion" setting. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
