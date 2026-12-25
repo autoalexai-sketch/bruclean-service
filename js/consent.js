@@ -91,12 +91,10 @@
   banner.setAttribute('aria-labelledby', 'privacy-banner-title');
   banner.innerHTML = `
     <h2 id="privacy-banner-title">Ustawienia prywatności</h2>
-    <p>Niezbędne technologie umożliwiają działanie strony. Analityka i marketing są obecnie wyłączone. Preferencje możesz zmienić w dowolnym momencie w stopce.</p>
+    <p>Cookies analityczne i marketingowe są wyłączone. Ustawienia znajdziesz też w stopce.</p>
     <div class="privacy-actions">
-      <button type="button" data-choice="all">Zaakceptuj wszystkie</button>
       <button type="button" data-choice="none">Odrzuć opcjonalne</button>
       <button type="button" data-choice="open">Ustawienia cookies</button>
-      <button type="button" data-choice="dismiss">Zamknij bez zapisu</button>
     </div>`;
 
   const dialog = document.createElement('dialog');

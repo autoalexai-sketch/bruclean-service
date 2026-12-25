@@ -44,7 +44,7 @@ body:has(#bc-widget-window.open) .privacy-banner {
 
 .privacy-banner .privacy-actions button { flex-basis: 7rem; }
 
-/* Tablets: a low, wide card with all four choices in one row, so the hero buttons
+/* Tablets: a low, wide card with both choices in one row, so the hero buttons
    above it stay visible. The right edge leaves room for WhatsApp and chat. */
 @media (min-width: 40.0625rem) and (max-width: 63.9375rem) {
   section.privacy-banner {
@@ -61,15 +61,15 @@ body:has(#bc-widget-window.open) .privacy-banner {
 
 /* Desktop: a low strip along the bottom edge instead of a tall card, so the hero
    buttons above the fold stay visible. Title and text run as one paragraph on the left,
-   all four choices sit on the right, equally prominent. The right edge leaves room
+   both choices sit on the right, equally prominent. The right edge leaves room
    for the WhatsApp and chat buttons. "section." raises specificity over the shared
    rules further down this file. */
 @media (min-width: 64rem) {
   section.privacy-banner {
-    width: min(68rem, calc(100vw - 7rem));
+    width: min(52rem, calc(100vw - 7rem));
     max-height: none;
     min-height: 4rem;
-    padding: .625rem 39.5rem .625rem .875rem;
+    padding: .625rem 20.5rem .625rem .875rem;
     font-size: .8125rem;
     line-height: 1.35;
   }
@@ -84,6 +84,18 @@ body:has(#bc-widget-window.open) .privacy-banner {
   section.privacy-banner .privacy-actions button { flex: 0 0 auto; min-height: 2.75rem; padding: .375rem .625rem; font-size: .8125rem; white-space: nowrap; }
   section.privacy-banner h2 { display: inline; margin-right: .35rem; font: 700 .875rem/1.35 system-ui, sans-serif; }
   section.privacy-banner p { display: inline; margin: 0; }
+}
+
+/* Wide screens: the strip moves right, over the hero photo, clear of the hero buttons. */
+@media (min-width: 80rem) {
+  section.privacy-banner {
+    left: auto;
+    right: 7rem;
+    width: 22rem;
+    padding: .625rem .875rem;
+  }
+  section.privacy-banner .privacy-actions { position: static; transform: none; margin-top: .5rem; }
+  section.privacy-banner .privacy-actions button { flex: 1 1 0; }
 }
 
 .privacy-dialog {
@@ -123,24 +135,23 @@ footer > [data-cookie-settings]:not([hidden]) {
 }
 
 /* Phones: a compact banner keeps the page header and its call button visible.
-   All four choices stay equally prominent; only spacing and type size shrink. */
+   Both choices stay equally prominent. Consent and dismissal live in the settings dialog. */
 @media (max-width: 40rem) {
   /* Phones: the banner sits at the top, just under the sticky header (81px tall),
      so the hero buttons, WhatsApp and the chat button at the bottom stay visible.
-     A bottom banner low enough to clear the hero buttons (~85px at 360x800) cannot
-     hold the consent text and four equal choices. */
+     Two choices keep it low, so the headline below stays readable. */
   .privacy-banner {
     top: 5.25rem;
     bottom: auto;
     left: .5rem;
     right: .5rem;
     width: auto;
-    padding: .625rem .75rem;
-    font-size: .8125rem;
-    line-height: 1.35;
+    padding: .5rem .625rem;
+    font-size: .75rem;
+    line-height: 1.3;
   }
-  .privacy-banner h2 { font-size: .9375rem; }
-  .privacy-banner p { margin: .2rem 0 .5rem; }
+  .privacy-banner h2 { display: none; } /* aria-labelledby still names the region */
+  .privacy-banner p { margin: 0 0 .375rem; }
   /* Two columns on phones; one column when large text leaves no room for two. */
   .privacy-banner .privacy-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .375rem; }
   .privacy-banner .privacy-actions button {
