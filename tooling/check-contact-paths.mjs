@@ -51,7 +51,7 @@ const firstScreen = ['/', '/o-firmie.html', '/jak-pracujemy.html', '/dla-biznesu
   '/uslugi/naprawa-elewacji.html',
   ...Object.keys(pageKeys).filter(file => /^(uslugi|lokalizacje)\//.test(file) && !/naprawa|nieszczelnosci/.test(file)).map(file => '/' + file),
   ...fs.readdirSync(join(root, 'blog')).filter(file => file.endsWith('.html')).map(file => '/blog/' + file)];
-const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 768], [800, 800], [1023, 768], [1024, 768], [1100, 800], [1199, 800], [1279, 800], [1440, 900]];
+const viewports = [[320, 640], [360, 740], [390, 844], [768, 1024], [800, 768], [800, 800], [1023, 768], [1024, 768], [1100, 800], [1199, 800], [1200, 800], [1279, 800], [1440, 900]];
 
 let fail = 0;
 const ok = (condition, message) => { if (!condition) { fail++; console.log('FAIL', message); } };
@@ -139,6 +139,14 @@ for (const [width, height] of viewports) {
         return { logo: box(document.querySelector('header img')).width, tel: box(tel).height,
           wrapped: [...nav.querySelectorAll(':scope > a')].filter(e => box(e).height > 24).map(e => e.textContent.trim()) }; });
       ok(row.logo >= 127 && row.tel <= 44 && !row.wrapped.length, `${width} ${path}: ciasny nagłówek, logo ${row.logo}px, telefon ${row.tel}px, menu w dwóch wierszach: ${row.wrapped}`);
+    }
+    // T-036: rozwinięte „Usługi” w całości mieści się między krawędziami ekranu.
+    if (width >= 1024 && await page.$('header nav .group > .top-full')) {
+      await page.hover('header nav .group > button, header nav .group > a');
+      const panel = await page.evaluate(() => { const e = document.querySelector('header nav .group > .top-full'), r = e.getBoundingClientRect();
+        return { left: r.left, right: innerWidth - r.right, open: getComputedStyle(e).visibility === 'visible' }; });
+      ok(panel.open && panel.left >= 0 && panel.right >= 0, `${width} ${path}: menu „Usługi” poza ekranem lub zamknięte: ${JSON.stringify(panel)}`);
+      await page.mouse.move(0, height - 1);
     }
     ok(result.headerOverflow <= 0, `${width} ${path}: nagłówek wychodzi poza ekran o ${result.headerOverflow}px`);
     ok(result.overflow <= 0, `${width} ${path}: przewijanie w poziomie ${result.overflow}px`);

@@ -53,6 +53,10 @@ html { overflow-x: clip; }
   header nav.gap-8 ~ * a[href^="tel:"] { padding-left: 1rem; padding-right: 1rem; white-space: nowrap; }
   header nav.gap-8 ~ * a[href^="tel:"] > i { display: none; }
 }
+/* T-036: up to 1279px the centred "Usługi" panel would cross the left screen edge, so it starts at its button. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  header nav.gap-8 > .group > .top-full { left: 0; --tw-translate-x: 0px; }
+}
 
 /* Respect the system "reduce motion" setting. */
 @media (prefers-reduced-motion: reduce) {
