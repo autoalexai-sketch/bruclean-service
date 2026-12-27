@@ -263,3 +263,9 @@ Open Graph используется логотип. Sitemap содержит 57 
 - Окно cookies: две равные кнопки вместо четырёх, короткий текст. «Zaakceptuj wszystkie» и «Zamknij bez zapisu» остались в «Ustawienia cookies». На телефоне виден заголовок, на ноутбуке свободны кнопки первого экрана.
 - Логика согласий не менялась, аналитика и маркетинг выключены.
 - Цены с VAT не менялись: нужна ставка от владельца.
+
+## 2026-12-27 — T-036: общая шапка и независимая проверка
+
+[Issue #132](https://github.com/autoalexai-sketch/bruclean-service/issues/132) закрыт. [#134](https://github.com/autoalexai-sketch/bruclean-service/pull/134) добавил «Zadzwoń» на `/o-firmie.html` и `/jak-pracujemy.html`. [#138](https://github.com/autoalexai-sketch/bruclean-service/pull/138) сохранил полный логотип и номер в одну строку при 1024–1199 px. [#145](https://github.com/autoalexai-sketch/bruclean-service/pull/145) удержал меню «Usługi» в пределах экрана при 1024–1279 px. #138 и #145 охватывают 23 страницы с общей шапкой. [Pages SUCCESS](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51922296601) на `21d3368f5941563e38a79f9ee53254d190a66182`.
+
+26.12 Scout проверил 5 из 23 страниц в Chromium при 1024, 1200, 1279 и 1280 px: PASS в объёме #145. 27.12 Claude повторил GET и сверку Git blob на выборке. Safari, физические устройства, открытие меню с клавиатуры и касанием на планшете остались непроверенными. [Отчёт Scout](https://github.com/autoalexai-sketch/bruclean-service/issues/132#issuecomment-8094326119) · [Приёмка Claude](https://github.com/autoalexai-sketch/bruclean-service/issues/132#issuecomment-8115588248).
