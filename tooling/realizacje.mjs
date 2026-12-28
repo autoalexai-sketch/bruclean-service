@@ -12,7 +12,7 @@ const categories = {
 const objectGroups = { commercial: 'Obiekty komercyjne', multifamily: 'Budynki wielorodzinne' };
 const services = {
   '/uslugi/mycie-kostki-brukowej.html': 'Mycie kostki brukowej',
-  '/uslugi/mycie-elewacji.html': 'Mycie elewacji',
+  '/uslugi/mycie-elewacji.html': 'Mycie elewacji w Krakowie',
   '/uslugi/czyszczenie-rynien.html': 'Czyszczenie i naprawa rynien',
   '/uslugi/mycie-okien.html': 'Mycie okien',
 };
