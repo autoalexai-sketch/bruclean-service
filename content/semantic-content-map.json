@@ -684,6 +684,46 @@
     "emptyFieldReason": {}
   },
   {
+    "path": "/uslugi/pranie-tapicerki.html",
+    "cluster": [
+      "Cleaning"
+    ],
+    "intent": "commercial",
+    "question": "Ile kosztuje i jak przebiega pranie mebli u klienta?",
+    "next": [
+      "/uslugi/mycie-okien.html",
+      "/uslugi/sprzatanie-pomieszczen.html"
+    ],
+    "pageType": "service",
+    "primaryTopic": "Pranie tapicerki meblowej Kraków",
+    "secondaryTopics": [
+      "Co pierzemy?",
+      "Cennik prania tapicerki w Krakowie",
+      "Jak to działa?"
+    ],
+    "primarySearchIntent": "commercial",
+    "targetAudience": "Mieszkańcy, właściciele apartamentów na wynajem i biura z meblami tapicerowanymi.",
+    "evidenceBoundaries": "Nowa usługa bez zatwierdzonych realizacji. Nie dodawać zdjęć, liczb ani opinii, których nie ma w rejestrze.",
+    "relatedServices": [
+      "/uslugi/mycie-okien.html",
+      "/uslugi/sprzatanie-pomieszczen.html",
+      "/uslugi/mycie-kostki-brukowej.html"
+    ],
+    "relatedArticles": [],
+    "relatedCaseStudies": [],
+    "relatedB2BPages": [],
+    "geographicRelevance": "Kraków i Małopolska — kontekst oferty i dojazdu.",
+    "primaryConversionPath": [
+      "/uslugi/pranie-tapicerki.html",
+      "/#kontakt"
+    ],
+    "emptyFieldReason": {
+      "relatedArticles": "Brak artykułu o tej usłudze.",
+      "relatedCaseStudies": "Brak realizacji.",
+      "relatedB2BPages": "Brak strony B2B o tej usłudze."
+    }
+  },
+  {
     "path": "/uslugi/lokalizacja-nieszczelnosci-dachow.html",
     "cluster": [
       "Property Maintenance"

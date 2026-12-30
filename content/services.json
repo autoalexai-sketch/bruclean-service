@@ -13,6 +13,7 @@
   { "id": "piaskowanie", "name": "Piaskowanie", "formValue": "piaskowanie", "url": null },
   { "id": "przemyslowe", "name": "Czyszczenie przemysłowe / hal", "formValue": "inne", "url": "/uslugi/czyszczenie-przemyslowe.html" },
   { "id": "sprzatanie", "name": "Sprzątanie pomieszczeń (biura, mieszkania, po remoncie)", "formValue": "sprzatanie", "url": "/uslugi/sprzatanie-pomieszczen.html" },
+  { "id": "tapicerka", "name": "Pranie tapicerki meblowej", "formValue": "inne", "url": "/uslugi/pranie-tapicerki.html" },
   { "id": "obsluga", "name": "Obsługa budynku (wspólnota, zarządca, firma)", "formValue": "inne", "url": "/dla-biznesu/" },
   { "id": "ptaki", "name": "Zabezpieczenie przed ptakami", "formValue": "inne", "url": "/uslugi/zabezpieczenie-przed-ptakami.html" },
   { "id": "plotki", "name": "Montaż płotków i haków śniegowych", "formValue": "inne", "url": "/uslugi/montaz-plotkow-sniegowych.html" },

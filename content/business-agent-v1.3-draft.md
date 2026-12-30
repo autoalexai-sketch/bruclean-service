@@ -26,6 +26,7 @@ Lista zgodna z `content/services.json` i formularzem wyceny (2026-12-20). Przy u
 - Piaskowanie — przez formularz
 - [Czyszczenie przemysłowe i hal](https://brucleanservice.pl/uslugi/czyszczenie-przemyslowe.html)
 - [Sprzątanie pomieszczeń](https://brucleanservice.pl/uslugi/sprzatanie-pomieszczen.html)
+- [Pranie tapicerki meblowej](https://brucleanservice.pl/uslugi/pranie-tapicerki.html)
 - [Obsługa budynku dla wspólnot, zarządców i firm](https://brucleanservice.pl/dla-biznesu/)
 - [Zabezpieczenie przed ptakami](https://brucleanservice.pl/uslugi/zabezpieczenie-przed-ptakami.html)
 - [Montaż płotków i haków śniegowych](https://brucleanservice.pl/uslugi/montaz-plotkow-sniegowych.html)

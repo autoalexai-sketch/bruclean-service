@@ -20,6 +20,7 @@ const pageKeys = {
   'uslugi/czyszczenie-przemyslowe.html': 'przemyslowe',
   'uslugi/malowanie-impregnacja.html': 'malowanie',
   'uslugi/sprzatanie-pomieszczen.html': 'sprzatanie',
+  'uslugi/pranie-tapicerki.html': 'tapicerka',
   'uslugi/montaz-plotkow-sniegowych.html': 'plotki',
   'uslugi/odsniezanie-dachow.html': 'odsniezanie',
   'uslugi/mycie-okien.html': 'okna',
