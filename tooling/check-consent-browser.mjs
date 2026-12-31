@@ -336,8 +336,8 @@ try {
     await assertState(kb, { stored: false });
     await keyboard.context.close();
   }
-  assert.equal(visits.cleanAndReject, 120);
-  assert.equal(visits.noJavaScript, 120);
+  assert.equal(visits.cleanAndReject, 122);
+  assert.equal(visits.noJavaScript, 122);
   assert.deepEqual(records.mockedWorkers, { '/lead': 4, '/chat': 2 });
   assert.deepEqual(records.optionalAttempted, [], 'an intercepted tracking attempt is a regression');
   assert.deepEqual(records.optionalCompleted, []);
