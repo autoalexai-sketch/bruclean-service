@@ -226,8 +226,8 @@ for (const url of ['/?usluga=nieznana#kontakt', '/#kontakt', '/']) {
 const I = 'Impregnacja', O = 'Usuwanie plam z oleju', B = 'Preparat biobójczy', W = 'Prace na wysokości';
 const expectedExtras = { kostka: [I, O, B], elewacje: [I, B, W], dachy: [I, B, W], okna: [W], rynny: [W], nieszczelnosci: [W],
   'naprawa-dachu': [W], 'naprawa-elewacji': [W], renowacja: [I, B, W], wysokosciowe: [], malowanie: [I, B, W], piaskowanie: [I, W],
-  przemyslowe: [O, W], sprzatanie: [], obsluga: [I, O, B, W], ptaki: [W], plotki: [W], odsniezanie: [W], inne: [I, O, B, W] };
-const withoutArea = ['rynny', 'nieszczelnosci', 'ptaki', 'plotki'];
+  przemyslowe: [O, W], sprzatanie: [], tapicerka: [], obsluga: [I, O, B, W], ptaki: [W], plotki: [W], odsniezanie: [W], inne: [I, O, B, W] };
+const withoutArea = ['rynny', 'nieszczelnosci', 'ptaki', 'plotki', 'tapicerka'];
 const setSlider = value => page.$eval('#area', (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, value);
 const submit = async () => {
   const count = posted.length;
