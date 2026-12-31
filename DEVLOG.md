@@ -1,5 +1,10 @@
 # DevLog — brucleanservice.pl
 
+## 2026-12-31 — SEO: внутренние ссылки и заголовок статьи о работах на высоте
+
+Решение владельца 31.12.2026: «да» на три действия из еженедельного SEO-отчёта, одним PR. (1) Ссылки на uslugi/zabezpieczenie-przed-ptakami.html в блоке «Powiązane prace techniczne» страниц czyszczenie-rynien, mycie-elewacji и prace-wysokosciowe. До этого на страницу ссылалась только главная. (2) blog/prace-wysokosciowe-koszt.html: title/H1/og/JSON-LD теперь «Prace wysokościowe: rusztowanie czy alpinista — co się bardziej opłaca?». Раньше начало совпадало с blog/uslugi-wysokosciowe-krakow. Вариант «…cennik 2026» из отчёта отклонён: в статье нет цен, такой заголовок вводил бы в заблуждение. (3) odsniezanie-dachow и montaz-plotkow-sniegowych ссылаются на dla-biznesu/wspolnoty-mieszkaniowe и zarzadcy-nieruchomosci. На zarzadcy-nieruchomosci добавлены обе зимние услуги. Проверка: `npm run check` exit 0. Эффект в выдаче не измерен: Search Console недоступен.
+
+
 ## 2026-12-23 — T-033 · короткая форма заявки
 
 Решение владельца 23.12.2026 («да», #125). Сразу видны услуга, имя, телефон и город. Площадь, дополнения, e-mail и комментарий открываются по «Dodaj szczegóły (opcjonalnie)». На 390 px до кнопки отправки было 1294 px, лимит в тесте теперь 700 px. Дополнения показываются только для подходящих услуг.
