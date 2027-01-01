@@ -1,5 +1,10 @@
 # DevLog — brucleanservice.pl
 
+## 2027-01-01 — Новая услуга: чистка мебели (pranie tapicerki)
+
+Решение владельца 01.01.2027: цены и минимальный заказ 200 zł утверждены, затем «публикуй». Новая страница uslugi/pranie-tapicerki.html, пункт в меню и подвале на 24 страницах, карточка на главной, услуга в форме (площадь для мебели скрыта), каталоге, sitemap, llms.txt и знаниях агента. Ссылки со страниц уборки и мойки окон. Цены на странице brutto, потому что услуга для частных клиентов; остальные цены сайта netto. Фото «до и после» ещё нет, чужие не использованы. Счётчик страниц в тестах: 61. Чат-бот и профиль Google не менялись.
+
+
 ## 2026-12-31 — SEO: внутренние ссылки и заголовок статьи о работах на высоте
 
 Решение владельца 31.12.2026: «да» на три действия из еженедельного SEO-отчёта, одним PR. (1) Ссылки на uslugi/zabezpieczenie-przed-ptakami.html в блоке «Powiązane prace techniczne» страниц czyszczenie-rynien, mycie-elewacji и prace-wysokosciowe. До этого на страницу ссылалась только главная. (2) blog/prace-wysokosciowe-koszt.html: title/H1/og/JSON-LD теперь «Prace wysokościowe: rusztowanie czy alpinista — co się bardziej opłaca?». Раньше начало совпадало с blog/uslugi-wysokosciowe-krakow. Вариант «…cennik 2026» из отчёта отклонён: в статье нет цен, такой заголовок вводил бы в заблуждение. (3) odsniezanie-dachow и montaz-plotkow-sniegowych ссылаются на dla-biznesu/wspolnoty-mieszkaniowe и zarzadcy-nieruchomosci. На zarzadcy-nieruchomosci добавлены обе зимние услуги. Проверка: `npm run check` exit 0. Эффект в выдаче не измерен: Search Console недоступен.
