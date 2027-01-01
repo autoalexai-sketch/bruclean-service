@@ -20,8 +20,8 @@ const deny = {
 };
 const xml = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 const paths = [...xml.matchAll(/<loc>https:\/\/brucleanservice\.pl([^<]*)<\/loc>/g)].map(match => match[1]);
-assert.equal(new Set(paths).size, 60);
-assert.equal(paths.length, 60);
+assert.equal(new Set(paths).size, 61);
+assert.equal(paths.length, 61);
 const representatives = [
   '/', '/uslugi/mycie-dachow.html', '/lokalizacje/mycie-dachow-skawina.html',
   '/blog/', '/blog/mycie-dachu-z-mchu.html',
@@ -336,8 +336,8 @@ try {
     await assertState(kb, { stored: false });
     await keyboard.context.close();
   }
-  assert.equal(visits.cleanAndReject, 120);
-  assert.equal(visits.noJavaScript, 120);
+  assert.equal(visits.cleanAndReject, 122);
+  assert.equal(visits.noJavaScript, 122);
   assert.deepEqual(records.mockedWorkers, { '/lead': 4, '/chat': 2 });
   assert.deepEqual(records.optionalAttempted, [], 'an intercepted tracking attempt is a regression');
   assert.deepEqual(records.optionalCompleted, []);

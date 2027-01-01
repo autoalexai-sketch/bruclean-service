@@ -18,6 +18,7 @@
     "piaskowanie": "/#oferta",
     "przemyslowe": "/uslugi/czyszczenie-przemyslowe.html",
     "sprzatanie": "/uslugi/sprzatanie-pomieszczen.html",
+    "tapicerka": "/uslugi/pranie-tapicerki.html",
     "obsluga": "/dla-biznesu/",
     "ptaki": "/uslugi/zabezpieczenie-przed-ptakami.html",
     "plotki": "/uslugi/montaz-plotkow-sniegowych.html",
