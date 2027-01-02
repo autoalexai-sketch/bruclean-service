@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#0E3A4A"/>
+<rect y="1902" width="1080" height="18" fill="#1AA39A"/>
+<text x="540.0" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="48" font-weight="bold" fill="#1AA39A" text-anchor="middle">BruClean Service · Kraków</text>
+<text x="540.0" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="104" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PRANIE</text>
+<text x="540.0" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="104" font-weight="bold" fill="#FFFFFF" text-anchor="middle">TAPICERKI</text>
+
+<g fill="none" stroke="#ffffff" stroke-width="12.0528" stroke-linecap="round" stroke-linejoin="round">
+<rect x="298.944" y="739.384" width="482.112" height="174.36383999999998" rx="40.176"/>
+<rect x="205.2" y="835.00288" width="107.13600000000001" height="146.24063999999998" rx="33.480000000000004"/>
+<rect x="767.664" y="835.00288" width="107.13600000000001" height="146.24063999999998" rx="33.480000000000004"/>
+<line x1="298.944" y1="924.99712" x2="781.056" y2="924.99712"/>
+<line x1="540.0" y1="761.88256" x2="540.0" y2="924.99712"/>
+<line x1="272.15999999999997" y1="981.24352" x2="272.15999999999997" y2="1020.616"/>
+<line x1="807.8399999999999" y1="981.24352" x2="807.8399999999999" y2="1020.616"/>
+</g>
+<text x="540.0" y="1210" font-family="DejaVu Sans, Arial, sans-serif" font-size="70" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Kanapa od 199 zł brutto</text>
+<text x="540.0" y="1300" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" fill="#CDE8E5" text-anchor="middle">Minimalne zlecenie 200 zł · dojazd w Krakowie w cenie</text>
+<text x="540.0" y="1480" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="bold" fill="#1AA39A" text-anchor="middle">Wyślij zdjęcie na WhatsApp: 797 584 863</text>
+</svg>
